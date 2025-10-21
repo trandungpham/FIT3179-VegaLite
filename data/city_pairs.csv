@@ -29365,7 +29365,7 @@ Dec-96,Darwin,Port Moresby,Papua New Guinea,9,0,0,11,0,0,20,0,0,1996,12
 Dec-96,Darwin,Sapporo,Japan,1,0,0,1,0,0,2,0,0,1996,12
 Dec-96,Darwin,Singapore,Singapore,1031,16.588,0.425,1369,14.12,0.429,2400,30.708,0.854,1996,12
 Dec-96,Darwin,Tokyo,Japan,130,0,0,6,0,0,136,0,0,1996,12
-Dec-96,Gold Coast/Coolangatta,Hamilton,New Zealand,214,0,0,249,0,0,463,0,0,1996,12
+Dec-96,Gold Coast,Hamilton,New Zealand,214,0,0,249,0,0,463,0,0,1996,12
 Dec-96,Hobart,Christchurch,New Zealand,281,0.41,0,272,0.428,0,553,0.838,0,1996,12
 Dec-96,Melbourne,Amsterdam,Netherlands,0,453.024,0,0,41.749,0,0,494.773,0,1996,12
 Dec-96,Melbourne,Apia,Western Samoa,158,0.186,0.018,451,0.13,0.015,609,0.316,0.033,1996,12
@@ -29626,7 +29626,7 @@ Jan-97,Darwin,Sapporo,Japan,1,0,0,4,0,0,5,0,0,1997,1
 Jan-97,Darwin,Singapore,Singapore,1320,19.765,0,897,8.909,0.194,2217,28.674,0.194,1997,1
 Jan-97,Darwin,Tokyo,Japan,85,0.068,0,8,0,0,93,0.068,0,1997,1
 Jan-97,Darwin,Toronto,Canada,1,0,0,0,0,0,1,0,0,1997,1
-Jan-97,Gold Coast/Coolangatta,Hamilton,New Zealand,325,0,0,259,0,0,584,0,0,1997,1
+Jan-97,Gold Coast,Hamilton,New Zealand,325,0,0,259,0,0,584,0,0,1997,1
 Jan-97,Hobart,Christchurch,New Zealand,382,0.347,0,302,0.09,0,684,0.437,0,1997,1
 Jan-97,Melbourne,Amsterdam,Netherlands,0,343.835,0,0,15.297,0,0,359.132,0,1997,1
 Jan-97,Melbourne,Apia,Western Samoa,448,8.96,0.014,385,7.7,0.019,833,16.66,0.033,1997,1
@@ -30145,8 +30145,8 @@ Mar-97,Darwin,Sapporo,Japan,1,0,0,0,0,0,1,0,0,1997,3
 Mar-97,Darwin,Singapore,Singapore,1041,28.491,0,1102,20.102,0.486,2143,48.593,0.486,1997,3
 Mar-97,Darwin,Taipei,Taiwan,196,0,0,0,0,0,196,0,0,1997,3
 Mar-97,Darwin,Tokyo,Japan,143,0.065,0,2,0,0,145,0.065,0,1997,3
-Mar-97,Gold Coast/Coolangatta,Hamilton,New Zealand,185,0,0,0,0,0,185,0,0,1997,3
-Mar-97,Gold Coast/Coolangatta,Palmerston,New Zealand,0,0,0,161,0,0,161,0,0,1997,3
+Mar-97,Gold Coast,Hamilton,New Zealand,185,0,0,0,0,0,185,0,0,1997,3
+Mar-97,Gold Coast,Palmerston,New Zealand,0,0,0,161,0,0,161,0,0,1997,3
 Mar-97,Hobart,Christchurch,New Zealand,422,0.649,0,343,0.437,0,765,1.086,0,1997,3
 Mar-97,Melbourne,Amsterdam,Netherlands,0,530.851,0,0,110.11,0,0,640.961,0,1997,3
 Mar-97,Melbourne,Apia,Western Samoa,36,0,0.109,66,0.175,0.049,102,0.175,0.158,1997,3
@@ -30398,8 +30398,8 @@ Apr-97,Darwin,Port Moresby,Papua New Guinea,22,0,0,12,0,0,34,0,0,1997,4
 Apr-97,Darwin,Singapore,Singapore,1056,23.604,0.021,1283,23.17,0.228,2339,46.774,0.249,1997,4
 Apr-97,Darwin,Taipei,Taiwan,0,0,0,201,0,0,201,0,0,1997,4
 Apr-97,Darwin,Tokyo,Japan,105,0,0,22,0,0,127,0,0,1997,4
-Apr-97,Gold Coast/Coolangatta,Hamilton,New Zealand,449,0,0,0,0,0,449,0,0,1997,4
-Apr-97,Gold Coast/Coolangatta,Palmerston,New Zealand,0,0,0,373,0,0,373,0,0,1997,4
+Apr-97,Gold Coast,Hamilton,New Zealand,449,0,0,0,0,0,449,0,0,1997,4
+Apr-97,Gold Coast,Palmerston,New Zealand,0,0,0,373,0,0,373,0,0,1997,4
 Apr-97,Hobart,Christchurch,New Zealand,314,0.414,0,264,0.119,0,578,0.533,0,1997,4
 Apr-97,Melbourne,Amsterdam,Netherlands,0,399.369,0,0,34.449,0,0,433.818,0,1997,4
 Apr-97,Melbourne,Apia,Western Samoa,62,0,0,40,0.04,0.09,102,0.04,0.09,1997,4
@@ -30656,8 +30656,8 @@ May-97,Darwin,Port Moresby,Papua New Guinea,25,0,0,46,0,0,71,0,0,1997,5
 May-97,Darwin,Singapore,Singapore,1111,27.799,0.13,1502,37.229,0.26,2613,65.028,0.39,1997,5
 May-97,Darwin,Tokyo,Japan,191,0,0,39,0,0,230,0,0,1997,5
 May-97,Darwin,Vancouver,Canada,1,0,0,0,0,0,1,0,0,1997,5
-May-97,Gold Coast/Coolangatta,Hamilton,New Zealand,574,0,0,0,0,0,574,0,0,1997,5
-May-97,Gold Coast/Coolangatta,Palmerston,New Zealand,0,0,0,472,0,0,472,0,0,1997,5
+May-97,Gold Coast,Hamilton,New Zealand,574,0,0,0,0,0,574,0,0,1997,5
+May-97,Gold Coast,Palmerston,New Zealand,0,0,0,472,0,0,472,0,0,1997,5
 May-97,Melbourne,Amsterdam,Netherlands,0,393.517,0,0,15.421,0,0,408.938,0,1997,5
 May-97,Melbourne,Apia,Western Samoa,45,0.57,0.78,78,0.533,0.295,123,1.103,1.075,1997,5
 May-97,Melbourne,Athens,Greece,925,36.044,3.258,2594,5.095,0,3519,41.139,3.258,1997,5
@@ -30920,8 +30920,8 @@ Jun-97,Darwin,Rome,Italy,0,0.071,0,0,0,0,0,0.071,0,1997,6
 Jun-97,Darwin,Sapporo,Japan,0,0,0,2,0,0,2,0,0,1997,6
 Jun-97,Darwin,Singapore,Singapore,1263,36.156,0.037,1645,100.304,0.477,2908,136.46,0.514,1997,6
 Jun-97,Darwin,Tokyo,Japan,177,0.022,0,21,0,0,198,0.022,0,1997,6
-Jun-97,Gold Coast/Coolangatta,Hamilton,New Zealand,615,0,0,47,0,0,662,0,0,1997,6
-Jun-97,Gold Coast/Coolangatta,Palmerston,New Zealand,0,0,0,356,0,0,356,0,0,1997,6
+Jun-97,Gold Coast,Hamilton,New Zealand,615,0,0,47,0,0,662,0,0,1997,6
+Jun-97,Gold Coast,Palmerston,New Zealand,0,0,0,356,0,0,356,0,0,1997,6
 Jun-97,Melbourne,Amsterdam,Netherlands,0,337.68,0,0,9.305,0,0,346.985,0,1997,6
 Jun-97,Melbourne,Apia,Western Samoa,62,0.498,0.597,40,0.303,0.297,102,0.801,0.894,1997,6
 Jun-97,Melbourne,Athens,Greece,1092,60.558,5.905,2433,7.713,0,3525,68.271,5.905,1997,6
@@ -31186,8 +31186,8 @@ Jul-97,Darwin,Sapporo,Japan,3,0,0,6,0,0,9,0,0,1997,7
 Jul-97,Darwin,Singapore,Singapore,1952,18.447,0.029,1447,186.796,0.237,3399,205.243,0.266,1997,7
 Jul-97,Darwin,Taipei,Taiwan,0,0,0,1,0,0,1,0,0,1997,7
 Jul-97,Darwin,Tokyo,Japan,215,0.03,0,56,0,0,271,0.03,0,1997,7
-Jul-97,Gold Coast/Coolangatta,Hamilton,New Zealand,978,0,0,401,0,0,1379,0,0,1997,7
-Jul-97,Gold Coast/Coolangatta,Palmerston,New Zealand,0,0,0,395,0,0,395,0,0,1997,7
+Jul-97,Gold Coast,Hamilton,New Zealand,978,0,0,401,0,0,1379,0,0,1997,7
+Jul-97,Gold Coast,Palmerston,New Zealand,0,0,0,395,0,0,395,0,0,1997,7
 Jul-97,Melbourne,Amsterdam,Netherlands,0,0,0,0,0,0,0,0,0,1997,7
 Jul-97,Melbourne,Apia,Western Samoa,170,0.4,0.04,70,0.201,0.197,240,0.601,0.237,1997,7
 Jul-97,Melbourne,Athens,Greece,1862,68.637,5.466,2402,4.126,0,4264,72.763,5.466,1997,7
@@ -31448,8 +31448,8 @@ Aug-97,Darwin,Osaka,Japan,2,0,0,0,0,0,2,0,0,1997,8
 Aug-97,Darwin,Port Moresby,Papua New Guinea,32,0,0,35,0,0,67,0,0,1997,8
 Aug-97,Darwin,Singapore,Singapore,1418,36.426,0,1545,244.799,0.297,2963,281.225,0.297,1997,8
 Aug-97,Darwin,Tokyo,Japan,228,0,0,73,0,0,301,0,0,1997,8
-Aug-97,Gold Coast/Coolangatta,Hamilton,New Zealand,947,0,0,476,0,0,1423,0,0,1997,8
-Aug-97,Gold Coast/Coolangatta,Palmerston,New Zealand,0,0,0,576,0,0,576,0,0,1997,8
+Aug-97,Gold Coast,Hamilton,New Zealand,947,0,0,476,0,0,1423,0,0,1997,8
+Aug-97,Gold Coast,Palmerston,New Zealand,0,0,0,576,0,0,576,0,0,1997,8
 Aug-97,Melbourne,Amsterdam,Netherlands,0,0,0,0,0,0,0,0,0,1997,8
 Aug-97,Melbourne,Apia,Western Samoa,90,3.165,0.127,75,0.069,0.301,165,3.234,0.428,1997,8
 Aug-97,Melbourne,Athens,Greece,2186,63.564,4.643,1759,3.643,0.529,3945,67.207,5.172,1997,8
@@ -31710,8 +31710,8 @@ Sep-97,Darwin,Sapporo,Japan,0,0,0,3,0,0,3,0,0,1997,9
 Sep-97,Darwin,Singapore,Singapore,1784,31.489,0.004,1235,246.077,0.291,3019,277.566,0.295,1997,9
 Sep-97,Darwin,Taipei,Taiwan,2,0,0,0,0,0,2,0,0,1997,9
 Sep-97,Darwin,Tokyo,Japan,248,0,0,63,0,0,311,0,0,1997,9
-Sep-97,Gold Coast/Coolangatta,Hamilton,New Zealand,993,0,0,672,0,0,1665,0,0,1997,9
-Sep-97,Gold Coast/Coolangatta,Palmerston,New Zealand,0,0,0,460,0,0,460,0,0,1997,9
+Sep-97,Gold Coast,Hamilton,New Zealand,993,0,0,672,0,0,1665,0,0,1997,9
+Sep-97,Gold Coast,Palmerston,New Zealand,0,0,0,460,0,0,460,0,0,1997,9
 Sep-97,Melbourne,Amsterdam,Netherlands,0,0,0,0,0,0,0,0,0,1997,9
 Sep-97,Melbourne,Apia,Western Samoa,119,0.7,0.501,108,0.293,0.097,227,0.993,0.598,1997,9
 Sep-97,Melbourne,Athens,Greece,2656,54.976,6.607,1227,6.696,0.567,3883,61.672,7.174,1997,9
@@ -31976,8 +31976,8 @@ Oct-97,Darwin,Port Moresby,Papua New Guinea,17,0,0,9,0,0,26,0,0,1997,10
 Oct-97,Darwin,Sapporo,Japan,0,0,0,2,0,0,2,0,0,1997,10
 Oct-97,Darwin,Singapore,Singapore,1688,32.761,0,1114,134.201,0.813,2802,166.962,0.813,1997,10
 Oct-97,Darwin,Tokyo,Japan,113,0,0,16,0,0,129,0,0,1997,10
-Oct-97,Gold Coast/Coolangatta,Hamilton,New Zealand,683,0,0,523,0,0,1206,0,0,1997,10
-Oct-97,Gold Coast/Coolangatta,Palmerston,New Zealand,0,0,0,482,0,0,482,0,0,1997,10
+Oct-97,Gold Coast,Hamilton,New Zealand,683,0,0,523,0,0,1206,0,0,1997,10
+Oct-97,Gold Coast,Palmerston,New Zealand,0,0,0,482,0,0,482,0,0,1997,10
 Oct-97,Melbourne,Amsterdam,Netherlands,0,0,0,0,0,0,0,0,0,1997,10
 Oct-97,Melbourne,Apia,Western Samoa,157,4.09,0.016,202,1.253,0.04,359,5.343,0.056,1997,10
 Oct-97,Melbourne,Athens,Greece,2513,54.223,8.866,787,3.653,1.029,3300,57.876,9.895,1997,10
@@ -32243,7 +32243,7 @@ Nov-97,Darwin,Singapore,Singapore,1437,42.56,0.016,1238,98.407,0.336,2675,140.96
 Nov-97,Darwin,Tokyo,Japan,114,0.003,0,20,0,0,134,0.003,0,1997,11
 Nov-97,Darwin,Vancouver,Canada,1,0,0,0,0,0,1,0,0,1997,11
 Nov-97,Darwin,Wellington,New Zealand,1,0,0,0,0,0,1,0,0,1997,11
-Nov-97,Gold Coast/Coolangatta,Hamilton,New Zealand,519,0,0,680,0,0,1199,0,0,1997,11
+Nov-97,Gold Coast,Hamilton,New Zealand,519,0,0,680,0,0,1199,0,0,1997,11
 Nov-97,Hobart,Christchurch,New Zealand,364,1.201,0,213,0.05,0,577,1.251,0,1997,11
 Nov-97,Melbourne,Amsterdam,Netherlands,0,16.994,0,0,0,0,0,16.994,0,1997,11
 Nov-97,Melbourne,Apia,Western Samoa,155,5.848,0.002,142,1.714,0.022,297,7.562,0.024,1997,11
@@ -32512,7 +32512,7 @@ Dec-97,Darwin,Sapporo,Japan,5,0,0,4,0,0,9,0,0,1997,12
 Dec-97,Darwin,Singapore,Singapore,1096,26.643,0.516,1354,8.429,0.273,2450,35.072,0.789,1997,12
 Dec-97,Darwin,Taipei,Taiwan,0,0,0,1,0,0,1,0,0,1997,12
 Dec-97,Darwin,Tokyo,Japan,89,0.375,0,17,0,0,106,0.375,0,1997,12
-Dec-97,Gold Coast/Coolangatta,Hamilton,New Zealand,501,0,0,720,0,0,1221,0,0,1997,12
+Dec-97,Gold Coast,Hamilton,New Zealand,501,0,0,720,0,0,1221,0,0,1997,12
 Dec-97,Hobart,Christchurch,New Zealand,277,0.249,0,173,1.323,0,450,1.572,0,1997,12
 Dec-97,Melbourne,Amsterdam,Netherlands,0,0,0,0,0,0,0,0,0,1997,12
 Dec-97,Melbourne,Apia,Western Samoa,142,0.428,0.035,279,0.554,0,421,0.982,0.035,1997,12
@@ -32781,7 +32781,7 @@ Jan-98,Darwin,Port Moresby,Papua New Guinea,17,0,0,14,0,0,31,0,0,1998,1
 Jan-98,Darwin,Sapporo,Japan,2,0,0,1,0,0,3,0,0,1998,1
 Jan-98,Darwin,Singapore,Singapore,1477,31.894,0.031,927,11.387,0.401,2404,43.281,0.432,1998,1
 Jan-98,Darwin,Tokyo,Japan,74,2.675,0,2,0,0,76,2.675,0,1998,1
-Jan-98,Gold Coast/Coolangatta,Hamilton,New Zealand,738,0,0,620,0,0,1358,0,0,1998,1
+Jan-98,Gold Coast,Hamilton,New Zealand,738,0,0,620,0,0,1358,0,0,1998,1
 Jan-98,Hobart,Christchurch,New Zealand,341,1.348,0,390,0.102,0,731,1.45,0,1998,1
 Jan-98,Melbourne,Apia,Western Samoa,118,1.551,0,138,2.612,0.033,256,4.163,0.033,1998,1
 Jan-98,Melbourne,Athens,Greece,1435,21.277,3.155,1038,3.282,0.431,2473,24.559,3.586,1998,1
@@ -33046,7 +33046,7 @@ Feb-98,Darwin,Port Moresby,Papua New Guinea,20,0,0,11,0,0,31,0,0,1998,2
 Feb-98,Darwin,Sapporo,Japan,1,0,0,2,0,0,3,0,0,1998,2
 Feb-98,Darwin,Singapore,Singapore,1056,31.703,0.004,1021,9.787,0.245,2077,41.49,0.249,1998,2
 Feb-98,Darwin,Tokyo,Japan,113,0.048,0,8,0,0,121,0.048,0,1998,2
-Feb-98,Gold Coast/Coolangatta,Hamilton,New Zealand,410,0,0,371,0,0,781,0,0,1998,2
+Feb-98,Gold Coast,Hamilton,New Zealand,410,0,0,371,0,0,781,0,0,1998,2
 Feb-98,Hobart,Christchurch,New Zealand,369,0.145,0,340,0.134,0,709,0.279,0,1998,2
 Feb-98,Melbourne,Amsterdam,Netherlands,0,96,0,0,0,0,0,96,0,1998,2
 Feb-98,Melbourne,Apia,Western Samoa,60,2.02,0.003,53,0.402,0.012,113,2.422,0.015,1998,2
@@ -33313,7 +33313,7 @@ Mar-98,Darwin,Port Moresby,Papua New Guinea,10,0,0,10,0,0,20,0,0,1998,3
 Mar-98,Darwin,Sapporo,Japan,35,0,0,1,0,0,36,0,0,1998,3
 Mar-98,Darwin,Singapore,Singapore,1237,50.614,0,1311,13.359,0.28,2548,63.973,0.28,1998,3
 Mar-98,Darwin,Tokyo,Japan,123,0.014,0,6,0,0,129,0.014,0,1998,3
-Mar-98,Gold Coast/Coolangatta,Hamilton,New Zealand,551,0,0,484,0,0,1035,0,0,1998,3
+Mar-98,Gold Coast,Hamilton,New Zealand,551,0,0,484,0,0,1035,0,0,1998,3
 Mar-98,Hobart,Christchurch,New Zealand,397,0.096,0,282,0.098,0,679,0.194,0,1998,3
 Mar-98,Melbourne,Amsterdam,Netherlands,0,50.252,0,0,0,0,0,50.252,0,1998,3
 Mar-98,Melbourne,Apia,Western Samoa,71,2.102,0.032,45,1.12,0,116,3.222,0.032,1998,3
@@ -33568,7 +33568,7 @@ Apr-98,Darwin,Osaka,Japan,1,0,0,0,0,0,1,0,0,1998,4
 Apr-98,Darwin,Port Moresby,Papua New Guinea,8,0,0,9,0,0,17,0,0,1998,4
 Apr-98,Darwin,Singapore,Singapore,1214,25.854,0,1557,18.589,0.533,2771,44.443,0.533,1998,4
 Apr-98,Darwin,Tokyo,Japan,0,0,0,8,0,0,8,0,0,1998,4
-Apr-98,Gold Coast/Coolangatta,Hamilton,New Zealand,790,0,0,673,0,0,1463,0,0,1998,4
+Apr-98,Gold Coast,Hamilton,New Zealand,790,0,0,673,0,0,1463,0,0,1998,4
 Apr-98,Hobart,Christchurch,New Zealand,301,0.053,0,270,0.026,0,571,0.079,0,1998,4
 Apr-98,Melbourne,Apia,Western Samoa,52,1.7,0.012,268,3.4,0.033,320,5.1,0.045,1998,4
 Apr-98,Melbourne,Athens,Greece,583,27.859,5.003,1415,8.227,0.571,1998,36.086,5.574,1998,4
@@ -33821,7 +33821,7 @@ May-98,Darwin,Nagoya,Japan,8,0,0,3,0,0,11,0,0,1998,5
 May-98,Darwin,Port Moresby,Papua New Guinea,24,0,0,12,0,0,36,0,0,1998,5
 May-98,Darwin,Singapore,Singapore,1286,47.302,0,1463,16.282,0.331,2749,63.584,0.331,1998,5
 May-98,Darwin,Tokyo,Japan,0,0,0,104,0,0,104,0,0,1998,5
-May-98,Gold Coast/Coolangatta,Hamilton,New Zealand,544,0,0,439,0,0,983,0,0,1998,5
+May-98,Gold Coast,Hamilton,New Zealand,544,0,0,439,0,0,983,0,0,1998,5
 May-98,Melbourne,Apia,Western Samoa,41,0.583,0.123,83,2.19,0.097,124,2.773,0.22,1998,5
 May-98,Melbourne,Athens,Greece,587,21.068,4.86,2181,8.729,0.476,2768,29.797,5.336,1998,5
 May-98,Melbourne,Atlanta,USA,0,34.82,0,0,0,0,0,34.82,0,1998,5
@@ -34071,7 +34071,7 @@ Jun-98,Darwin,Nagoya,Japan,6,0,0,12,0,0,18,0,0,1998,6
 Jun-98,Darwin,Port Moresby,Papua New Guinea,15,0,0,15,0,0,30,0,0,1998,6
 Jun-98,Darwin,Singapore,Singapore,1609,32.006,0,1601,27.891,0.311,3210,59.897,0.311,1998,6
 Jun-98,Darwin,Tokyo,Japan,0,0,0,17,0,0,17,0,0,1998,6
-Jun-98,Gold Coast/Coolangatta,Hamilton,New Zealand,482,0,0,357,0,0,839,0,0,1998,6
+Jun-98,Gold Coast,Hamilton,New Zealand,482,0,0,357,0,0,839,0,0,1998,6
 Jun-98,Melbourne,Apia,Western Samoa,108,0,0,84,0.401,0.079,192,0.401,0.079,1998,6
 Jun-98,Melbourne,Athens,Greece,749,19.866,7.623,2058,4.327,0.379,2807,24.193,8.002,1998,6
 Jun-98,Melbourne,Atlanta,USA,0,31.87,0,0,0,0,0,31.87,0,1998,6
@@ -34329,7 +34329,7 @@ Jul-98,Darwin,Singapore,Singapore,2140,27.622,0,1512,212.766,0.228,3652,240.388,
 Jul-98,Darwin,Taipei,Taiwan,2,0,0,0,0,0,2,0,0,1998,7
 Jul-98,Darwin,Tokyo,Japan,0,0,0,37,0,0,37,0,0,1998,7
 Jul-98,Darwin,Vancouver,Canada,1,0,0,0,0,0,1,0,0,1998,7
-Jul-98,Gold Coast/Coolangatta,Hamilton,New Zealand,574,0,0,611,0,0,1185,0,0,1998,7
+Jul-98,Gold Coast,Hamilton,New Zealand,574,0,0,611,0,0,1185,0,0,1998,7
 Jul-98,Melbourne,Apia,Western Samoa,76,0,0,66,0.749,0.114,142,0.749,0.114,1998,7
 Jul-98,Melbourne,Athens,Greece,1449,30.405,6.67,1966,5.254,0.511,3415,35.659,7.181,1998,7
 Jul-98,Melbourne,Atlanta,USA,0,13.351,0,0,0,0,0,13.351,0,1998,7
@@ -34586,7 +34586,7 @@ Aug-98,Darwin,Nagoya,Japan,3,0,0,25,0,0,28,0,0,1998,8
 Aug-98,Darwin,Port Moresby,Papua New Guinea,11,0,0,4,0,0,15,0,0,1998,8
 Aug-98,Darwin,Singapore,Singapore,1611,26.256,0,1874,247.902,0.303,3485,274.158,0.303,1998,8
 Aug-98,Darwin,Tokyo,Japan,0,0,0,59,0,0,59,0,0,1998,8
-Aug-98,Gold Coast/Coolangatta,Hamilton,New Zealand,1087,0,0,785,0,0,1872,0,0,1998,8
+Aug-98,Gold Coast,Hamilton,New Zealand,1087,0,0,785,0,0,1872,0,0,1998,8
 Aug-98,Melbourne,Apia,Western Samoa,52,0.336,0,78,0.631,0.123,130,0.967,0.123,1998,8
 Aug-98,Melbourne,Athens,Greece,2071,28.589,6.802,1624,3.9,0.455,3695,32.489,7.257,1998,8
 Aug-98,Melbourne,Atlanta,USA,0,14.195,0,0,0,0,0,14.195,0,1998,8
@@ -34847,7 +34847,7 @@ Sep-98,Darwin,Port Moresby,Papua New Guinea,11,0,0,15,0,0,26,0,0,1998,9
 Sep-98,Darwin,Singapore,Singapore,1967,42.121,0,1451,100.873,0.389,3418,142.994,0.389,1998,9
 Sep-98,Darwin,Taipei,Taiwan,1,0,0,0,0,0,1,0,0,1998,9
 Sep-98,Darwin,Tokyo,Japan,0,0.1,0,25,0.036,0,25,0.136,0,1998,9
-Sep-98,Gold Coast/Coolangatta,Hamilton,New Zealand,930,0,0,855,0,0,1785,0,0,1998,9
+Sep-98,Gold Coast,Hamilton,New Zealand,930,0,0,855,0,0,1785,0,0,1998,9
 Sep-98,Melbourne,Apia,Western Samoa,101,1.082,0,95,0.599,0,196,1.681,0,1998,9
 Sep-98,Melbourne,Athens,Greece,2454,25.275,6.608,950,9.45,0.473,3404,34.725,7.081,1998,9
 Sep-98,Melbourne,Atlanta,USA,0,39.235,0,0,0,0,0,39.235,0,1998,9
@@ -35118,7 +35118,7 @@ Oct-98,Darwin,Port Moresby,Papua New Guinea,23,0,0,20,0,0,43,0,0,1998,10
 Oct-98,Darwin,Singapore,Singapore,2157,28.525,0,1351,78.256,0.407,3508,106.781,0.407,1998,10
 Oct-98,Darwin,Tokyo,Japan,2,0,0,11,0,0,13,0,0,1998,10
 Oct-98,Darwin,Zurich,Switzerland,1,0,0,0,0,0,1,0,0,1998,10
-Oct-98,Gold Coast/Coolangatta,Hamilton,New Zealand,692,0,0,879,0,0,1571,0,0,1998,10
+Oct-98,Gold Coast,Hamilton,New Zealand,692,0,0,879,0,0,1571,0,0,1998,10
 Oct-98,Melbourne,Apia,Western Samoa,90,0.495,0,99,1.254,0.135,189,1.749,0.135,1998,10
 Oct-98,Melbourne,Athens,Greece,2239,25.007,6.461,604,5.463,0.601,2843,30.47,7.062,1998,10
 Oct-98,Melbourne,Atlanta,USA,0,30.373,0,0,0,0,0,30.373,0,1998,10
@@ -35391,7 +35391,7 @@ Nov-98,Darwin,Port Moresby,Papua New Guinea,11,0,0,4,0,0,15,0,0,1998,11
 Nov-98,Darwin,Singapore,Singapore,1759,18.937,0,1476,32.702,0.411,3235,51.639,0.411,1998,11
 Nov-98,Darwin,Tokyo,Japan,0,0,0,13,0,0,13,0,0,1998,11
 Nov-98,Darwin,Zurich,Switzerland,7,0,0,1,0,0,8,0,0,1998,11
-Nov-98,Gold Coast/Coolangatta,Hamilton,New Zealand,405,0,0,462,0,0,867,0,0,1998,11
+Nov-98,Gold Coast,Hamilton,New Zealand,405,0,0,462,0,0,867,0,0,1998,11
 Nov-98,Melbourne,Apia,Western Samoa,69,0.27,0,60,1.273,0.158,129,1.543,0.158,1998,11
 Nov-98,Melbourne,Athens,Greece,1227,15.026,5.07,675,3.603,0.552,1902,18.629,5.622,1998,11
 Nov-98,Melbourne,Atlanta,USA,0,27.726,0,0,0,0,0,27.726,0,1998,11
@@ -35665,7 +35665,7 @@ Dec-98,Darwin,Port Moresby,Papua New Guinea,19,0,0,10,0,0,29,0,0,1998,12
 Dec-98,Darwin,Singapore,Singapore,1367,24.43,0.192,1486,13.291,0.587,2853,37.721,0.779,1998,12
 Dec-98,Darwin,Tokyo,Japan,1,0,0,20,0,0.021,21,0,0.021,1998,12
 Dec-98,Darwin,Zurich,Switzerland,4,0,0,2,0,0,6,0,0,1998,12
-Dec-98,Gold Coast/Coolangatta,Hamilton,New Zealand,331,0,0,449,0,0,780,0,0,1998,12
+Dec-98,Gold Coast,Hamilton,New Zealand,331,0,0,449,0,0,780,0,0,1998,12
 Dec-98,Melbourne,Apia,Western Samoa,96,1.127,0.132,124,1.25,0.145,220,2.377,0.277,1998,12
 Dec-98,Melbourne,Athens,Greece,1326,14.567,7.602,1043,4.738,1.4,2369,19.305,9.002,1998,12
 Dec-98,Melbourne,Atlanta,USA,0,27.61,0,0,0,0,0,27.61,0,1998,12
@@ -35944,7 +35944,7 @@ Jan-99,Darwin,Singapore,Singapore,1680,36.045,0.004,1263,12.319,0.234,2943,48.36
 Jan-99,Darwin,Tokyo,Japan,4,0,0,7,0,0,11,0,0,1999,1
 Jan-99,Darwin,Vancouver,Canada,1,0,0,0,0,0,1,0,0,1999,1
 Jan-99,Darwin,Zurich,Switzerland,5,0,0,1,0,0,6,0,0,1999,1
-Jan-99,Gold Coast/Coolangatta,Hamilton,New Zealand,498,0,0,440,0,0,938,0,0,1999,1
+Jan-99,Gold Coast,Hamilton,New Zealand,498,0,0,440,0,0,938,0,0,1999,1
 Jan-99,Melbourne,Apia,Western Samoa,103,0.922,0.147,63,0.781,0,166,1.703,0.147,1999,1
 Jan-99,Melbourne,Athens,Greece,1292,9.218,5.837,1237,5.018,0.505,2529,14.236,6.342,1999,1
 Jan-99,Melbourne,Atlanta,USA,0,19.174,0,0,0,0,0,19.174,0,1999,1
@@ -36213,7 +36213,7 @@ Feb-99,Darwin,Tokyo,Japan,0,0,0,4,0,0.005,4,0,0.005,1999,2
 Feb-99,Darwin,Toronto,Canada,2,0,0,0,0,0,2,0,0,1999,2
 Feb-99,Darwin,Vancouver,Canada,1,0,0,0,0,0,1,0,0,1999,2
 Feb-99,Darwin,Zurich,Switzerland,5,0,0,2,0,0,7,0,0,1999,2
-Feb-99,Gold Coast/Coolangatta,Hamilton,New Zealand,419,0,0,334,0,0,753,0,0,1999,2
+Feb-99,Gold Coast,Hamilton,New Zealand,419,0,0,334,0,0,753,0,0,1999,2
 Feb-99,Melbourne,Apia,Western Samoa,61,0.234,0,65,3.263,0.113,126,3.497,0.113,1999,2
 Feb-99,Melbourne,Athens,Greece,1102,7.326,3.787,715,7.023,0.478,1817,14.349,4.265,1999,2
 Feb-99,Melbourne,Atlanta,USA,0,33.012,0,0,0,0,0,33.012,0,1999,2
@@ -36489,7 +36489,7 @@ Mar-99,Darwin,Port Moresby,Papua New Guinea,9,0,0,8,0,0,17,0,0,1999,3
 Mar-99,Darwin,Singapore,Singapore,1274,13.693,0,1323,13.227,0.18,2597,26.92,0.18,1999,3
 Mar-99,Darwin,Tokyo,Japan,0,0,0,10,0,0,10,0,0,1999,3
 Mar-99,Darwin,Zurich,Switzerland,4,0,0,4,0,0,8,0,0,1999,3
-Mar-99,Gold Coast/Coolangatta,Hamilton,New Zealand,630,0,0,539,0,0,1169,0,0,1999,3
+Mar-99,Gold Coast,Hamilton,New Zealand,630,0,0,539,0,0,1169,0,0,1999,3
 Mar-99,Melbourne,Apia,Western Samoa,78,0.227,0,99,0.894,0,177,1.121,0,1999,3
 Mar-99,Melbourne,Athens,Greece,718,16.349,6.979,1449,7.232,0.702,2167,23.581,7.681,1999,3
 Mar-99,Melbourne,Atlanta,USA,0,39.234,0,0,0,0,0,39.234,0,1999,3
@@ -36766,7 +36766,7 @@ Apr-99,Darwin,Singapore,Singapore,1187,6.066,0,1113,11.379,0.213,2300,17.445,0.2
 Apr-99,Darwin,Tokyo,Japan,22,0,0,5,0,0,27,0,0,1999,4
 Apr-99,Darwin,Vancouver,Canada,2,0,0,0,0,0,2,0,0,1999,4
 Apr-99,Darwin,Zurich,Switzerland,11,0,0,5,0,0,16,0,0,1999,4
-Apr-99,Gold Coast/Coolangatta,Hamilton,New Zealand,964,0,0,685,0,0,1649,0,0,1999,4
+Apr-99,Gold Coast,Hamilton,New Zealand,964,0,0,685,0,0,1649,0,0,1999,4
 Apr-99,Melbourne,Apia,Western Samoa,82,0.105,0,82,2.45,0,164,2.555,0,1999,4
 Apr-99,Melbourne,Athens,Greece,454,13.656,6.193,886,6.908,0.445,1340,20.564,6.638,1999,4
 Apr-99,Melbourne,Atlanta,USA,0,39.833,0,0,0,0,0,39.833,0,1999,4
@@ -37042,7 +37042,7 @@ May-99,Darwin,Tokyo,Japan,46,0,0,119,0,0,165,0,0,1999,5
 May-99,Darwin,Vancouver,Canada,1,0,0,0,0,0,1,0,0,1999,5
 May-99,Darwin,Wellington,New Zealand,0,0,0,3,0,0,3,0,0,1999,5
 May-99,Darwin,Zurich,Switzerland,19,0,0,12,0,0,31,0,0,1999,5
-May-99,Gold Coast/Coolangatta,Hamilton,New Zealand,588,0,0,537,0,0,1125,0,0,1999,5
+May-99,Gold Coast,Hamilton,New Zealand,588,0,0,537,0,0,1125,0,0,1999,5
 May-99,Melbourne,Apia,Western Samoa,84,0.143,0.01,61,1.67,0.005,145,1.813,0.015,1999,5
 May-99,Melbourne,Athens,Greece,610,20.009,7.954,1252,5.947,0.554,1862,25.956,8.508,1999,5
 May-99,Melbourne,Atlanta,USA,0,48.684,0,0,0,0,0,48.684,0,1999,5
@@ -37313,7 +37313,7 @@ Jun-99,Darwin,Singapore,Singapore,1659,13.52,0.101,1532,60.196,0.177,3191,73.716
 Jun-99,Darwin,Tokyo,Japan,11,0,0,9,0,0,20,0,0,1999,6
 Jun-99,Darwin,Wellington,New Zealand,0,0,0,3,0,0,3,0,0,1999,6
 Jun-99,Darwin,Zurich,Switzerland,8,0,0,7,0,0,15,0,0,1999,6
-Jun-99,Gold Coast/Coolangatta,Hamilton,New Zealand,820,0,0,669,0,0,1489,0,0,1999,6
+Jun-99,Gold Coast,Hamilton,New Zealand,820,0,0,669,0,0,1489,0,0,1999,6
 Jun-99,Melbourne,Amsterdam,Netherlands,0,0,0,0,65.885,0,0,65.885,0,1999,6
 Jun-99,Melbourne,Apia,Western Samoa,66,1.673,0.195,86,2.634,0.172,152,4.307,0.367,1999,6
 Jun-99,Melbourne,Athens,Greece,741,24.871,9.312,1424,5.364,0.506,2165,30.235,9.818,1999,6
@@ -37589,7 +37589,7 @@ Jul-99,Darwin,Tokyo,Japan,22,0,0,33,0,0,55,0,0,1999,7
 Jul-99,Darwin,Vancouver,Canada,2,0,0,0,0,0,2,0,0,1999,7
 Jul-99,Darwin,Wellington,New Zealand,0,0,0,3,0,0,3,0,0,1999,7
 Jul-99,Darwin,Zurich,Switzerland,29,0,0,7,0,0,36,0,0,1999,7
-Jul-99,Gold Coast/Coolangatta,Hamilton,New Zealand,1059,0,0,914,0,0,1973,0,0,1999,7
+Jul-99,Gold Coast,Hamilton,New Zealand,1059,0,0,914,0,0,1973,0,0,1999,7
 Jul-99,Melbourne,Apia,Western Samoa,61,0.874,0.121,55,0.795,0,116,1.669,0.121,1999,7
 Jul-99,Melbourne,Athens,Greece,1191,30.381,6.88,1496,6.521,0,2687,36.902,6.88,1999,7
 Jul-99,Melbourne,Auckland,New Zealand,13811,1377.407,21.507,14452,1361.44,47.112,28263,2738.847,68.619,1999,7
@@ -37865,7 +37865,7 @@ Aug-99,Darwin,Singapore,Singapore,1743,7.451,0.019,1574,203.681,0.192,3317,211.1
 Aug-99,Darwin,Tokyo,Japan,21,0,0,36,0,0,57,0,0,1999,8
 Aug-99,Darwin,Wellington,New Zealand,0,0,0,5,0,0,5,0,0,1999,8
 Aug-99,Darwin,Zurich,Switzerland,20,0,0,19,0,0,39,0,0,1999,8
-Aug-99,Gold Coast/Coolangatta,Hamilton,New Zealand,835,0,0,780,0,0,1615,0,0,1999,8
+Aug-99,Gold Coast,Hamilton,New Zealand,835,0,0,780,0,0,1615,0,0,1999,8
 Aug-99,Melbourne,Apia,Western Samoa,49,0.892,0,49,3.512,0,98,4.404,0,1999,8
 Aug-99,Melbourne,Athens,Greece,1250,23.879,5.74,1310,8.981,0,2560,32.86,5.74,1999,8
 Aug-99,Melbourne,Atlanta,USA,0,21.725,0,0,0,0,0,21.725,0,1999,8
@@ -38144,7 +38144,7 @@ Sep-99,Darwin,Singapore,Singapore,1829,32.358,0.085,1566,222.881,0.13,3395,255.2
 Sep-99,Darwin,Tokyo,Japan,27,0,0,36,0,0.002,63,0,0.002,1999,9
 Sep-99,Darwin,Wellington,New Zealand,0,0,0,2,0,0,2,0,0,1999,9
 Sep-99,Darwin,Zurich,Switzerland,44,0,0,19,0,0,63,0,0,1999,9
-Sep-99,Gold Coast/Coolangatta,Hamilton,New Zealand,1071,0,0,1140,0,0,2211,0,0,1999,9
+Sep-99,Gold Coast,Hamilton,New Zealand,1071,0,0,1140,0,0,2211,0,0,1999,9
 Sep-99,Melbourne,Apia,Western Samoa,61,0.414,0,70,3.056,0.196,131,3.47,0.196,1999,9
 Sep-99,Melbourne,Athens,Greece,1797,18.218,5.233,963,9.879,0,2760,28.097,5.233,1999,9
 Sep-99,Melbourne,Atlanta,USA,0,53.335,0,0,0,0,0,53.335,0,1999,9
@@ -38442,7 +38442,7 @@ Oct-99,Darwin,Toronto,Canada,0,0,0,0,0.288,0,0,0.288,0,1999,10
 Oct-99,Darwin,Vancouver,Canada,1,0,0,0,0.215,0,1,0.215,0,1999,10
 Oct-99,Darwin,Wellington,New Zealand,0,1.884,0,0,0.15,0,0,2.034,0,1999,10
 Oct-99,Darwin,Zurich,Switzerland,63,0,0,11,0,0,74,0,0,1999,10
-Oct-99,Gold Coast/Coolangatta,Hamilton,New Zealand,956,0,0,1116,0,0,2072,0,0,1999,10
+Oct-99,Gold Coast,Hamilton,New Zealand,956,0,0,1116,0,0,2072,0,0,1999,10
 Oct-99,Melbourne,Apia,Western Samoa,39,0.775,0,55,1.95,0.265,94,2.725,0.265,1999,10
 Oct-99,Melbourne,Athens,Greece,1602,26.13,6.735,617,8.213,0,2219,34.343,6.735,1999,10
 Oct-99,Melbourne,Atlanta,USA,0,54.345,0,0,0,0,0,54.345,0,1999,10
@@ -38755,7 +38755,7 @@ Nov-99,Darwin,Toronto,Canada,0,0,0,0,0.06,0,0,0.06,0,1999,11
 Nov-99,Darwin,Vancouver,Canada,0,0,0,0,1.604,0,0,1.604,0,1999,11
 Nov-99,Darwin,Wellington,New Zealand,0,0.07,0,1,0,0,1,0.07,0,1999,11
 Nov-99,Darwin,Zurich,Switzerland,26,0,0,14,0,0,40,0,0,1999,11
-Nov-99,Gold Coast/Coolangatta,Hamilton,New Zealand,427,0,0,489,0,0,916,0,0,1999,11
+Nov-99,Gold Coast,Hamilton,New Zealand,427,0,0,489,0,0,916,0,0,1999,11
 Nov-99,Melbourne,Apia,Western Samoa,53,3.348,0,65,2.287,0.267,118,5.635,0.267,1999,11
 Nov-99,Melbourne,Athens,Greece,1348,16.692,2.737,657,12.811,0,2005,29.503,2.737,1999,11
 Nov-99,Melbourne,Atlanta,USA,0,81.089,0,0,0,0,0,81.089,0,1999,11
@@ -39065,8 +39065,8 @@ Dec-99,Darwin,Toronto,Canada,0,0,0,0,0.388,0,0,0.388,0,1999,12
 Dec-99,Darwin,Vancouver,Canada,0,0,0,0,0.578,0,0,0.578,0,1999,12
 Dec-99,Darwin,Wellington,New Zealand,0,0,0,2,0,0,2,0,0,1999,12
 Dec-99,Darwin,Zurich,Switzerland,10,0,0,11,0,0,21,0,0,1999,12
-Dec-99,Gold Coast/Coolangatta,Hamilton,New Zealand,346,0,0,455,0,0,801,0,0,1999,12
-Dec-99,Gold Coast/Coolangatta,Palmerston,New Zealand,109,0,0,103,0,0,212,0,0,1999,12
+Dec-99,Gold Coast,Hamilton,New Zealand,346,0,0,455,0,0,801,0,0,1999,12
+Dec-99,Gold Coast,Palmerston,New Zealand,109,0,0,103,0,0,212,0,0,1999,12
 Dec-99,Melbourne,Amsterdam,Netherlands,0,6.104,0,0,0,0,0,6.104,0,1999,12
 Dec-99,Melbourne,Apia,Western Samoa,103,1.001,0.196,112,2.246,0.024,215,3.247,0.22,1999,12
 Dec-99,Melbourne,Athens,Greece,1382,22.829,1.315,806,11.103,0,2188,33.932,1.315,1999,12
@@ -39366,8 +39366,8 @@ Jan-00,Darwin,Toronto,Canada,0,0,0,0,0.89,0,0,0.89,0,2000,1
 Jan-00,Darwin,Vancouver,Canada,0,0,0,0,0.53,0,0,0.53,0,2000,1
 Jan-00,Darwin,Wellington,New Zealand,0,0.586,0,16,0,0,16,0.586,0,2000,1
 Jan-00,Darwin,Zurich,Switzerland,10,0,0,10,0,0,20,0,0,2000,1
-Jan-00,Gold Coast/Coolangatta,Hamilton,New Zealand,474,0,0,395,0,0,869,0,0,2000,1
-Jan-00,Gold Coast/Coolangatta,Palmerston,New Zealand,227,0,0,207,0,0,434,0,0,2000,1
+Jan-00,Gold Coast,Hamilton,New Zealand,474,0,0,395,0,0,869,0,0,2000,1
+Jan-00,Gold Coast,Palmerston,New Zealand,227,0,0,207,0,0,434,0,0,2000,1
 Jan-00,Melbourne,Apia,Western Samoa,97,0.562,0.045,60,0.419,0.058,157,0.981,0.103,2000,1
 Jan-00,Melbourne,Athens,Greece,950,13.73,0.477,917,4.764,0,1867,18.494,0.477,2000,1
 Jan-00,Melbourne,Atlanta,USA,0,91.163,0,0,0,0,0,91.163,0,2000,1
@@ -39665,8 +39665,8 @@ Feb-00,Darwin,Tokyo,Japan,29,0.504,0,10,0.238,0,39,0.742,0,2000,2
 Feb-00,Darwin,Vancouver,Canada,0,0,0,0,0.376,0,0,0.376,0,2000,2
 Feb-00,Darwin,Wellington,New Zealand,0,0,0,0,0.135,0,0,0.135,0,2000,2
 Feb-00,Darwin,Zurich,Switzerland,11,0,0,5,0,0,16,0,0,2000,2
-Feb-00,Gold Coast/Coolangatta,Hamilton,New Zealand,406,0,0,355,0,0,761,0,0,2000,2
-Feb-00,Gold Coast/Coolangatta,Palmerston,New Zealand,235,0,0,210,0,0,445,0,0,2000,2
+Feb-00,Gold Coast,Hamilton,New Zealand,406,0,0,355,0,0,761,0,0,2000,2
+Feb-00,Gold Coast,Palmerston,New Zealand,235,0,0,210,0,0,445,0,0,2000,2
 Feb-00,Melbourne,Apia,Western Samoa,76,1.504,0.217,17,1.523,0.325,93,3.027,0.542,2000,2
 Feb-00,Melbourne,Athens,Greece,918,17.86,0.597,808,3.745,0,1726,21.605,0.597,2000,2
 Feb-00,Melbourne,Atlanta,USA,0,87.823,0,0,0,0,0,87.823,0,2000,2
@@ -39967,8 +39967,8 @@ Mar-00,Darwin,Tokyo,Japan,30,0.867,0,12,0.164,0,42,1.031,0,2000,3
 Mar-00,Darwin,Toronto,Canada,0,0,0,0,0.885,0,0,0.885,0,2000,3
 Mar-00,Darwin,Wellington,New Zealand,8,0,0,21,0.09,0,29,0.09,0,2000,3
 Mar-00,Darwin,Zurich,Switzerland,4,0,0,11,0,0,15,0,0,2000,3
-Mar-00,Gold Coast/Coolangatta,Hamilton,New Zealand,600,0,0,424,0,0,1024,0,0,2000,3
-Mar-00,Gold Coast/Coolangatta,Palmerston,New Zealand,262,0,0,232,0,0,494,0,0,2000,3
+Mar-00,Gold Coast,Hamilton,New Zealand,600,0,0,424,0,0,1024,0,0,2000,3
+Mar-00,Gold Coast,Palmerston,New Zealand,262,0,0,232,0,0,494,0,0,2000,3
 Mar-00,Melbourne,Apia,Western Samoa,36,2.872,0.216,34,1.122,0.126,70,3.994,0.342,2000,3
 Mar-00,Melbourne,Athens,Greece,639,16.161,0.43,928,9.228,0,1567,25.389,0.43,2000,3
 Mar-00,Melbourne,Atlanta,USA,0,82.653,0,0,0,0,0,82.653,0,2000,3
@@ -40276,8 +40276,8 @@ Apr-00,Darwin,Toronto,Canada,0,0,0,0,0.435,0,0,0.435,0,2000,4
 Apr-00,Darwin,Vancouver,Canada,0,0,0,0,0.069,0,0,0.069,0,2000,4
 Apr-00,Darwin,Wellington,New Zealand,0,0,0,0,1.77,0,0,1.77,0,2000,4
 Apr-00,Darwin,Zurich,Switzerland,11,0,0,17,0,0,28,0,0,2000,4
-Apr-00,Gold Coast/Coolangatta,Hamilton,New Zealand,1017,0,0,925,0,0,1942,0,0,2000,4
-Apr-00,Gold Coast/Coolangatta,Palmerston,New Zealand,405,0,0,362,0,0,767,0,0,2000,4
+Apr-00,Gold Coast,Hamilton,New Zealand,1017,0,0,925,0,0,1942,0,0,2000,4
+Apr-00,Gold Coast,Palmerston,New Zealand,405,0,0,362,0,0,767,0,0,2000,4
 Apr-00,Melbourne,Apia,Western Samoa,34,6.557,0.213,51,1.232,0.237,85,7.789,0.45,2000,4
 Apr-00,Melbourne,Athens,Greece,372,8.892,8.762,980,7.586,0,1352,16.478,8.762,2000,4
 Apr-00,Melbourne,Atlanta,USA,0,112.373,0,0,0,0,0,112.373,0,2000,4
@@ -40579,8 +40579,8 @@ May-00,Darwin,Singapore,Singapore,1608,16.133,0.032,1444,25.557,0.221,3052,41.69
 May-00,Darwin,Tokyo,Japan,15,0.593,0,56,0.914,0.006,71,1.507,0.006,2000,5
 May-00,Darwin,Wellington,New Zealand,0,1.464,0,0,0.143,0,0,1.607,0,2000,5
 May-00,Darwin,Zurich,Switzerland,16,0,0,29,0,0,45,0,0,2000,5
-May-00,Gold Coast/Coolangatta,Hamilton,New Zealand,727,0,0,551,0,0,1278,0,0,2000,5
-May-00,Gold Coast/Coolangatta,Palmerston,New Zealand,313,0,0,261,0,0,574,0,0,2000,5
+May-00,Gold Coast,Hamilton,New Zealand,727,0,0,551,0,0,1278,0,0,2000,5
+May-00,Gold Coast,Palmerston,New Zealand,313,0,0,261,0,0,574,0,0,2000,5
 May-00,Melbourne,Apia,Western Samoa,64,10.402,0.299,91,2.663,0.376,155,13.065,0.675,2000,5
 May-00,Melbourne,Athens,Greece,510,21.037,4.586,1171,3.611,0,1681,24.648,4.586,2000,5
 May-00,Melbourne,Atlanta,USA,0,60.923,0,0,0,0,0,60.923,0,2000,5
@@ -40893,8 +40893,8 @@ Jun-00,Darwin,Toronto,Canada,0,0,0,0,0.075,0,0,0.075,0,2000,6
 Jun-00,Darwin,Vancouver,Canada,0,0,0,0,0.612,0,0,0.612,0,2000,6
 Jun-00,Darwin,Wellington,New Zealand,0,0.249,0,0,0.499,0,0,0.748,0,2000,6
 Jun-00,Darwin,Zurich,Switzerland,18,0,0,26,0,0,44,0,0,2000,6
-Jun-00,Gold Coast/Coolangatta,Hamilton,New Zealand,1060,0,0,798,0,0,1858,0,0,2000,6
-Jun-00,Gold Coast/Coolangatta,Palmerston,New Zealand,556,0,0,454,0,0,1010,0,0,2000,6
+Jun-00,Gold Coast,Hamilton,New Zealand,1060,0,0,798,0,0,1858,0,0,2000,6
+Jun-00,Gold Coast,Palmerston,New Zealand,556,0,0,454,0,0,1010,0,0,2000,6
 Jun-00,Melbourne,Apia,Western Samoa,79,3.726,0.285,47,0.903,0.125,126,4.629,0.41,2000,6
 Jun-00,Melbourne,Athens,Greece,670,18.241,4.409,923,3.409,0,1593,21.65,4.409,2000,6
 Jun-00,Melbourne,Atlanta,USA,0,79.788,0,0,0,0,0,79.788,0,2000,6
@@ -41187,8 +41187,8 @@ Jul-00,Darwin,Tokyo,Japan,57,0.189,0,23,0.11,0,80,0.299,0,2000,7
 Jul-00,Darwin,Toronto,Canada,1,0,0,0,0.053,0,1,0.053,0,2000,7
 Jul-00,Darwin,Vancouver,Canada,0,0,0,0,0.055,0,0,0.055,0,2000,7
 Jul-00,Darwin,Wellington,New Zealand,1,0.589,0,0,0,0,1,0.589,0,2000,7
-Jul-00,Gold Coast/Coolangatta,Hamilton,New Zealand,1069,0,0,985,0,0,2054,0,0,2000,7
-Jul-00,Gold Coast/Coolangatta,Palmerston,New Zealand,444,0,0,443,0,0,887,0,0,2000,7
+Jul-00,Gold Coast,Hamilton,New Zealand,1069,0,0,985,0,0,2054,0,0,2000,7
+Jul-00,Gold Coast,Palmerston,New Zealand,444,0,0,443,0,0,887,0,0,2000,7
 Jul-00,Melbourne,Abu Dhabi,United Arab Emirates,576,27.219,0.022,309,16.236,0,885,43.455,0.022,2000,7
 Jul-00,Melbourne,Apia,Western Samoa,124,2.146,0.271,34,2.171,0.227,158,4.317,0.498,2000,7
 Jul-00,Melbourne,Athens,Greece,1095,19.169,7.985,859,5.86,0,1954,25.029,7.985,2000,7
@@ -41470,8 +41470,8 @@ Aug-00,Darwin,Singapore,Singapore,2323,21.344,0.085,2310,29.801,0.322,4633,51.14
 Aug-00,Darwin,Tokyo,Japan,72,1.809,0,83,0.365,0,155,2.174,0,2000,8
 Aug-00,Darwin,Toronto,Canada,0,0.524,0,0,0.172,0,0,0.696,0,2000,8
 Aug-00,Darwin,Vancouver,Canada,0,0,0,0,0.419,0,0,0.419,0,2000,8
-Aug-00,Gold Coast/Coolangatta,Hamilton,New Zealand,997,0,0,899,0,0,1896,0,0,2000,8
-Aug-00,Gold Coast/Coolangatta,Palmerston,New Zealand,555,0,0,523,0,0,1078,0,0,2000,8
+Aug-00,Gold Coast,Hamilton,New Zealand,997,0,0,899,0,0,1896,0,0,2000,8
+Aug-00,Gold Coast,Palmerston,New Zealand,555,0,0,523,0,0,1078,0,0,2000,8
 Aug-00,Melbourne,Abu Dhabi,United Arab Emirates,1139,28.018,0.025,377,42.566,0.01,1516,70.584,0.035,2000,8
 Aug-00,Melbourne,Apia,Western Samoa,59,2.406,0.251,173,1.904,0.201,232,4.31,0.452,2000,8
 Aug-00,Melbourne,Athens,Greece,1008,12.65,4.896,728,6.467,0,1736,19.117,4.896,2000,8
@@ -41756,8 +41756,8 @@ Sep-00,Darwin,Rome,Italy,0,0,0,2,0,0,2,0,0,2000,9
 Sep-00,Darwin,Singapore,Singapore,1950,21.585,0.121,1553,22.239,0.231,3503,43.824,0.352,2000,9
 Sep-00,Darwin,Tokyo,Japan,80,0.349,0,18,0.051,0,98,0.4,0,2000,9
 Sep-00,Darwin,Toronto,Canada,0,0,0,0,0.344,0,0,0.344,0,2000,9
-Sep-00,Gold Coast/Coolangatta,Hamilton,New Zealand,1026,0,0,996,0,0,2022,0,0,2000,9
-Sep-00,Gold Coast/Coolangatta,Palmerston,New Zealand,745,0,0,556,0,0,1301,0,0,2000,9
+Sep-00,Gold Coast,Hamilton,New Zealand,1026,0,0,996,0,0,2022,0,0,2000,9
+Sep-00,Gold Coast,Palmerston,New Zealand,745,0,0,556,0,0,1301,0,0,2000,9
 Sep-00,Melbourne,Abu Dhabi,United Arab Emirates,679,50.619,0,418,53.644,0,1097,104.263,0,2000,9
 Sep-00,Melbourne,Apia,Western Samoa,38,1.549,0.237,38,0.551,0.271,76,2.1,0.508,2000,9
 Sep-00,Melbourne,Athens,Greece,835,9.628,6.07,691,5.971,0,1526,15.599,6.07,2000,9
@@ -42047,8 +42047,8 @@ Oct-00,Darwin,Singapore,Singapore,2342,26.303,0.32,1562,35.482,0.237,3904,61.785
 Oct-00,Darwin,Tokyo,Japan,49,0.232,0,20,0.015,0,69,0.247,0,2000,10
 Oct-00,Darwin,Vancouver,Canada,0,0,0,0,0.224,0,0,0.224,0,2000,10
 Oct-00,Darwin,Wellington,New Zealand,1,0.035,0,0,0,0,1,0.035,0,2000,10
-Oct-00,Gold Coast/Coolangatta,Hamilton,New Zealand,832,0,0,903,0,0,1735,0,0,2000,10
-Oct-00,Gold Coast/Coolangatta,Palmerston,New Zealand,693,0,0,759,0,0,1452,0,0,2000,10
+Oct-00,Gold Coast,Hamilton,New Zealand,832,0,0,903,0,0,1735,0,0,2000,10
+Oct-00,Gold Coast,Palmerston,New Zealand,693,0,0,759,0,0,1452,0,0,2000,10
 Oct-00,Melbourne,Abu Dhabi,United Arab Emirates,918,41.125,0,201,73.701,0,1119,114.826,0,2000,10
 Oct-00,Melbourne,Apia,Western Samoa,23,4.193,0.152,54,0.708,0,77,4.901,0.152,2000,10
 Oct-00,Melbourne,Athens,Greece,1137,12.668,6.388,417,6.472,0,1554,19.14,6.388,2000,10
@@ -42322,8 +42322,8 @@ Nov-00,Darwin,Singapore,Singapore,2138,22.995,0.162,1677,40.034,0.266,3815,63.02
 Nov-00,Darwin,Tokyo,Japan,23,0.24,0,6,0.865,0,29,1.105,0,2000,11
 Nov-00,Darwin,Vancouver,Canada,0,0.231,0,0,0,0,0,0.231,0,2000,11
 Nov-00,Darwin,Wellington,New Zealand,1,0.006,0,0,0,0,1,0.006,0,2000,11
-Nov-00,Gold Coast/Coolangatta,Hamilton,New Zealand,440,0,0,486,0,0,926,0,0,2000,11
-Nov-00,Gold Coast/Coolangatta,Palmerston,New Zealand,375,0,0,396,0,0,771,0,0,2000,11
+Nov-00,Gold Coast,Hamilton,New Zealand,440,0,0,486,0,0,926,0,0,2000,11
+Nov-00,Gold Coast,Palmerston,New Zealand,375,0,0,396,0,0,771,0,0,2000,11
 Nov-00,Melbourne,Abu Dhabi,United Arab Emirates,1069,56.094,0.018,482,103.466,0,1551,159.56,0.018,2000,11
 Nov-00,Melbourne,Apia,Western Samoa,0,0,0,0,0,0,0,0,0,2000,11
 Nov-00,Melbourne,Athens,Greece,1015,24.771,7.544,603,7.492,0,1618,32.263,7.544,2000,11
@@ -42588,8 +42588,8 @@ Dec-00,Darwin,Singapore,Singapore,1499,15.199,0.049,1764,4.582,0.201,3263,19.781
 Dec-00,Darwin,Tokyo,Japan,33,0.693,0,16,5.635,0,49,6.328,0,2000,12
 Dec-00,Darwin,Vancouver,Canada,0,0,0,0,0.342,0,0,0.342,0,2000,12
 Dec-00,Darwin,Wellington,New Zealand,2,0,0,0,0.046,0,2,0.046,0,2000,12
-Dec-00,Gold Coast/Coolangatta,Hamilton,New Zealand,745,0,0,901,0,0,1646,0,0,2000,12
-Dec-00,Gold Coast/Coolangatta,Palmerston,New Zealand,395,0,0,519,0,0,914,0,0,2000,12
+Dec-00,Gold Coast,Hamilton,New Zealand,745,0,0,901,0,0,1646,0,0,2000,12
+Dec-00,Gold Coast,Palmerston,New Zealand,395,0,0,519,0,0,914,0,0,2000,12
 Dec-00,Melbourne,Abu Dhabi,United Arab Emirates,1830,59.523,0,837,102.327,0,2667,161.85,0,2000,12
 Dec-00,Melbourne,Apia,Western Samoa,0,0,0,0,0,0,0,0,0,2000,12
 Dec-00,Melbourne,Athens,Greece,979,10.272,7.779,857,8.804,0,1836,19.076,7.779,2000,12
@@ -42845,9 +42845,9 @@ Jan-01,Darwin,Taipei,Taiwan,0,0,0,0,0.009,0,0,0.009,0,2001,1
 Jan-01,Darwin,Tokyo,Japan,40,0.332,0,6,6.263,0,46,6.595,0,2001,1
 Jan-01,Darwin,Vancouver,Canada,0,0,0,0,1.291,0,0,1.291,0,2001,1
 Jan-01,Darwin,Wellington,New Zealand,3,0,0,0,0,0,3,0,0,2001,1
-Jan-01,Gold Coast/Coolangatta,Hamilton,New Zealand,768,0,0,664,0,0,1432,0,0,2001,1
-Jan-01,Gold Coast/Coolangatta,Noumea,New Caledonia,765,0,0,411,0,0,1176,0,0,2001,1
-Jan-01,Gold Coast/Coolangatta,Palmerston,New Zealand,383,0,0,381,0,0,764,0,0,2001,1
+Jan-01,Gold Coast,Hamilton,New Zealand,768,0,0,664,0,0,1432,0,0,2001,1
+Jan-01,Gold Coast,Noumea,New Caledonia,765,0,0,411,0,0,1176,0,0,2001,1
+Jan-01,Gold Coast,Palmerston,New Zealand,383,0,0,381,0,0,764,0,0,2001,1
 Jan-01,Melbourne,Abu Dhabi,United Arab Emirates,2249,23.197,0.005,720,101.132,0,2969,124.329,0.005,2001,1
 Jan-01,Melbourne,Apia,Western Samoa,144,1.097,0.058,109,4.177,0.093,253,5.274,0.151,2001,1
 Jan-01,Melbourne,Athens,Greece,1019,14.33,5.305,919,6.903,0,1938,21.233,5.305,2001,1
@@ -43100,9 +43100,9 @@ Feb-01,Darwin,Singapore,Singapore,1541,18.765,0.825,1212,8.556,0.195,2753,27.321
 Feb-01,Darwin,Tokyo,Japan,34,0.346,0,11,0.281,0,45,0.627,0,2001,2
 Feb-01,Darwin,Vancouver,Canada,0,0.68,0,0,0.6,0,0,1.28,0,2001,2
 Feb-01,Darwin,Wellington,New Zealand,5,0,0,0,0,0,5,0,0,2001,2
-Feb-01,Gold Coast/Coolangatta,Hamilton,New Zealand,481,0,0,516,0,0,997,0,0,2001,2
-Feb-01,Gold Coast/Coolangatta,Noumea,New Caledonia,335,0,0,716,0,0,1051,0,0,2001,2
-Feb-01,Gold Coast/Coolangatta,Palmerston,New Zealand,109,0,0,126,0,0,235,0,0,2001,2
+Feb-01,Gold Coast,Hamilton,New Zealand,481,0,0,516,0,0,997,0,0,2001,2
+Feb-01,Gold Coast,Noumea,New Caledonia,335,0,0,716,0,0,1051,0,0,2001,2
+Feb-01,Gold Coast,Palmerston,New Zealand,109,0,0,126,0,0,235,0,0,2001,2
 Feb-01,Melbourne,Abu Dhabi,United Arab Emirates,1630,34.632,0,616,73.995,0,2246,108.627,0,2001,2
 Feb-01,Melbourne,Apia,Western Samoa,57,0.901,0.004,124,1.149,0.094,181,2.05,0.098,2001,2
 Feb-01,Melbourne,Athens,Greece,800,18.347,4.784,845,4.272,0,1645,22.619,4.784,2001,2
@@ -43354,8 +43354,8 @@ Mar-01,Darwin,Singapore,Singapore,1732,8.707,1.21,1590,16.514,0.246,3322,25.221,
 Mar-01,Darwin,Tokyo,Japan,17,0.212,0,1,0.334,0,18,0.546,0,2001,3
 Mar-01,Darwin,Vancouver,Canada,2,0,0,0,0.54,0,2,0.54,0,2001,3
 Mar-01,Darwin,Wellington,New Zealand,9,0.157,0,0,0,0,9,0.157,0,2001,3
-Mar-01,Gold Coast/Coolangatta,Hamilton,New Zealand,737,0,0,574,0,0,1311,0,0,2001,3
-Mar-01,Gold Coast/Coolangatta,Palmerston,New Zealand,513,0,0,454,0,0,967,0,0,2001,3
+Mar-01,Gold Coast,Hamilton,New Zealand,737,0,0,574,0,0,1311,0,0,2001,3
+Mar-01,Gold Coast,Palmerston,New Zealand,513,0,0,454,0,0,967,0,0,2001,3
 Mar-01,Melbourne,Abu Dhabi,United Arab Emirates,858,13.243,0.013,801,50.921,0,1659,64.164,0.013,2001,3
 Mar-01,Melbourne,Apia,Western Samoa,73,0.925,0.002,49,0.945,0.099,122,1.87,0.101,2001,3
 Mar-01,Melbourne,Athens,Greece,698,11.063,2.648,1250,5.589,0,1948,16.652,2.648,2001,3
@@ -43609,8 +43609,8 @@ Apr-01,Darwin,Singapore,Singapore,1618,35.055,1.313,1732,16.187,0.277,3350,51.24
 Apr-01,Darwin,Tokyo,Japan,29,0.684,0,7,0.386,0,36,1.07,0,2001,4
 Apr-01,Darwin,Vancouver,Canada,0,0,0,0,0.08,0,0,0.08,0,2001,4
 Apr-01,Darwin,Wellington,New Zealand,0,0.045,0,1,0,0,1,0.045,0,2001,4
-Apr-01,Gold Coast/Coolangatta,Hamilton,New Zealand,956,0,0,878,0,0,1834,0,0,2001,4
-Apr-01,Gold Coast/Coolangatta,Palmerston,New Zealand,696,0,0,746,0,0,1442,0,0,2001,4
+Apr-01,Gold Coast,Hamilton,New Zealand,956,0,0,878,0,0,1834,0,0,2001,4
+Apr-01,Gold Coast,Palmerston,New Zealand,696,0,0,746,0,0,1442,0,0,2001,4
 Apr-01,Melbourne,Amsterdam,Netherlands,0,0,0,0,2.016,0,0,2.016,0,2001,4
 Apr-01,Melbourne,Athens,Greece,521,6.01,1.965,1129,6.4,0,1650,12.41,1.965,2001,4
 Apr-01,Melbourne,Atlanta,USA,0,122.061,0,0,0,0,0,122.061,0,2001,4
@@ -43866,8 +43866,8 @@ May-01,Darwin,Singapore,Singapore,1703,10.234,1.402,1722,32.894,0.791,3425,43.12
 May-01,Darwin,Tokyo,Japan,54,0.363,0,73,0.344,0,127,0.707,0,2001,5
 May-01,Darwin,Vancouver,Canada,0,0.11,0,0,0.46,0,0,0.57,0,2001,5
 May-01,Darwin,Wellington,New Zealand,2,0.037,0,0,0.135,0,2,0.172,0,2001,5
-May-01,Gold Coast/Coolangatta,Hamilton,New Zealand,822,0,0,640,0,0,1462,0,0,2001,5
-May-01,Gold Coast/Coolangatta,Palmerston,New Zealand,775,0,0,603,0,0,1378,0,0,2001,5
+May-01,Gold Coast,Hamilton,New Zealand,822,0,0,640,0,0,1462,0,0,2001,5
+May-01,Gold Coast,Palmerston,New Zealand,775,0,0,603,0,0,1378,0,0,2001,5
 May-01,Melbourne,Athens,Greece,612,9.85,3.989,1497,5.696,0,2109,15.546,3.989,2001,5
 May-01,Melbourne,Atlanta,USA,0,144.177,0,0,0,0,0,144.177,0,2001,5
 May-01,Melbourne,Auckland,New Zealand,20150,1305.588,30.024,19519,1519.453,50.879,39669,2825.041,80.903,2001,5
@@ -44113,8 +44113,8 @@ Jun-01,Darwin,Paris,France,71,0.096,0,64,0.316,0,135,0.412,0,2001,6
 Jun-01,Darwin,Singapore,Singapore,1784,10.295,1.355,1685,51.354,0.907,3469,61.649,2.262,2001,6
 Jun-01,Darwin,Tokyo,Japan,40,0.126,0,5,0.057,0,45,0.183,0,2001,6
 Jun-01,Darwin,Wellington,New Zealand,2,0.25,0,2,0.01,0,4,0.26,0,2001,6
-Jun-01,Gold Coast/Coolangatta,Hamilton,New Zealand,786,0,0,720,0,0,1506,0,0,2001,6
-Jun-01,Gold Coast/Coolangatta,Palmerston,New Zealand,888,0,0,674,0,0,1562,0,0,2001,6
+Jun-01,Gold Coast,Hamilton,New Zealand,786,0,0,720,0,0,1506,0,0,2001,6
+Jun-01,Gold Coast,Palmerston,New Zealand,888,0,0,674,0,0,1562,0,0,2001,6
 Jun-01,Melbourne,Athens,Greece,792,14.058,4.317,1375,5.139,0,2167,19.197,4.317,2001,6
 Jun-01,Melbourne,Atlanta,USA,0,114.882,0,0,0,0,0,114.882,0,2001,6
 Jun-01,Melbourne,Auckland,New Zealand,17684,958.176,30.339,18324,1324.776,54.348,36008,2282.952,84.687,2001,6
@@ -44362,8 +44362,8 @@ Jul-01,Darwin,Rome,Italy,0,3.624,0,0,0,0,0,3.624,0,2001,7
 Jul-01,Darwin,Singapore,Singapore,2516,15.627,1.029,1779,94.988,1.176,4295,110.615,2.205,2001,7
 Jul-01,Darwin,Tokyo,Japan,54,0.641,0,65,0.196,0,119,0.837,0,2001,7
 Jul-01,Darwin,Wellington,New Zealand,0,0,0,0,0.048,0,0,0.048,0,2001,7
-Jul-01,Gold Coast/Coolangatta,Hamilton,New Zealand,1017,0,0,992,0,0,2009,0,0,2001,7
-Jul-01,Gold Coast/Coolangatta,Palmerston,New Zealand,708,0,0,710,0,0,1418,0,0,2001,7
+Jul-01,Gold Coast,Hamilton,New Zealand,1017,0,0,992,0,0,2009,0,0,2001,7
+Jul-01,Gold Coast,Palmerston,New Zealand,708,0,0,710,0,0,1418,0,0,2001,7
 Jul-01,Melbourne,Athens,Greece,963,15.022,4.027,1164,4.991,0,2127,20.013,4.027,2001,7
 Jul-01,Melbourne,Atlanta,USA,0,67.823,0,0,0,0,0,67.823,0,2001,7
 Jul-01,Melbourne,Auckland,New Zealand,20379,1023.087,27.66,19576,1333.538,47.551,39955,2356.625,75.211,2001,7
@@ -44603,8 +44603,8 @@ Aug-01,Darwin,Rome,Italy,0,0,0,0,0.012,0,0,0.012,0,2001,8
 Aug-01,Darwin,Singapore,Singapore,2157,15.477,1.055,2177,104.401,0.913,4334,119.878,1.968,2001,8
 Aug-01,Darwin,Tokyo,Japan,41,1.689,0,29,0.632,0,70,2.321,0,2001,8
 Aug-01,Darwin,Wellington,New Zealand,0,0.035,0,2,0.172,0,2,0.207,0,2001,8
-Aug-01,Gold Coast/Coolangatta,Hamilton,New Zealand,820,0,0,876,0,0,1696,0,0,2001,8
-Aug-01,Gold Coast/Coolangatta,Palmerston,New Zealand,686,0,0,691,0,0,1377,0,0,2001,8
+Aug-01,Gold Coast,Hamilton,New Zealand,820,0,0,876,0,0,1696,0,0,2001,8
+Aug-01,Gold Coast,Palmerston,New Zealand,686,0,0,691,0,0,1377,0,0,2001,8
 Aug-01,Melbourne,Athens,Greece,1121,11.888,3.918,1091,6.24,0,2212,18.128,3.918,2001,8
 Aug-01,Melbourne,Atlanta,USA,0,66.707,0,0,0,0,0,66.707,0,2001,8
 Aug-01,Melbourne,Auckland,New Zealand,18429,1067.757,27.532,18572,1465.454,69.739,37001,2533.211,97.271,2001,8
@@ -44843,8 +44843,8 @@ Sep-01,Darwin,Paris,France,139,0.014,0,88,0.512,0,227,0.526,0,2001,9
 Sep-01,Darwin,Singapore,Singapore,2539,14.202,1.086,1748,89.678,0.892,4287,103.88,1.978,2001,9
 Sep-01,Darwin,Tokyo,Japan,56,0.176,0,30,0.249,0.006,86,0.425,0.006,2001,9
 Sep-01,Darwin,Wellington,New Zealand,0,0,0,1,0.035,0,1,0.035,0,2001,9
-Sep-01,Gold Coast/Coolangatta,Hamilton,New Zealand,1024,0,0,1081,0,0,2105,0,0,2001,9
-Sep-01,Gold Coast/Coolangatta,Palmerston,New Zealand,908,0,0,844,0,0,1752,0,0,2001,9
+Sep-01,Gold Coast,Hamilton,New Zealand,1024,0,0,1081,0,0,2105,0,0,2001,9
+Sep-01,Gold Coast,Palmerston,New Zealand,908,0,0,844,0,0,1752,0,0,2001,9
 Sep-01,Melbourne,Athens,Greece,1305,12.496,3.77,829,4.676,0,2134,17.172,3.77,2001,9
 Sep-01,Melbourne,Atlanta,USA,0,75.949,0,0,0,0,0,75.949,0,2001,9
 Sep-01,Melbourne,Auckland,New Zealand,19333,1093.209,24.778,19946,1604.394,54.905,39279,2697.603,79.683,2001,9
@@ -45083,8 +45083,8 @@ Oct-01,Darwin,Paris,France,213,0.09,0,144,5.224,0,357,5.314,0,2001,10
 Oct-01,Darwin,Singapore,Singapore,2576,20.066,0.953,1462,87.082,0.281,4038,107.148,1.234,2001,10
 Oct-01,Darwin,Tokyo,Japan,59,0.389,0,15,0.33,0,74,0.719,0,2001,10
 Oct-01,Darwin,Wellington,New Zealand,2,0,0,0,0,0,2,0,0,2001,10
-Oct-01,Gold Coast/Coolangatta,Hamilton,New Zealand,793,0,0,952,0,0,1745,0,0,2001,10
-Oct-01,Gold Coast/Coolangatta,Palmerston,New Zealand,806,0,0,903,0,0,1709,0,0,2001,10
+Oct-01,Gold Coast,Hamilton,New Zealand,793,0,0,952,0,0,1745,0,0,2001,10
+Oct-01,Gold Coast,Palmerston,New Zealand,806,0,0,903,0,0,1709,0,0,2001,10
 Oct-01,Melbourne,Athens,Greece,1259,15.469,4.077,378,4.93,0,1637,20.399,4.077,2001,10
 Oct-01,Melbourne,Atlanta,USA,0,58.195,0,0,0,0,0,58.195,0,2001,10
 Oct-01,Melbourne,Auckland,New Zealand,22611,1128.501,27.097,21893,1471.181,61.453,44504,2599.682,88.55,2001,10
@@ -45323,9 +45323,9 @@ Nov-01,Darwin,Paris,France,121,0.004,0,124,3.206,0,245,3.21,0,2001,11
 Nov-01,Darwin,Rome,Italy,0,0.121,0,0,0.168,0,0,0.289,0,2001,11
 Nov-01,Darwin,Singapore,Singapore,1443,42.588,1.242,1528,101.424,0.308,2971,144.012,1.55,2001,11
 Nov-01,Darwin,Tokyo,Japan,33,0.032,0,7,5.473,0,40,5.505,0,2001,11
-Nov-01,Gold Coast/Coolangatta,Auckland,New Zealand,1041,0,0,973,0,0,2014,0,0,2001,11
-Nov-01,Gold Coast/Coolangatta,Hamilton,New Zealand,620,0,0,676,0,0,1296,0,0,2001,11
-Nov-01,Gold Coast/Coolangatta,Palmerston,New Zealand,363,0,0,381,0,0,744,0,0,2001,11
+Nov-01,Gold Coast,Auckland,New Zealand,1041,0,0,973,0,0,2014,0,0,2001,11
+Nov-01,Gold Coast,Hamilton,New Zealand,620,0,0,676,0,0,1296,0,0,2001,11
+Nov-01,Gold Coast,Palmerston,New Zealand,363,0,0,381,0,0,744,0,0,2001,11
 Nov-01,Melbourne,Athens,Greece,827,9.587,4.331,428,8.575,0,1255,18.162,4.331,2001,11
 Nov-01,Melbourne,Atlanta,USA,0,50.915,0,0,0,0,0,50.915,0,2001,11
 Nov-01,Melbourne,Auckland,New Zealand,22591,1465.076,53.212,23433,1488.973,71.533,46024,2954.049,124.745,2001,11
@@ -45563,9 +45563,9 @@ Dec-01,Darwin,Rome,Italy,0,0,0,2,0,0,2,0,0,2001,12
 Dec-01,Darwin,Singapore,Singapore,668,8.806,1.645,930,8.171,1.147,1598,16.977,2.792,2001,12
 Dec-01,Darwin,Tokyo,Japan,0,0,0,0,0,0.044,0,0,0.044,2001,12
 Dec-01,Darwin,Wellington,New Zealand,3,0,0,3,0,0,6,0,0,2001,12
-Dec-01,Gold Coast/Coolangatta,Auckland,New Zealand,2014,0,0,2150,0,0,4164,0,0,2001,12
-Dec-01,Gold Coast/Coolangatta,Hamilton,New Zealand,815,0,0,912,0,0,1727,0,0,2001,12
-Dec-01,Gold Coast/Coolangatta,Palmerston,New Zealand,302,0,0,406,0,0,708,0,0,2001,12
+Dec-01,Gold Coast,Auckland,New Zealand,2014,0,0,2150,0,0,4164,0,0,2001,12
+Dec-01,Gold Coast,Hamilton,New Zealand,815,0,0,912,0,0,1727,0,0,2001,12
+Dec-01,Gold Coast,Palmerston,New Zealand,302,0,0,406,0,0,708,0,0,2001,12
 Dec-01,Melbourne,Athens,Greece,848,3.619,6.889,746,26.966,0,1594,30.585,6.889,2001,12
 Dec-01,Melbourne,Atlanta,USA,0,79.069,0,0,0,0,0,79.069,0,2001,12
 Dec-01,Melbourne,Auckland,New Zealand,22004,1339.064,73.395,26646,1492.409,77.468,48650,2831.473,150.863,2001,12
@@ -45802,9 +45802,9 @@ Jan-02,Darwin,Rome,Italy,0,0,0,1,0,0,1,0,0,2002,1
 Jan-02,Darwin,Singapore,Singapore,847,7.181,2.501,714,15.029,0.65,1561,22.21,3.151,2002,1
 Jan-02,Darwin,Tokyo,Japan,0,0.033,0,0,0,0.03,0,0.033,0.03,2002,1
 Jan-02,Darwin,Wellington,New Zealand,4,0.01,0,3,0.01,0,7,0.02,0,2002,1
-Jan-02,Gold Coast/Coolangatta,Auckland,New Zealand,2394,0,0,2481,0,0,4875,0,0,2002,1
-Jan-02,Gold Coast/Coolangatta,Hamilton,New Zealand,857,0,0,799,0,0,1656,0,0,2002,1
-Jan-02,Gold Coast/Coolangatta,Palmerston,New Zealand,469,0,0,530,0,0,999,0,0,2002,1
+Jan-02,Gold Coast,Auckland,New Zealand,2394,0,0,2481,0,0,4875,0,0,2002,1
+Jan-02,Gold Coast,Hamilton,New Zealand,857,0,0,799,0,0,1656,0,0,2002,1
+Jan-02,Gold Coast,Palmerston,New Zealand,469,0,0,530,0,0,999,0,0,2002,1
 Jan-02,Melbourne,Athens,Greece,856,3.887,1.085,715,4.793,0,1571,8.68,1.085,2002,1
 Jan-02,Melbourne,Atlanta,USA,0,56.598,0,0,0,0,0,56.598,0,2002,1
 Jan-02,Melbourne,Auckland,New Zealand,28183,1282.796,42.197,26455,1065.65,47.857,54638,2348.446,90.054,2002,1
@@ -46041,9 +46041,9 @@ Feb-02,Darwin,Rome,Italy,0,0,0,2,0,0,2,0,0,2002,2
 Feb-02,Darwin,Singapore,Singapore,906,7.62,2.601,783,10.466,0.902,1689,18.086,3.503,2002,2
 Feb-02,Darwin,Tokyo,Japan,0,0.005,0,0,0,0.079,0,0.005,0.079,2002,2
 Feb-02,Darwin,Wellington,New Zealand,1,0,0,0,0,0,1,0,0,2002,2
-Feb-02,Gold Coast/Coolangatta,Auckland,New Zealand,2183,0,0,2116,0,0,4299,0,0,2002,2
-Feb-02,Gold Coast/Coolangatta,Hamilton,New Zealand,332,0,0,315,0,0,647,0,0,2002,2
-Feb-02,Gold Coast/Coolangatta,Palmerston,New Zealand,360,0,0,305,0,0,665,0,0,2002,2
+Feb-02,Gold Coast,Auckland,New Zealand,2183,0,0,2116,0,0,4299,0,0,2002,2
+Feb-02,Gold Coast,Hamilton,New Zealand,332,0,0,315,0,0,647,0,0,2002,2
+Feb-02,Gold Coast,Palmerston,New Zealand,360,0,0,305,0,0,665,0,0,2002,2
 Feb-02,Melbourne,Athens,Greece,761,8.062,2.542,611,2.539,0,1372,10.601,2.542,2002,2
 Feb-02,Melbourne,Atlanta,USA,0,114.194,0,0,0,0,0,114.194,0,2002,2
 Feb-02,Melbourne,Auckland,New Zealand,23110,1479.524,32.753,22260,1505.336,50.005,45370,2984.86,82.758,2002,2
@@ -46279,10 +46279,10 @@ Mar-02,Darwin,Paris,France,3,0.045,0,38,0.046,0,41,0.091,0,2002,3
 Mar-02,Darwin,Singapore,Singapore,1077,18.375,1.769,1132,15.458,0.788,2209,33.833,2.557,2002,3
 Mar-02,Darwin,Tokyo,Japan,1,0.036,0,1,0.172,0.05,2,0.208,0.05,2002,3
 Mar-02,Darwin,Wellington,New Zealand,0,0,0,2,0,0,2,0,0,2002,3
-Mar-02,Gold Coast/Coolangatta,Auckland,New Zealand,3011,0,0,2626,0,0,5637,0,0,2002,3
-Mar-02,Gold Coast/Coolangatta,Dunedin,New Zealand,132,0,0,105,0,0,237,0,0,2002,3
-Mar-02,Gold Coast/Coolangatta,Hamilton,New Zealand,628,0,0,516,0,0,1144,0,0,2002,3
-Mar-02,Gold Coast/Coolangatta,Palmerston,New Zealand,477,0,0,443,0,0,920,0,0,2002,3
+Mar-02,Gold Coast,Auckland,New Zealand,3011,0,0,2626,0,0,5637,0,0,2002,3
+Mar-02,Gold Coast,Dunedin,New Zealand,132,0,0,105,0,0,237,0,0,2002,3
+Mar-02,Gold Coast,Hamilton,New Zealand,628,0,0,516,0,0,1144,0,0,2002,3
+Mar-02,Gold Coast,Palmerston,New Zealand,477,0,0,443,0,0,920,0,0,2002,3
 Mar-02,Melbourne,Athens,Greece,630,6.994,2.112,990,3.59,0,1620,10.584,2.112,2002,3
 Mar-02,Melbourne,Atlanta,USA,0,94.022,0,0,0,0,0,94.022,0,2002,3
 Mar-02,Melbourne,Auckland,New Zealand,29592,1388.777,37.321,26799,1586.656,66.203,56391,2975.433,103.524,2002,3
@@ -46514,10 +46514,10 @@ Apr-02,Darwin,Paris,France,4,0.221,0,85,0.299,0,89,0.52,0,2002,4
 Apr-02,Darwin,Rome,Italy,38,0,0,38,0.081,0,76,0.081,0,2002,4
 Apr-02,Darwin,Singapore,Singapore,1253,14.627,1.476,1060,16.134,1.41,2313,30.761,2.886,2002,4
 Apr-02,Darwin,Tokyo,Japan,0,0,0,3,0,0.04,3,0,0.04,2002,4
-Apr-02,Gold Coast/Coolangatta,Auckland,New Zealand,2072,0,0,2118,0,0,4190,0,0,2002,4
-Apr-02,Gold Coast/Coolangatta,Dunedin,New Zealand,415,0,0,328,0,0,743,0,0,2002,4
-Apr-02,Gold Coast/Coolangatta,Hamilton,New Zealand,776,0,0,711,0,0,1487,0,0,2002,4
-Apr-02,Gold Coast/Coolangatta,Palmerston,New Zealand,418,0,0,355,0,0,773,0,0,2002,4
+Apr-02,Gold Coast,Auckland,New Zealand,2072,0,0,2118,0,0,4190,0,0,2002,4
+Apr-02,Gold Coast,Dunedin,New Zealand,415,0,0,328,0,0,743,0,0,2002,4
+Apr-02,Gold Coast,Hamilton,New Zealand,776,0,0,711,0,0,1487,0,0,2002,4
+Apr-02,Gold Coast,Palmerston,New Zealand,418,0,0,355,0,0,773,0,0,2002,4
 Apr-02,Melbourne,Athens,Greece,259,7.384,5.376,819,0,0,1078,7.384,5.376,2002,4
 Apr-02,Melbourne,Atlanta,USA,0,61.089,0,0,0,0,0,61.089,0,2002,4
 Apr-02,Melbourne,Auckland,New Zealand,21461,1150.458,29.745,21987,1222.186,58.841,43448,2372.644,88.586,2002,4
@@ -46750,10 +46750,10 @@ May-02,Darwin,Rome,Italy,65,0.182,0,33,0.077,0,98,0.259,0,2002,5
 May-02,Darwin,Singapore,Singapore,1022,18.599,1.963,1163,24.534,5.462,2185,43.133,7.425,2002,5
 May-02,Darwin,Tokyo,Japan,0,0,0,9,0,0.059,9,0,0.059,2002,5
 May-02,Darwin,Wellington,New Zealand,0,0,0,1,0,0,1,0,0,2002,5
-May-02,Gold Coast/Coolangatta,Auckland,New Zealand,1933,0,0,1677,0,0,3610,0,0,2002,5
-May-02,Gold Coast/Coolangatta,Dunedin,New Zealand,492,0,0,449,0,0,941,0,0,2002,5
-May-02,Gold Coast/Coolangatta,Hamilton,New Zealand,713,0,0,712,0,0,1425,0,0,2002,5
-May-02,Gold Coast/Coolangatta,Palmerston,New Zealand,670,0,0,532,0,0,1202,0,0,2002,5
+May-02,Gold Coast,Auckland,New Zealand,1933,0,0,1677,0,0,3610,0,0,2002,5
+May-02,Gold Coast,Dunedin,New Zealand,492,0,0,449,0,0,941,0,0,2002,5
+May-02,Gold Coast,Hamilton,New Zealand,713,0,0,712,0,0,1425,0,0,2002,5
+May-02,Gold Coast,Palmerston,New Zealand,670,0,0,532,0,0,1202,0,0,2002,5
 May-02,Melbourne,Athens,Greece,311,8.699,4.254,1227,2.551,0,1538,11.25,4.254,2002,5
 May-02,Melbourne,Atlanta,USA,0,65.273,0,0,0,0,0,65.273,0,2002,5
 May-02,Melbourne,Auckland,New Zealand,17178,1337.904,38.251,17605,1545.697,58.452,34783,2883.601,96.703,2002,5
@@ -46982,10 +46982,10 @@ Jun-02,Darwin,Rome,Italy,84,0.03,0,39,0,0,123,0.03,0,2002,6
 Jun-02,Darwin,Singapore,Singapore,1062,12.963,1.184,975,13.48,3.763,2037,26.443,4.947,2002,6
 Jun-02,Darwin,Tokyo,Japan,0,0,0,0,0.023,0.042,0,0.023,0.042,2002,6
 Jun-02,Darwin,Wellington,New Zealand,0,0,0,1,0,0,1,0,0,2002,6
-Jun-02,Gold Coast/Coolangatta,Auckland,New Zealand,1969,0,0,1575,0,0,3544,0,0,2002,6
-Jun-02,Gold Coast/Coolangatta,Dunedin,New Zealand,320,0,0,264,0,0,584,0,0,2002,6
-Jun-02,Gold Coast/Coolangatta,Hamilton,New Zealand,1143,0,0,1004,0,0,2147,0,0,2002,6
-Jun-02,Gold Coast/Coolangatta,Palmerston,New Zealand,341,0,0,303,0,0,644,0,0,2002,6
+Jun-02,Gold Coast,Auckland,New Zealand,1969,0,0,1575,0,0,3544,0,0,2002,6
+Jun-02,Gold Coast,Dunedin,New Zealand,320,0,0,264,0,0,584,0,0,2002,6
+Jun-02,Gold Coast,Hamilton,New Zealand,1143,0,0,1004,0,0,2147,0,0,2002,6
+Jun-02,Gold Coast,Palmerston,New Zealand,341,0,0,303,0,0,644,0,0,2002,6
 Jun-02,Melbourne,Athens,Greece,489,6.989,5.684,1058,4.23,0,1547,11.219,5.684,2002,6
 Jun-02,Melbourne,Atlanta,USA,0,141.22,0,0,0,0,0,141.22,0,2002,6
 Jun-02,Melbourne,Auckland,New Zealand,15654,1130.856,35.831,16049,1284.703,47.973,31703,2415.559,83.804,2002,6
@@ -47215,10 +47215,10 @@ Jul-02,Darwin,Rome,Italy,92,0.115,0,51,0.033,0,143,0.148,0,2002,7
 Jul-02,Darwin,Singapore,Singapore,1323,17.308,1.693,1109,64.426,5.809,2432,81.734,7.502,2002,7
 Jul-02,Darwin,Tokyo,Japan,0,0,0,2,0.14,0.035,2,0.14,0.035,2002,7
 Jul-02,Darwin,Wellington,New Zealand,1,0,0,0,0,0,1,0,0,2002,7
-Jul-02,Gold Coast/Coolangatta,Auckland,New Zealand,2645,0,0,2500,0,0,5145,0,0,2002,7
-Jul-02,Gold Coast/Coolangatta,Dunedin,New Zealand,647,0,0,651,0,0,1298,0,0,2002,7
-Jul-02,Gold Coast/Coolangatta,Hamilton,New Zealand,911,0,0,900,0,0,1811,0,0,2002,7
-Jul-02,Gold Coast/Coolangatta,Palmerston,New Zealand,568,0,0,496,0,0,1064,0,0,2002,7
+Jul-02,Gold Coast,Auckland,New Zealand,2645,0,0,2500,0,0,5145,0,0,2002,7
+Jul-02,Gold Coast,Dunedin,New Zealand,647,0,0,651,0,0,1298,0,0,2002,7
+Jul-02,Gold Coast,Hamilton,New Zealand,911,0,0,900,0,0,1811,0,0,2002,7
+Jul-02,Gold Coast,Palmerston,New Zealand,568,0,0,496,0,0,1064,0,0,2002,7
 Jul-02,Melbourne,Athens,Greece,823,10.567,4.55,988,2.622,0,1811,13.189,4.55,2002,7
 Jul-02,Melbourne,Atlanta,USA,0,55.333,0,0,0,0,0,55.333,0,2002,7
 Jul-02,Melbourne,Auckland,New Zealand,17053,1257.888,36.866,17806,1253.55,47.975,34859,2511.438,84.841,2002,7
@@ -47450,10 +47450,10 @@ Aug-02,Darwin,Rome,Italy,154,0,0,121,0.004,0,275,0.004,0,2002,8
 Aug-02,Darwin,Singapore,Singapore,1203,23.665,1.396,1092,43.785,1.768,2295,67.45,3.164,2002,8
 Aug-02,Darwin,Tokyo,Japan,2,0,0,3,0.092,0.015,5,0.092,0.015,2002,8
 Aug-02,Darwin,Wellington,New Zealand,0,0,0,6,0,0,6,0,0,2002,8
-Aug-02,Gold Coast/Coolangatta,Auckland,New Zealand,2523,0,0,2623,0,0,5146,0,0,2002,8
-Aug-02,Gold Coast/Coolangatta,Dunedin,New Zealand,487,0,0,545,0,0,1032,0,0,2002,8
-Aug-02,Gold Coast/Coolangatta,Hamilton,New Zealand,945,0,0,999,0,0,1944,0,0,2002,8
-Aug-02,Gold Coast/Coolangatta,Palmerston,New Zealand,467,0,0,452,0,0,919,0,0,2002,8
+Aug-02,Gold Coast,Auckland,New Zealand,2523,0,0,2623,0,0,5146,0,0,2002,8
+Aug-02,Gold Coast,Dunedin,New Zealand,487,0,0,545,0,0,1032,0,0,2002,8
+Aug-02,Gold Coast,Hamilton,New Zealand,945,0,0,999,0,0,1944,0,0,2002,8
+Aug-02,Gold Coast,Palmerston,New Zealand,467,0,0,452,0,0,919,0,0,2002,8
 Aug-02,Melbourne,Athens,Greece,978,6.945,5.343,962,2.969,0,1940,9.914,5.343,2002,8
 Aug-02,Melbourne,Atlanta,USA,0,116.11,0,0,0,0,0,116.11,0,2002,8
 Aug-02,Melbourne,Auckland,New Zealand,15976,1368.057,27.72,16331,1622.827,49.627,32307,2990.884,77.347,2002,8
@@ -47678,10 +47678,10 @@ Sep-02,Darwin,Paris,France,0,0.192,0,73,0.713,0,73,0.905,0,2002,9
 Sep-02,Darwin,Rome,Italy,71,0,0,50,0.597,0,121,0.597,0,2002,9
 Sep-02,Darwin,Singapore,Singapore,1208,7.591,1.077,855,33.272,0.668,2063,40.863,1.745,2002,9
 Sep-02,Darwin,Tokyo,Japan,0,0,0,2,0,0.025,2,0,0.025,2002,9
-Sep-02,Gold Coast/Coolangatta,Auckland,New Zealand,2898,0,0,3013,0,0,5911,0,0,2002,9
-Sep-02,Gold Coast/Coolangatta,Dunedin,New Zealand,486,0,0,517,0,0,1003,0,0,2002,9
-Sep-02,Gold Coast/Coolangatta,Hamilton,New Zealand,1011,0,0,1114,0,0,2125,0,0,2002,9
-Sep-02,Gold Coast/Coolangatta,Palmerston,New Zealand,493,0,0,486,0,0,979,0,0,2002,9
+Sep-02,Gold Coast,Auckland,New Zealand,2898,0,0,3013,0,0,5911,0,0,2002,9
+Sep-02,Gold Coast,Dunedin,New Zealand,486,0,0,517,0,0,1003,0,0,2002,9
+Sep-02,Gold Coast,Hamilton,New Zealand,1011,0,0,1114,0,0,2125,0,0,2002,9
+Sep-02,Gold Coast,Palmerston,New Zealand,493,0,0,486,0,0,979,0,0,2002,9
 Sep-02,Melbourne,Athens,Greece,912,8.932,5.239,571,2.905,0,1483,11.837,5.239,2002,9
 Sep-02,Melbourne,Atlanta,USA,0,54.285,0,0,0,0,0,54.285,0,2002,9
 Sep-02,Melbourne,Auckland,New Zealand,17611,1444.11,27.911,19573,1463.384,60.792,37184,2907.494,88.703,2002,9
@@ -47900,13 +47900,13 @@ Oct-02,Darwin,Paris,France,0,0.066,0,46,1.234,0,46,1.3,0,2002,10
 Oct-02,Darwin,Rome,Italy,36,0,0,59,0.263,0,95,0.263,0,2002,10
 Oct-02,Darwin,Singapore,Singapore,1237,8.604,1.641,950,22.424,0.77,2187,31.028,2.411,2002,10
 Oct-02,Darwin,Tokyo,Japan,0,0,0,1,0,0.066,1,0,0.066,2002,10
-Oct-02,Gold Coast/Coolangatta,Auckland,New Zealand,3089,0,0,3276,0,0,6365,0,0,2002,10
-Oct-02,Gold Coast/Coolangatta,Christchurch,New Zealand,106,0,0,67,0,0,173,0,0,2002,10
-Oct-02,Gold Coast/Coolangatta,Dunedin,New Zealand,521,0,0,513,0,0,1034,0,0,2002,10
-Oct-02,Gold Coast/Coolangatta,Hamilton,New Zealand,823,0,0,899,0,0,1722,0,0,2002,10
-Oct-02,Gold Coast/Coolangatta,Nagoya,Japan,0,0,0,0,9.534,0,0,9.534,0,2002,10
-Oct-02,Gold Coast/Coolangatta,Osaka,Japan,98,0,0,3,18.477,0,101,18.477,0,2002,10
-Oct-02,Gold Coast/Coolangatta,Palmerston,New Zealand,421,0,0,464,0,0,885,0,0,2002,10
+Oct-02,Gold Coast,Auckland,New Zealand,3089,0,0,3276,0,0,6365,0,0,2002,10
+Oct-02,Gold Coast,Christchurch,New Zealand,106,0,0,67,0,0,173,0,0,2002,10
+Oct-02,Gold Coast,Dunedin,New Zealand,521,0,0,513,0,0,1034,0,0,2002,10
+Oct-02,Gold Coast,Hamilton,New Zealand,823,0,0,899,0,0,1722,0,0,2002,10
+Oct-02,Gold Coast,Nagoya,Japan,0,0,0,0,9.534,0,0,9.534,0,2002,10
+Oct-02,Gold Coast,Osaka,Japan,98,0,0,3,18.477,0,101,18.477,0,2002,10
+Oct-02,Gold Coast,Palmerston,New Zealand,421,0,0,464,0,0,885,0,0,2002,10
 Oct-02,Melbourne,Athens,Greece,0,0,0,0,0,0,0,0,0,2002,10
 Oct-02,Melbourne,Atlanta,USA,0,59.749,0,0,0,0,0,59.749,0,2002,10
 Oct-02,Melbourne,Auckland,New Zealand,22361,1476.413,37.718,22309,1510.618,66.679,44670,2987.031,104.397,2002,10
@@ -48126,16 +48126,16 @@ Nov-02,Darwin,Rome,Italy,53,0.065,0,42,0,0,95,0.065,0,2002,11
 Nov-02,Darwin,Singapore,Singapore,1020,13.466,1.943,1087,29.035,1.316,2107,42.501,3.259,2002,11
 Nov-02,Darwin,Tokyo,Japan,1,10.509,0,0,0.54,0.025,1,11.049,0.025,2002,11
 Nov-02,Darwin,Wellington,New Zealand,1,0,0,2,0.025,0,3,0.025,0,2002,11
-Nov-02,Gold Coast/Coolangatta,Auckland,New Zealand,3239,0,0,3344,0,0,6583,0,0,2002,11
-Nov-02,Gold Coast/Coolangatta,Christchurch,New Zealand,1384,0,0,1169,0,0,2553,0,0,2002,11
-Nov-02,Gold Coast/Coolangatta,Dunedin,New Zealand,315,0,0,246,0,0,561,0,0,2002,11
-Nov-02,Gold Coast/Coolangatta,Fukuoka,Japan,135,0,0,27,0,0,162,0,0,2002,11
-Nov-02,Gold Coast/Coolangatta,Hamilton,New Zealand,878,0,0,784,0,0,1662,0,0,2002,11
-Nov-02,Gold Coast/Coolangatta,Hong Kong,Hong Kong,34,0,0,140,0.04,0,174,0.04,0,2002,11
-Nov-02,Gold Coast/Coolangatta,Nagoya,Japan,454,0,0,546,36.653,0,1000,36.653,0,2002,11
-Nov-02,Gold Coast/Coolangatta,Osaka,Japan,1010,0,0,828,32.387,0,1838,32.387,0,2002,11
-Nov-02,Gold Coast/Coolangatta,Singapore,Singapore,0,0,0,24,0,0,24,0,0,2002,11
-Nov-02,Gold Coast/Coolangatta,Taipei,Taiwan,139,0,0,63,0,0,202,0,0,2002,11
+Nov-02,Gold Coast,Auckland,New Zealand,3239,0,0,3344,0,0,6583,0,0,2002,11
+Nov-02,Gold Coast,Christchurch,New Zealand,1384,0,0,1169,0,0,2553,0,0,2002,11
+Nov-02,Gold Coast,Dunedin,New Zealand,315,0,0,246,0,0,561,0,0,2002,11
+Nov-02,Gold Coast,Fukuoka,Japan,135,0,0,27,0,0,162,0,0,2002,11
+Nov-02,Gold Coast,Hamilton,New Zealand,878,0,0,784,0,0,1662,0,0,2002,11
+Nov-02,Gold Coast,Hong Kong,Hong Kong,34,0,0,140,0.04,0,174,0.04,0,2002,11
+Nov-02,Gold Coast,Nagoya,Japan,454,0,0,546,36.653,0,1000,36.653,0,2002,11
+Nov-02,Gold Coast,Osaka,Japan,1010,0,0,828,32.387,0,1838,32.387,0,2002,11
+Nov-02,Gold Coast,Singapore,Singapore,0,0,0,24,0,0,24,0,0,2002,11
+Nov-02,Gold Coast,Taipei,Taiwan,139,0,0,63,0,0,202,0,0,2002,11
 Nov-02,Melbourne,Athens,Greece,344,0.206,0,32,0.75,0,376,0.956,0,2002,11
 Nov-02,Melbourne,Atlanta,USA,0,117.606,0,0,0,0,0,117.606,0,2002,11
 Nov-02,Melbourne,Auckland,New Zealand,20572,1443.626,47.854,22717,1494.104,56.524,43289,2937.73,104.378,2002,11
@@ -48345,16 +48345,16 @@ Dec-02,Darwin,Rome,Italy,31,0.129,0,20,0,0,51,0.129,0,2002,12
 Dec-02,Darwin,Singapore,Singapore,885,10.484,2.579,971,14.438,2.938,1856,24.922,5.517,2002,12
 Dec-02,Darwin,Tokyo,Japan,4,7.705,0,1,1.033,0.062,5,8.738,0.062,2002,12
 Dec-02,Darwin,Wellington,New Zealand,0,0,0,14,0,0,14,0,0,2002,12
-Dec-02,Gold Coast/Coolangatta,Auckland,New Zealand,2970,0,0,3355,0,0,6325,0,0,2002,12
-Dec-02,Gold Coast/Coolangatta,Christchurch,New Zealand,983,0,0,1156,0,0,2139,0,0,2002,12
-Dec-02,Gold Coast/Coolangatta,Dunedin,New Zealand,203,0,0,310,0,0,513,0,0,2002,12
-Dec-02,Gold Coast/Coolangatta,Fukuoka,Japan,699,0,0,572,0,0,1271,0,0,2002,12
-Dec-02,Gold Coast/Coolangatta,Hamilton,New Zealand,652,0,0,805,0,0,1457,0,0,2002,12
-Dec-02,Gold Coast/Coolangatta,Hong Kong,Hong Kong,57,0,0,446,0,0,503,0,0,2002,12
-Dec-02,Gold Coast/Coolangatta,Nagoya,Japan,1136,0,0,982,0,0,2118,0,0,2002,12
-Dec-02,Gold Coast/Coolangatta,Osaka,Japan,861,10.496,0,622,4,0,1483,14.496,0,2002,12
-Dec-02,Gold Coast/Coolangatta,Singapore,Singapore,0,0,0,666,0,0,666,0,0,2002,12
-Dec-02,Gold Coast/Coolangatta,Taipei,Taiwan,423,0,0,444,0,0,867,0,0,2002,12
+Dec-02,Gold Coast,Auckland,New Zealand,2970,0,0,3355,0,0,6325,0,0,2002,12
+Dec-02,Gold Coast,Christchurch,New Zealand,983,0,0,1156,0,0,2139,0,0,2002,12
+Dec-02,Gold Coast,Dunedin,New Zealand,203,0,0,310,0,0,513,0,0,2002,12
+Dec-02,Gold Coast,Fukuoka,Japan,699,0,0,572,0,0,1271,0,0,2002,12
+Dec-02,Gold Coast,Hamilton,New Zealand,652,0,0,805,0,0,1457,0,0,2002,12
+Dec-02,Gold Coast,Hong Kong,Hong Kong,57,0,0,446,0,0,503,0,0,2002,12
+Dec-02,Gold Coast,Nagoya,Japan,1136,0,0,982,0,0,2118,0,0,2002,12
+Dec-02,Gold Coast,Osaka,Japan,861,10.496,0,622,4,0,1483,14.496,0,2002,12
+Dec-02,Gold Coast,Singapore,Singapore,0,0,0,666,0,0,666,0,0,2002,12
+Dec-02,Gold Coast,Taipei,Taiwan,423,0,0,444,0,0,867,0,0,2002,12
 Dec-02,Melbourne,Atlanta,USA,0,153.321,0,0,0,0,0,153.321,0,2002,12
 Dec-02,Melbourne,Auckland,New Zealand,20392,1302.52,56.806,24036,1343.479,71.115,44428,2645.999,127.921,2002,12
 Dec-02,Melbourne,Bangkok,Thailand,7851,423.554,48.966,9542,544.866,7.063,17393,968.42,56.029,2002,12
@@ -48510,11 +48510,11 @@ Jan-03,Darwin,Bandar Seri Begawan,Brunei,899,3.712,0,544,2.552,0,1443,6.264,0,20
 Jan-03,Darwin,Denpasar,Indonesia,924,0,0,641,0.02,0,1565,0.02,0,2003,1
 Jan-03,Darwin,Kupang,Indonesia,0,0,0,0,0,0,0,0,0,2003,1
 Jan-03,Darwin,Singapore,Singapore,1544,12.786,1.842,1297,6.608,0.223,2841,19.394,2.065,2003,1
-Jan-03,Gold Coast/Coolangatta,Auckland,New Zealand,2912,0,0,3200,0,0,6112,0,0,2003,1
-Jan-03,Gold Coast/Coolangatta,Christchurch,New Zealand,916,0,0,813,0,0,1729,0,0,2003,1
-Jan-03,Gold Coast/Coolangatta,Dunedin,New Zealand,366,0,0,339,0,0,705,0,0,2003,1
-Jan-03,Gold Coast/Coolangatta,Hamilton,New Zealand,452,0,0,430,0,0,882,0,0,2003,1
-Jan-03,Gold Coast/Coolangatta,Osaka,Japan,470,40.425,0,606,0,0,1076,40.425,0,2003,1
+Jan-03,Gold Coast,Auckland,New Zealand,2912,0,0,3200,0,0,6112,0,0,2003,1
+Jan-03,Gold Coast,Christchurch,New Zealand,916,0,0,813,0,0,1729,0,0,2003,1
+Jan-03,Gold Coast,Dunedin,New Zealand,366,0,0,339,0,0,705,0,0,2003,1
+Jan-03,Gold Coast,Hamilton,New Zealand,452,0,0,430,0,0,882,0,0,2003,1
+Jan-03,Gold Coast,Osaka,Japan,470,40.425,0,606,0,0,1076,40.425,0,2003,1
 Jan-03,Melbourne,Atlanta,USA,0,77.622,0,0,0,0,0,77.622,0,2003,1
 Jan-03,Melbourne,Auckland,New Zealand,24583,1214.438,43.375,23615,1075.654,44.564,48198,2290.092,87.939,2003,1
 Jan-03,Melbourne,Bangkok,Thailand,9752,331.036,26.845,8030,506.69,0.046,17782,837.726,26.891,2003,1
@@ -48655,11 +48655,11 @@ Feb-03,Darwin,Bandar Seri Begawan,Brunei,523,2.166,0,361,2.149,0,884,4.315,0,200
 Feb-03,Darwin,Denpasar,Indonesia,698,0,0,755,0,0,1453,0,0,2003,2
 Feb-03,Darwin,Kupang,Indonesia,0,0,0,0,0,0,0,0,0,2003,2
 Feb-03,Darwin,Singapore,Singapore,1290,12.413,1.756,1152,1.7,0.302,2442,14.113,2.058,2003,2
-Feb-03,Gold Coast/Coolangatta,Auckland,New Zealand,2085,0,0,2321,0,0,4406,0,0,2003,2
-Feb-03,Gold Coast/Coolangatta,Christchurch,New Zealand,577,0,0,635,0,0,1212,0,0,2003,2
-Feb-03,Gold Coast/Coolangatta,Dunedin,New Zealand,273,0,0,266,0,0,539,0,0,2003,2
-Feb-03,Gold Coast/Coolangatta,Hamilton,New Zealand,483,0,0,448,0,0,931,0,0,2003,2
-Feb-03,Gold Coast/Coolangatta,Osaka,Japan,918,41.696,0,545,0,0,1463,41.696,0,2003,2
+Feb-03,Gold Coast,Auckland,New Zealand,2085,0,0,2321,0,0,4406,0,0,2003,2
+Feb-03,Gold Coast,Christchurch,New Zealand,577,0,0,635,0,0,1212,0,0,2003,2
+Feb-03,Gold Coast,Dunedin,New Zealand,273,0,0,266,0,0,539,0,0,2003,2
+Feb-03,Gold Coast,Hamilton,New Zealand,483,0,0,448,0,0,931,0,0,2003,2
+Feb-03,Gold Coast,Osaka,Japan,918,41.696,0,545,0,0,1463,41.696,0,2003,2
 Feb-03,Melbourne,Atlanta,USA,0,102.981,0,0,0,0,0,102.981,0,2003,2
 Feb-03,Melbourne,Auckland,New Zealand,20659,1247.998,46.369,21365,1280.625,46.012,42024,2528.623,92.381,2003,2
 Feb-03,Melbourne,Bangkok,Thailand,9379,380.229,23.303,6076,430.445,0,15455,810.674,23.303,2003,2
@@ -48800,11 +48800,11 @@ Mar-03,Darwin,Bandar Seri Begawan,Brunei,421,3.313,0,359,1.241,0,780,4.554,0,200
 Mar-03,Darwin,Denpasar,Indonesia,810,0,0,882,0.145,0,1692,0.145,0,2003,3
 Mar-03,Darwin,Kupang,Indonesia,0,0,0,0,0,0,0,0,0,2003,3
 Mar-03,Darwin,Singapore,Singapore,1524,24.963,3.078,1555,14.521,0.472,3079,39.484,3.55,2003,3
-Mar-03,Gold Coast/Coolangatta,Auckland,New Zealand,2861,0,0,2558,0,0,5419,0,0,2003,3
-Mar-03,Gold Coast/Coolangatta,Christchurch,New Zealand,1034,0,0,869,0,0,1903,0,0,2003,3
-Mar-03,Gold Coast/Coolangatta,Dunedin,New Zealand,404,0,0,374,0,0,778,0,0,2003,3
-Mar-03,Gold Coast/Coolangatta,Hamilton,New Zealand,788,0,0,471,0,0,1259,0,0,2003,3
-Mar-03,Gold Coast/Coolangatta,Osaka,Japan,963,37.03,0,978,0,0,1941,37.03,0,2003,3
+Mar-03,Gold Coast,Auckland,New Zealand,2861,0,0,2558,0,0,5419,0,0,2003,3
+Mar-03,Gold Coast,Christchurch,New Zealand,1034,0,0,869,0,0,1903,0,0,2003,3
+Mar-03,Gold Coast,Dunedin,New Zealand,404,0,0,374,0,0,778,0,0,2003,3
+Mar-03,Gold Coast,Hamilton,New Zealand,788,0,0,471,0,0,1259,0,0,2003,3
+Mar-03,Gold Coast,Osaka,Japan,963,37.03,0,978,0,0,1941,37.03,0,2003,3
 Mar-03,Melbourne,Atlanta,USA,0,72.787,0,0,0,0,0,72.787,0,2003,3
 Mar-03,Melbourne,Auckland,New Zealand,24634,1449.928,43.231,22802,1497.711,79.892,47436,2947.639,123.123,2003,3
 Mar-03,Melbourne,Bangkok,Thailand,8884,454.906,26.051,7910,620.586,0.228,16794,1075.492,26.279,2003,3
@@ -48948,12 +48948,12 @@ Apr-03,Darwin,Bandar Seri Begawan,Brunei,392,4.532,0,356,1.119,0,748,5.651,0,200
 Apr-03,Darwin,Denpasar,Indonesia,806,1.35,0,1184,0.025,0,1990,1.375,0,2003,4
 Apr-03,Darwin,Kupang,Indonesia,0,0,0,0,0,0,0,0,0,2003,4
 Apr-03,Darwin,Singapore,Singapore,1351,14.941,2.524,1296,5.198,0.271,2647,20.139,2.795,2003,4
-Apr-03,Gold Coast/Coolangatta,Auckland,New Zealand,2913,0,0,2970,0,0,5883,0,0,2003,4
-Apr-03,Gold Coast/Coolangatta,Christchurch,New Zealand,1256,0,0,1155,0,0,2411,0,0,2003,4
-Apr-03,Gold Coast/Coolangatta,Dunedin,New Zealand,408,0,0,364,0,0,772,0,0,2003,4
-Apr-03,Gold Coast/Coolangatta,Hamilton,New Zealand,724,0,0,642,0,0,1366,0,0,2003,4
-Apr-03,Gold Coast/Coolangatta,Nagoya,Japan,341,22.604,0,301,0.072,0,642,22.676,0,2003,4
-Apr-03,Gold Coast/Coolangatta,Osaka,Japan,327,36.415,0,449,0,0,776,36.415,0,2003,4
+Apr-03,Gold Coast,Auckland,New Zealand,2913,0,0,2970,0,0,5883,0,0,2003,4
+Apr-03,Gold Coast,Christchurch,New Zealand,1256,0,0,1155,0,0,2411,0,0,2003,4
+Apr-03,Gold Coast,Dunedin,New Zealand,408,0,0,364,0,0,772,0,0,2003,4
+Apr-03,Gold Coast,Hamilton,New Zealand,724,0,0,642,0,0,1366,0,0,2003,4
+Apr-03,Gold Coast,Nagoya,Japan,341,22.604,0,301,0.072,0,642,22.676,0,2003,4
+Apr-03,Gold Coast,Osaka,Japan,327,36.415,0,449,0,0,776,36.415,0,2003,4
 Apr-03,Melbourne,Atlanta,USA,0,69.517,0,0,0,0,0,69.517,0,2003,4
 Apr-03,Melbourne,Auckland,New Zealand,21537,1057.245,46.288,21313,1196.99,45.82,42850,2254.235,92.108,2003,4
 Apr-03,Melbourne,Bangkok,Thailand,7284,412.274,41.27,6425,358.696,0,13709,770.97,41.27,2003,4
@@ -49095,12 +49095,12 @@ May-03,Darwin,Bandar Seri Begawan,Brunei,252,4.08,0,309,2.576,0,561,6.656,0,2003
 May-03,Darwin,Denpasar,Indonesia,869,1.3,0,1419,1.376,0,2288,2.676,0,2003,5
 May-03,Darwin,Kupang,Indonesia,0,0,0,0,0,0,0,0,0,2003,5
 May-03,Darwin,Singapore,Singapore,1478,15.369,2.213,1921,11.409,2.016,3399,26.778,4.229,2003,5
-May-03,Gold Coast/Coolangatta,Auckland,New Zealand,2455,0,0,2364,0,0,4819,0,0,2003,5
-May-03,Gold Coast/Coolangatta,Christchurch,New Zealand,1142,0,0,951,0,0,2093,0,0,2003,5
-May-03,Gold Coast/Coolangatta,Dunedin,New Zealand,370,0,0,325,0,0,695,0,0,2003,5
-May-03,Gold Coast/Coolangatta,Hamilton,New Zealand,830,0,0,711,0,0,1541,0,0,2003,5
-May-03,Gold Coast/Coolangatta,Nagoya,Japan,847,65.902,0,806,0,0,1653,65.902,0,2003,5
-May-03,Gold Coast/Coolangatta,Osaka,Japan,2,0,0,0,0,0,2,0,0,2003,5
+May-03,Gold Coast,Auckland,New Zealand,2455,0,0,2364,0,0,4819,0,0,2003,5
+May-03,Gold Coast,Christchurch,New Zealand,1142,0,0,951,0,0,2093,0,0,2003,5
+May-03,Gold Coast,Dunedin,New Zealand,370,0,0,325,0,0,695,0,0,2003,5
+May-03,Gold Coast,Hamilton,New Zealand,830,0,0,711,0,0,1541,0,0,2003,5
+May-03,Gold Coast,Nagoya,Japan,847,65.902,0,806,0,0,1653,65.902,0,2003,5
+May-03,Gold Coast,Osaka,Japan,2,0,0,0,0,0,2,0,0,2003,5
 May-03,Melbourne,Amsterdam,Netherlands,0,75.585,0,0,4.126,0,0,79.711,0,2003,5
 May-03,Melbourne,Atlanta,USA,0,78.483,0,0,0,0,0,78.483,0,2003,5
 May-03,Melbourne,Auckland,New Zealand,18437,1217.816,39.52,17172,1407.924,45.603,35609,2625.74,85.123,2003,5
@@ -49246,12 +49246,12 @@ Jun-03,Darwin,Bandar Seri Begawan,Brunei,433,3.571,0,681,5.552,0,1114,9.123,0,20
 Jun-03,Darwin,Denpasar,Indonesia,842,0,0,1362,0.5,0,2204,0.5,0,2003,6
 Jun-03,Darwin,Kupang,Indonesia,0,0,0,0,0,0,0,0,0,2003,6
 Jun-03,Darwin,Singapore,Singapore,1822,15.053,1.642,1813,30.555,1.454,3635,45.608,3.096,2003,6
-Jun-03,Gold Coast/Coolangatta,Auckland,New Zealand,2583,0,0,2630,0,0,5213,0,0,2003,6
-Jun-03,Gold Coast/Coolangatta,Christchurch,New Zealand,1274,0,0,1206,0,0,2480,0,0,2003,6
-Jun-03,Gold Coast/Coolangatta,Dunedin,New Zealand,788,0,0,645,0,0,1433,0,0,2003,6
-Jun-03,Gold Coast/Coolangatta,Hamilton,New Zealand,855,0,0,835,0,0,1690,0,0,2003,6
-Jun-03,Gold Coast/Coolangatta,Nagoya,Japan,850,49.447,0,520,0,0,1370,49.447,0,2003,6
-Jun-03,Gold Coast/Coolangatta,Osaka,Japan,78,35.351,0,0,0,0,78,35.351,0,2003,6
+Jun-03,Gold Coast,Auckland,New Zealand,2583,0,0,2630,0,0,5213,0,0,2003,6
+Jun-03,Gold Coast,Christchurch,New Zealand,1274,0,0,1206,0,0,2480,0,0,2003,6
+Jun-03,Gold Coast,Dunedin,New Zealand,788,0,0,645,0,0,1433,0,0,2003,6
+Jun-03,Gold Coast,Hamilton,New Zealand,855,0,0,835,0,0,1690,0,0,2003,6
+Jun-03,Gold Coast,Nagoya,Japan,850,49.447,0,520,0,0,1370,49.447,0,2003,6
+Jun-03,Gold Coast,Osaka,Japan,78,35.351,0,0,0,0,78,35.351,0,2003,6
 Jun-03,Melbourne,Atlanta,USA,0,77.637,0,0,0,0,0,77.637,0,2003,6
 Jun-03,Melbourne,Auckland,New Zealand,15804,1109.375,35.631,17298,1277.861,37.061,33102,2387.236,72.692,2003,6
 Jun-03,Melbourne,Bangkok,Thailand,5772,418.04,40.567,7261,242.115,0.252,13033,660.155,40.819,2003,6
@@ -49398,12 +49398,12 @@ Jul-03,Darwin,Bandar Seri Begawan,Brunei,693,3.271,0,458,1.868,0,1151,5.139,0,20
 Jul-03,Darwin,Denpasar,Indonesia,1335,0,0,1541,0.28,0,2876,0.28,0,2003,7
 Jul-03,Darwin,Kupang,Indonesia,0,0,0,0,0,0,0,0,0,2003,7
 Jul-03,Darwin,Singapore,Singapore,2282,13.201,1.72,1980,85.303,0.325,4262,98.504,2.045,2003,7
-Jul-03,Gold Coast/Coolangatta,Auckland,New Zealand,3241,0,0,2761,0,0,6002,0,0,2003,7
-Jul-03,Gold Coast/Coolangatta,Christchurch,New Zealand,1574,0,0,1387,0,0,2961,0,0,2003,7
-Jul-03,Gold Coast/Coolangatta,Dunedin,New Zealand,998,0,0,1021,0,0,2019,0,0,2003,7
-Jul-03,Gold Coast/Coolangatta,Fukuoka,Japan,98,0.814,0,0,0,0,98,0.814,0,2003,7
-Jul-03,Gold Coast/Coolangatta,Hamilton,New Zealand,944,0,0,627,0,0,1571,0,0,2003,7
-Jul-03,Gold Coast/Coolangatta,Osaka,Japan,708,111.341,0,486,0,0,1194,111.341,0,2003,7
+Jul-03,Gold Coast,Auckland,New Zealand,3241,0,0,2761,0,0,6002,0,0,2003,7
+Jul-03,Gold Coast,Christchurch,New Zealand,1574,0,0,1387,0,0,2961,0,0,2003,7
+Jul-03,Gold Coast,Dunedin,New Zealand,998,0,0,1021,0,0,2019,0,0,2003,7
+Jul-03,Gold Coast,Fukuoka,Japan,98,0.814,0,0,0,0,98,0.814,0,2003,7
+Jul-03,Gold Coast,Hamilton,New Zealand,944,0,0,627,0,0,1571,0,0,2003,7
+Jul-03,Gold Coast,Osaka,Japan,708,111.341,0,486,0,0,1194,111.341,0,2003,7
 Jul-03,Melbourne,Atlanta,USA,0,50.754,0,0,0,0,0,50.754,0,2003,7
 Jul-03,Melbourne,Auckland,New Zealand,18876,1269.25,40.634,17727,1354.911,56.511,36603,2624.161,97.145,2003,7
 Jul-03,Melbourne,Bangkok,Thailand,10059,452.432,39.547,7238,316.818,0,17297,769.25,39.547,2003,7
@@ -49555,12 +49555,12 @@ Aug-03,Darwin,Bandar Seri Begawan,Brunei,620,4.002,0,650,1.632,0,1270,5.634,0,20
 Aug-03,Darwin,Denpasar,Indonesia,1182,1.872,0,1512,0.467,0,2694,2.339,0,2003,8
 Aug-03,Darwin,Kupang,Indonesia,0,0,0,0,0,0,0,0,0,2003,8
 Aug-03,Darwin,Singapore,Singapore,2126,13.645,2.453,2321,77.693,0.493,4447,91.338,2.946,2003,8
-Aug-03,Gold Coast/Coolangatta,Auckland,New Zealand,2715,0,0,2498,0,0,5213,0,0,2003,8
-Aug-03,Gold Coast/Coolangatta,Christchurch,New Zealand,1390,0,0,1595,0,0,2985,0,0,2003,8
-Aug-03,Gold Coast/Coolangatta,Dunedin,New Zealand,813,0,0,855,0,0,1668,0,0,2003,8
-Aug-03,Gold Coast/Coolangatta,Fukuoka,Japan,100,2.215,0,0,0,0,100,2.215,0,2003,8
-Aug-03,Gold Coast/Coolangatta,Hamilton,New Zealand,993,0,0,1194,0,0,2187,0,0,2003,8
-Aug-03,Gold Coast/Coolangatta,Osaka,Japan,361,97.458,0,403,0,0,764,97.458,0,2003,8
+Aug-03,Gold Coast,Auckland,New Zealand,2715,0,0,2498,0,0,5213,0,0,2003,8
+Aug-03,Gold Coast,Christchurch,New Zealand,1390,0,0,1595,0,0,2985,0,0,2003,8
+Aug-03,Gold Coast,Dunedin,New Zealand,813,0,0,855,0,0,1668,0,0,2003,8
+Aug-03,Gold Coast,Fukuoka,Japan,100,2.215,0,0,0,0,100,2.215,0,2003,8
+Aug-03,Gold Coast,Hamilton,New Zealand,993,0,0,1194,0,0,2187,0,0,2003,8
+Aug-03,Gold Coast,Osaka,Japan,361,97.458,0,403,0,0,764,97.458,0,2003,8
 Aug-03,Melbourne,Atlanta,USA,0,89.019,0,0,0,0,0,89.019,0,2003,8
 Aug-03,Melbourne,Auckland,New Zealand,19396,1327.999,43.547,19677,1640.257,40.728,39073,2968.256,84.275,2003,8
 Aug-03,Melbourne,Bangkok,Thailand,7504,443.154,44.136,7123,328.14,1.101,14627,771.294,45.237,2003,8
@@ -49711,12 +49711,12 @@ Sep-03,Darwin,Bandar Seri Begawan,Brunei,314,4.614,0,511,3.55,0,825,8.164,0,2003
 Sep-03,Darwin,Denpasar,Indonesia,997,1.139,0,1077,0.148,0,2074,1.287,0,2003,9
 Sep-03,Darwin,Kupang,Indonesia,0,0,0,0,0,0,0,0,0,2003,9
 Sep-03,Darwin,Singapore,Singapore,2049,10.146,2.066,1583,87.299,0.312,3632,97.445,2.378,2003,9
-Sep-03,Gold Coast/Coolangatta,Auckland,New Zealand,3215,0,0,3122,0,0,6337,0,0,2003,9
-Sep-03,Gold Coast/Coolangatta,Christchurch,New Zealand,1463,0,0,1617,0,0,3080,0,0,2003,9
-Sep-03,Gold Coast/Coolangatta,Dunedin,New Zealand,853,0,0,822,0,0,1675,0,0,2003,9
-Sep-03,Gold Coast/Coolangatta,Fukuoka,Japan,154,1.086,0,0,0,0,154,1.086,0,2003,9
-Sep-03,Gold Coast/Coolangatta,Hamilton,New Zealand,841,0,0,875,0,0,1716,0,0,2003,9
-Sep-03,Gold Coast/Coolangatta,Osaka,Japan,576,95.666,0,459,0,0,1035,95.666,0,2003,9
+Sep-03,Gold Coast,Auckland,New Zealand,3215,0,0,3122,0,0,6337,0,0,2003,9
+Sep-03,Gold Coast,Christchurch,New Zealand,1463,0,0,1617,0,0,3080,0,0,2003,9
+Sep-03,Gold Coast,Dunedin,New Zealand,853,0,0,822,0,0,1675,0,0,2003,9
+Sep-03,Gold Coast,Fukuoka,Japan,154,1.086,0,0,0,0,154,1.086,0,2003,9
+Sep-03,Gold Coast,Hamilton,New Zealand,841,0,0,875,0,0,1716,0,0,2003,9
+Sep-03,Gold Coast,Osaka,Japan,576,95.666,0,459,0,0,1035,95.666,0,2003,9
 Sep-03,Melbourne,Amsterdam,Netherlands,0,0,0,0,0,0,0,0,0,2003,9
 Sep-03,Melbourne,Atlanta,USA,0,54.645,0,0,0,0,0,54.645,0,2003,9
 Sep-03,Melbourne,Auckland,New Zealand,22308,1233.075,37.076,24189,1473.187,46.37,46497,2706.262,83.446,2003,9
@@ -49869,12 +49869,12 @@ Oct-03,Darwin,Bandar Seri Begawan,Brunei,558,5.787,0,387,16.222,0,945,22.009,0,2
 Oct-03,Darwin,Denpasar,Indonesia,1276,0,0,1139,0.36,0,2415,0.36,0,2003,10
 Oct-03,Darwin,Kupang,Indonesia,0,0,0,0,0,0,0,0,0,2003,10
 Oct-03,Darwin,Singapore,Singapore,2006,23.301,2.183,1528,45.933,0.238,3534,69.234,2.421,2003,10
-Oct-03,Gold Coast/Coolangatta,Auckland,New Zealand,2773,0,0,2916,0,0,5689,0,0,2003,10
-Oct-03,Gold Coast/Coolangatta,Christchurch,New Zealand,1153,0,0,1199,0,0,2352,0,0,2003,10
-Oct-03,Gold Coast/Coolangatta,Dunedin,New Zealand,717,0,0,769,0,0,1486,0,0,2003,10
-Oct-03,Gold Coast/Coolangatta,Fukuoka,Japan,147,1.881,0,0,0,0,147,1.881,0,2003,10
-Oct-03,Gold Coast/Coolangatta,Hamilton,New Zealand,769,0,0,947,0,0,1716,0,0,2003,10
-Oct-03,Gold Coast/Coolangatta,Osaka,Japan,583,104.685,0,612,0,0,1195,104.685,0,2003,10
+Oct-03,Gold Coast,Auckland,New Zealand,2773,0,0,2916,0,0,5689,0,0,2003,10
+Oct-03,Gold Coast,Christchurch,New Zealand,1153,0,0,1199,0,0,2352,0,0,2003,10
+Oct-03,Gold Coast,Dunedin,New Zealand,717,0,0,769,0,0,1486,0,0,2003,10
+Oct-03,Gold Coast,Fukuoka,Japan,147,1.881,0,0,0,0,147,1.881,0,2003,10
+Oct-03,Gold Coast,Hamilton,New Zealand,769,0,0,947,0,0,1716,0,0,2003,10
+Oct-03,Gold Coast,Osaka,Japan,583,104.685,0,612,0,0,1195,104.685,0,2003,10
 Oct-03,Melbourne,Atlanta,USA,0,74.616,0,0,0,0,0,74.616,0,2003,10
 Oct-03,Melbourne,Auckland,New Zealand,26448,1350.523,43.969,24607,1639.19,55.101,51055,2989.713,99.07,2003,10
 Oct-03,Melbourne,Bangkok,Thailand,7424,448.827,46.802,11289,515.928,0.156,18713,964.755,46.958,2003,10
@@ -50023,11 +50023,11 @@ Nov-03,Darwin,Bangkok,Thailand,0,0,0,2,0,0,2,0,0,2003,11
 Nov-03,Darwin,Denpasar,Indonesia,976,0,0,1095,0.205,0,2071,0.205,0,2003,11
 Nov-03,Darwin,Kupang,Indonesia,0,0,0,0,0,0,0,0,0,2003,11
 Nov-03,Darwin,Singapore,Singapore,1631,34.99,2.831,1140,21.025,0.556,2771,56.015,3.387,2003,11
-Nov-03,Gold Coast/Coolangatta,Auckland,New Zealand,1866,0,0,2240,0,0,4106,0,0,2003,11
-Nov-03,Gold Coast/Coolangatta,Christchurch,New Zealand,921,0,0,961,0,0,1882,0,0,2003,11
-Nov-03,Gold Coast/Coolangatta,Dunedin,New Zealand,398,0,0,386,0,0,784,0,0,2003,11
-Nov-03,Gold Coast/Coolangatta,Hamilton,New Zealand,741,0,0,763,0,0,1504,0,0,2003,11
-Nov-03,Gold Coast/Coolangatta,Osaka,Japan,562,84.644,0,1022,0,0,1584,84.644,0,2003,11
+Nov-03,Gold Coast,Auckland,New Zealand,1866,0,0,2240,0,0,4106,0,0,2003,11
+Nov-03,Gold Coast,Christchurch,New Zealand,921,0,0,961,0,0,1882,0,0,2003,11
+Nov-03,Gold Coast,Dunedin,New Zealand,398,0,0,386,0,0,784,0,0,2003,11
+Nov-03,Gold Coast,Hamilton,New Zealand,741,0,0,763,0,0,1504,0,0,2003,11
+Nov-03,Gold Coast,Osaka,Japan,562,84.644,0,1022,0,0,1584,84.644,0,2003,11
 Nov-03,Melbourne,Atlanta,USA,0,74.067,0,0,0,0,0,74.067,0,2003,11
 Nov-03,Melbourne,Auckland,New Zealand,27420,1543.163,48.218,28824,1756.627,48.624,56244,3299.79,96.842,2003,11
 Nov-03,Melbourne,Bangkok,Thailand,8582,415.051,46.601,8966,570.67,0.814,17548,985.721,47.415,2003,11
@@ -50176,11 +50176,11 @@ Dec-03,Darwin,Bangkok,Thailand,0,0,0,231,0,0,231,0,0,2003,12
 Dec-03,Darwin,Denpasar,Indonesia,852,0.837,0,1319,0.125,0,2171,0.962,0,2003,12
 Dec-03,Darwin,Kupang,Indonesia,0,0,0,0,0,0,0,0,0,2003,12
 Dec-03,Darwin,Singapore,Singapore,1280,22.64,4.115,1130,9.617,1.223,2410,32.257,5.338,2003,12
-Dec-03,Gold Coast/Coolangatta,Auckland,New Zealand,2414,0,0,2832,0,0,5246,0,0,2003,12
-Dec-03,Gold Coast/Coolangatta,Christchurch,New Zealand,913,0,0,984,0,0,1897,0,0,2003,12
-Dec-03,Gold Coast/Coolangatta,Dunedin,New Zealand,57,0,0,96,0,0,153,0,0,2003,12
-Dec-03,Gold Coast/Coolangatta,Hamilton,New Zealand,544,0,0,698,0,0,1242,0,0,2003,12
-Dec-03,Gold Coast/Coolangatta,Osaka,Japan,867,82.508,0,1057,0,0,1924,82.508,0,2003,12
+Dec-03,Gold Coast,Auckland,New Zealand,2414,0,0,2832,0,0,5246,0,0,2003,12
+Dec-03,Gold Coast,Christchurch,New Zealand,913,0,0,984,0,0,1897,0,0,2003,12
+Dec-03,Gold Coast,Dunedin,New Zealand,57,0,0,96,0,0,153,0,0,2003,12
+Dec-03,Gold Coast,Hamilton,New Zealand,544,0,0,698,0,0,1242,0,0,2003,12
+Dec-03,Gold Coast,Osaka,Japan,867,82.508,0,1057,0,0,1924,82.508,0,2003,12
 Dec-03,Melbourne,Amsterdam,Netherlands,0,37.885,0,0,0,0,0,37.885,0,2003,12
 Dec-03,Melbourne,Atlanta,USA,0,57.248,0,0,0,0,0,57.248,0,2003,12
 Dec-03,Melbourne,Auckland,New Zealand,26700,1710.299,98.796,30640,1335.812,83.054,57340,3046.111,181.85,2003,12
@@ -50331,10 +50331,10 @@ Jan-04,Darwin,Bangkok,Thailand,0,0,0,1,0,0,1,0,0,2004,1
 Jan-04,Darwin,Denpasar,Indonesia,1695,0.877,0,1349,0.157,0,3044,1.034,0,2004,1
 Jan-04,Darwin,Kupang,Indonesia,0,0,0,0,0,0,0,0,0,2004,1
 Jan-04,Darwin,Singapore,Singapore,1351,23.543,2.351,961,10.357,0.292,2312,33.9,2.643,2004,1
-Jan-04,Gold Coast/Coolangatta,Auckland,New Zealand,2865,0,0,2770,0,0,5635,0,0,2004,1
-Jan-04,Gold Coast/Coolangatta,Christchurch,New Zealand,959,0,0,911,0,0,1870,0,0,2004,1
-Jan-04,Gold Coast/Coolangatta,Hamilton,New Zealand,445,0,0,425,0,0,870,0,0,2004,1
-Jan-04,Gold Coast/Coolangatta,Osaka,Japan,797,55.526,0,598,0,0,1395,55.526,0,2004,1
+Jan-04,Gold Coast,Auckland,New Zealand,2865,0,0,2770,0,0,5635,0,0,2004,1
+Jan-04,Gold Coast,Christchurch,New Zealand,959,0,0,911,0,0,1870,0,0,2004,1
+Jan-04,Gold Coast,Hamilton,New Zealand,445,0,0,425,0,0,870,0,0,2004,1
+Jan-04,Gold Coast,Osaka,Japan,797,55.526,0,598,0,0,1395,55.526,0,2004,1
 Jan-04,Melbourne,Atlanta,USA,0,46.428,0,0,0,0,0,46.428,0,2004,1
 Jan-04,Melbourne,Auckland,New Zealand,31327,1368.423,71.156,28614,1108.721,35.276,59941,2477.144,106.432,2004,1
 Jan-04,Melbourne,Bangkok,Thailand,11213,212.809,41.001,8916,395.574,0.203,20129,608.383,41.204,2004,1
@@ -50480,11 +50480,11 @@ Feb-04,Darwin,Bandar Seri Begawan,Brunei,676,4.1,0,570,3.51,0,1246,7.61,0,2004,2
 Feb-04,Darwin,Denpasar,Indonesia,1101,0.819,0,1026,0.343,0,2127,1.162,0,2004,2
 Feb-04,Darwin,Kupang,Indonesia,0,0,0,0,0,0,0,0,0,2004,2
 Feb-04,Darwin,Singapore,Singapore,1062,25.13,2.411,1010,6.569,2.413,2072,31.699,4.824,2004,2
-Feb-04,Gold Coast/Coolangatta,Auckland,New Zealand,1984,0,0,2140,0,0,4124,0,0,2004,2
-Feb-04,Gold Coast/Coolangatta,Christchurch,New Zealand,880,0,0,847,0,0,1727,0,0,2004,2
-Feb-04,Gold Coast/Coolangatta,Dunedin,New Zealand,296,0,0,256,0,0,552,0,0,2004,2
-Feb-04,Gold Coast/Coolangatta,Hamilton,New Zealand,687,0,0,637,0,0,1324,0,0,2004,2
-Feb-04,Gold Coast/Coolangatta,Osaka,Japan,722,50.677,0,958,0,0,1680,50.677,0,2004,2
+Feb-04,Gold Coast,Auckland,New Zealand,1984,0,0,2140,0,0,4124,0,0,2004,2
+Feb-04,Gold Coast,Christchurch,New Zealand,880,0,0,847,0,0,1727,0,0,2004,2
+Feb-04,Gold Coast,Dunedin,New Zealand,296,0,0,256,0,0,552,0,0,2004,2
+Feb-04,Gold Coast,Hamilton,New Zealand,687,0,0,637,0,0,1324,0,0,2004,2
+Feb-04,Gold Coast,Osaka,Japan,722,50.677,0,958,0,0,1680,50.677,0,2004,2
 Feb-04,Melbourne,Atlanta,USA,0,81.742,0,0,0,0,0,81.742,0,2004,2
 Feb-04,Melbourne,Auckland,New Zealand,25110,1710.666,59.719,25080,1489.509,47.421,50190,3200.175,107.14,2004,2
 Feb-04,Melbourne,Bangkok,Thailand,10765,318.811,40.563,6303,270.175,0.351,17068,588.986,40.914,2004,2
@@ -50634,11 +50634,11 @@ Mar-04,Darwin,Bandar Seri Begawan,Brunei,718,1.364,0,697,2.377,0,1415,3.741,0,20
 Mar-04,Darwin,Denpasar,Indonesia,959,0,0,1202,0.33,0,2161,0.33,0,2004,3
 Mar-04,Darwin,Kupang,Indonesia,0,0,0,0,0,0,0,0,0,2004,3
 Mar-04,Darwin,Singapore,Singapore,1174,29.108,2.357,1361,6.653,1.024,2535,35.761,3.381,2004,3
-Mar-04,Gold Coast/Coolangatta,Auckland,New Zealand,2430,0,0,2203,0,0,4633,0,0,2004,3
-Mar-04,Gold Coast/Coolangatta,Christchurch,New Zealand,1222,0,0,1023,0,0,2245,0,0,2004,3
-Mar-04,Gold Coast/Coolangatta,Dunedin,New Zealand,513,0,0,498,0,0,1011,0,0,2004,3
-Mar-04,Gold Coast/Coolangatta,Hamilton,New Zealand,814,0,0,724,0,0,1538,0,0,2004,3
-Mar-04,Gold Coast/Coolangatta,Osaka,Japan,540,69.926,0,750,1.66,0,1290,71.586,0,2004,3
+Mar-04,Gold Coast,Auckland,New Zealand,2430,0,0,2203,0,0,4633,0,0,2004,3
+Mar-04,Gold Coast,Christchurch,New Zealand,1222,0,0,1023,0,0,2245,0,0,2004,3
+Mar-04,Gold Coast,Dunedin,New Zealand,513,0,0,498,0,0,1011,0,0,2004,3
+Mar-04,Gold Coast,Hamilton,New Zealand,814,0,0,724,0,0,1538,0,0,2004,3
+Mar-04,Gold Coast,Osaka,Japan,540,69.926,0,750,1.66,0,1290,71.586,0,2004,3
 Mar-04,Melbourne,Amsterdam,Netherlands,0,0,0,0,0,0,0,0,0,2004,3
 Mar-04,Melbourne,Atlanta,USA,0,90.024,0,0,0,0,0,90.024,0,2004,3
 Mar-04,Melbourne,Auckland,New Zealand,29303,1664.593,62.49,28567,1519.967,56.81,57870,3184.56,119.3,2004,3
@@ -50792,11 +50792,11 @@ Apr-04,Darwin,Bandar Seri Begawan,Brunei,561,2.637,0,555,0.872,0,1116,3.509,0,20
 Apr-04,Darwin,Denpasar,Indonesia,1206,0,0,1411,0.065,0,2617,0.065,0,2004,4
 Apr-04,Darwin,Kupang,Indonesia,0,0,0,0,0,0,0,0,0,2004,4
 Apr-04,Darwin,Singapore,Singapore,1316,23.635,2.034,1432,10.635,0.229,2748,34.27,2.263,2004,4
-Apr-04,Gold Coast/Coolangatta,Auckland,New Zealand,2436,0,0,2188,0,0,4624,0,0,2004,4
-Apr-04,Gold Coast/Coolangatta,Christchurch,New Zealand,1191,0,0,1175,0,0,2366,0,0,2004,4
-Apr-04,Gold Coast/Coolangatta,Dunedin,New Zealand,543,0,0,475,0,0,1018,0,0,2004,4
-Apr-04,Gold Coast/Coolangatta,Hamilton,New Zealand,900,0,0,913,0,0,1813,0,0,2004,4
-Apr-04,Gold Coast/Coolangatta,Osaka,Japan,595,27.131,0,770,0,0,1365,27.131,0,2004,4
+Apr-04,Gold Coast,Auckland,New Zealand,2436,0,0,2188,0,0,4624,0,0,2004,4
+Apr-04,Gold Coast,Christchurch,New Zealand,1191,0,0,1175,0,0,2366,0,0,2004,4
+Apr-04,Gold Coast,Dunedin,New Zealand,543,0,0,475,0,0,1018,0,0,2004,4
+Apr-04,Gold Coast,Hamilton,New Zealand,900,0,0,913,0,0,1813,0,0,2004,4
+Apr-04,Gold Coast,Osaka,Japan,595,27.131,0,770,0,0,1365,27.131,0,2004,4
 Apr-04,Melbourne,Atlanta,USA,0,70.356,0,0,0,0,0,70.356,0,2004,4
 Apr-04,Melbourne,Auckland,New Zealand,28343,1501.245,49.857,27752,1413.334,48.253,56095,2914.579,98.11,2004,4
 Apr-04,Melbourne,Bangkok,Thailand,8891,338.334,42.372,8043,407.102,0.175,16934,745.436,42.547,2004,4
@@ -50946,11 +50946,11 @@ May-04,Darwin,Bandar Seri Begawan,Brunei,540,3.725,0,586,0.234,0,1126,3.959,0,20
 May-04,Darwin,Denpasar,Indonesia,1084,0.258,0,1181,0.239,0,2265,0.497,0,2004,5
 May-04,Darwin,Kupang,Indonesia,0,0,0,0,0,0,0,0,0,2004,5
 May-04,Darwin,Singapore,Singapore,1659,29.318,1.71,1915,7.939,6.155,3574,37.257,7.865,2004,5
-May-04,Gold Coast/Coolangatta,Auckland,New Zealand,1963,0,0,1891,0,0,3854,0,0,2004,5
-May-04,Gold Coast/Coolangatta,Christchurch,New Zealand,1275,0,0,1091,0,0,2366,0,0,2004,5
-May-04,Gold Coast/Coolangatta,Dunedin,New Zealand,414,0,0,475,0,0,889,0,0,2004,5
-May-04,Gold Coast/Coolangatta,Hamilton,New Zealand,882,0,0,756,0,0,1638,0,0,2004,5
-May-04,Gold Coast/Coolangatta,Osaka,Japan,1133,26.757,0,1192,0.012,0,2325,26.769,0,2004,5
+May-04,Gold Coast,Auckland,New Zealand,1963,0,0,1891,0,0,3854,0,0,2004,5
+May-04,Gold Coast,Christchurch,New Zealand,1275,0,0,1091,0,0,2366,0,0,2004,5
+May-04,Gold Coast,Dunedin,New Zealand,414,0,0,475,0,0,889,0,0,2004,5
+May-04,Gold Coast,Hamilton,New Zealand,882,0,0,756,0,0,1638,0,0,2004,5
+May-04,Gold Coast,Osaka,Japan,1133,26.757,0,1192,0.012,0,2325,26.769,0,2004,5
 May-04,Melbourne,Atlanta,USA,0,96.725,0,0,0,0,0,96.725,0,2004,5
 May-04,Melbourne,Auckland,New Zealand,22826,1404.694,42.057,21798,1247.114,56.071,44624,2651.808,98.128,2004,5
 May-04,Melbourne,Bangkok,Thailand,6773,429.416,42.693,7279,353.388,0,14052,782.804,42.693,2004,5
@@ -51102,11 +51102,11 @@ Jun-04,Darwin,Bandar Seri Begawan,Brunei,672,3.272,0,1018,2.741,0,1690,6.013,0,2
 Jun-04,Darwin,Denpasar,Indonesia,1185,0,0,1824,1.289,0,3009,1.289,0,2004,6
 Jun-04,Darwin,Kupang,Indonesia,42,0,0,107,0,0,149,0,0,2004,6
 Jun-04,Darwin,Singapore,Singapore,2306,30.893,2.023,2003,5.819,6.977,4309,36.712,9,2004,6
-Jun-04,Gold Coast/Coolangatta,Auckland,New Zealand,2296,0,0,2166,0,0,4462,0,0,2004,6
-Jun-04,Gold Coast/Coolangatta,Christchurch,New Zealand,1434,0,0,1296,0,0,2730,0,0,2004,6
-Jun-04,Gold Coast/Coolangatta,Dunedin,New Zealand,598,0,0,568,0,0,1166,0,0,2004,6
-Jun-04,Gold Coast/Coolangatta,Hamilton,New Zealand,839,0,0,785,0,0,1624,0,0,2004,6
-Jun-04,Gold Coast/Coolangatta,Osaka,Japan,703,0,0,876,0,0,1579,0,0,2004,6
+Jun-04,Gold Coast,Auckland,New Zealand,2296,0,0,2166,0,0,4462,0,0,2004,6
+Jun-04,Gold Coast,Christchurch,New Zealand,1434,0,0,1296,0,0,2730,0,0,2004,6
+Jun-04,Gold Coast,Dunedin,New Zealand,598,0,0,568,0,0,1166,0,0,2004,6
+Jun-04,Gold Coast,Hamilton,New Zealand,839,0,0,785,0,0,1624,0,0,2004,6
+Jun-04,Gold Coast,Osaka,Japan,703,0,0,876,0,0,1579,0,0,2004,6
 Jun-04,Melbourne,Atlanta,USA,0,0,0,0,0,0,0,0,0,2004,6
 Jun-04,Melbourne,Auckland,New Zealand,21140,1124.723,33.995,21882,1068.254,45.5,43022,2192.977,79.495,2004,6
 Jun-04,Melbourne,Bangkok,Thailand,6826,381.868,39.464,8512,307.125,0,15338,688.993,39.464,2004,6
@@ -51263,11 +51263,11 @@ Jul-04,Darwin,Bandar Seri Begawan,Brunei,1120,3.927,0,803,2.103,0,1923,6.03,0,20
 Jul-04,Darwin,Denpasar,Indonesia,2071,0,0,1804,1.35,0,3875,1.35,0,2004,7
 Jul-04,Darwin,Kupang,Indonesia,128,0,0,118,0,0,246,0,0,2004,7
 Jul-04,Darwin,Singapore,Singapore,3250,35.296,1.923,2137,5.574,8.14,5387,40.87,10.063,2004,7
-Jul-04,Gold Coast/Coolangatta,Auckland,New Zealand,2370,0,0,2036,0,0,4406,0,0,2004,7
-Jul-04,Gold Coast/Coolangatta,Christchurch,New Zealand,1643,0,0,1412,0,0,3055,0,0,2004,7
-Jul-04,Gold Coast/Coolangatta,Dunedin,New Zealand,924,0,0,888,0,0,1812,0,0,2004,7
-Jul-04,Gold Coast/Coolangatta,Hamilton,New Zealand,892,0,0,806,0,0,1698,0,0,2004,7
-Jul-04,Gold Coast/Coolangatta,Osaka,Japan,561,0,0,656,0,0,1217,0,0,2004,7
+Jul-04,Gold Coast,Auckland,New Zealand,2370,0,0,2036,0,0,4406,0,0,2004,7
+Jul-04,Gold Coast,Christchurch,New Zealand,1643,0,0,1412,0,0,3055,0,0,2004,7
+Jul-04,Gold Coast,Dunedin,New Zealand,924,0,0,888,0,0,1812,0,0,2004,7
+Jul-04,Gold Coast,Hamilton,New Zealand,892,0,0,806,0,0,1698,0,0,2004,7
+Jul-04,Gold Coast,Osaka,Japan,561,0,0,656,0,0,1217,0,0,2004,7
 Jul-04,Melbourne,Atlanta,USA,0,0,0,0,0,0,0,0,0,2004,7
 Jul-04,Melbourne,Auckland,New Zealand,25345,1331.564,34.215,23174,1337.42,53.467,48519,2668.984,87.682,2004,7
 Jul-04,Melbourne,Bangkok,Thailand,10506,377.623,49.811,7036,354.914,0,17542,732.537,49.811,2004,7
@@ -51418,11 +51418,11 @@ Aug-04,Darwin,Bandar Seri Begawan,Brunei,736,2.975,0,908,0.489,0,1644,3.464,0,20
 Aug-04,Darwin,Denpasar,Indonesia,1424,0.711,0,1886,0.34,0,3310,1.051,0,2004,8
 Aug-04,Darwin,Kupang,Indonesia,104,0,0,118,0,0,222,0,0,2004,8
 Aug-04,Darwin,Singapore,Singapore,2538,28.213,2.513,2747,10.821,6.413,5285,39.034,8.926,2004,8
-Aug-04,Gold Coast/Coolangatta,Auckland,New Zealand,2064,0,0,2049,0,0,4113,0,0,2004,8
-Aug-04,Gold Coast/Coolangatta,Christchurch,New Zealand,1544,0,0,1521,0,0,3065,0,0,2004,8
-Aug-04,Gold Coast/Coolangatta,Dunedin,New Zealand,971,0,0,1061,0,0,2032,0,0,2004,8
-Aug-04,Gold Coast/Coolangatta,Hamilton,New Zealand,1049,0,0,1023,0,0,2072,0,0,2004,8
-Aug-04,Gold Coast/Coolangatta,Osaka,Japan,645,0,0,964,0,0,1609,0,0,2004,8
+Aug-04,Gold Coast,Auckland,New Zealand,2064,0,0,2049,0,0,4113,0,0,2004,8
+Aug-04,Gold Coast,Christchurch,New Zealand,1544,0,0,1521,0,0,3065,0,0,2004,8
+Aug-04,Gold Coast,Dunedin,New Zealand,971,0,0,1061,0,0,2032,0,0,2004,8
+Aug-04,Gold Coast,Hamilton,New Zealand,1049,0,0,1023,0,0,2072,0,0,2004,8
+Aug-04,Gold Coast,Osaka,Japan,645,0,0,964,0,0,1609,0,0,2004,8
 Aug-04,Melbourne,Atlanta,USA,0,0,0,0,0,0,0,0,0,2004,8
 Aug-04,Melbourne,Auckland,New Zealand,21862,1627.229,33.419,22350,1368.526,50.279,44212,2995.755,83.698,2004,8
 Aug-04,Melbourne,Bangkok,Thailand,8514,459.788,47.646,6945,328.148,0,15459,787.936,47.646,2004,8
@@ -51576,11 +51576,11 @@ Sep-04,Darwin,Bandar Seri Begawan,Brunei,790,4.099,0,815,1.305,0,1605,5.404,0,20
 Sep-04,Darwin,Denpasar,Indonesia,1578,1.568,0,1950,0.11,0,3528,1.678,0,2004,9
 Sep-04,Darwin,Kupang,Indonesia,74,0,0,116,0,0,190,0,0,2004,9
 Sep-04,Darwin,Singapore,Singapore,3017,20.772,2.69,1844,12.182,8.546,4861,32.954,11.236,2004,9
-Sep-04,Gold Coast/Coolangatta,Auckland,New Zealand,2492,0,0,2637,0,0,5129,0,0,2004,9
-Sep-04,Gold Coast/Coolangatta,Christchurch,New Zealand,1497,0,0,1495,0,0,2992,0,0,2004,9
-Sep-04,Gold Coast/Coolangatta,Dunedin,New Zealand,913,0,0,941,0,0,1854,0,0,2004,9
-Sep-04,Gold Coast/Coolangatta,Hamilton,New Zealand,900,0,0,1055,0,0,1955,0,0,2004,9
-Sep-04,Gold Coast/Coolangatta,Osaka,Japan,551,0,0,820,0,0,1371,0,0,2004,9
+Sep-04,Gold Coast,Auckland,New Zealand,2492,0,0,2637,0,0,5129,0,0,2004,9
+Sep-04,Gold Coast,Christchurch,New Zealand,1497,0,0,1495,0,0,2992,0,0,2004,9
+Sep-04,Gold Coast,Dunedin,New Zealand,913,0,0,941,0,0,1854,0,0,2004,9
+Sep-04,Gold Coast,Hamilton,New Zealand,900,0,0,1055,0,0,1955,0,0,2004,9
+Sep-04,Gold Coast,Osaka,Japan,551,0,0,820,0,0,1371,0,0,2004,9
 Sep-04,Melbourne,Atlanta,USA,0,0,0,0,0,0,0,0,0,2004,9
 Sep-04,Melbourne,Auckland,New Zealand,24477,1584.716,35.509,24940,1456.339,61.604,49417,3041.055,97.113,2004,9
 Sep-04,Melbourne,Bangkok,Thailand,9113,361.271,47.618,7384,424.579,0,16497,785.85,47.618,2004,9
@@ -51733,11 +51733,11 @@ Oct-04,Darwin,Bandar Seri Begawan,Brunei,792,2.859,0,594,0.397,0,1386,3.256,0,20
 Oct-04,Darwin,Denpasar,Indonesia,1768,0,0,1598,0.01,0,3366,0.01,0,2004,10
 Oct-04,Darwin,Kupang,Indonesia,100,0,0,90,0,0,190,0,0,2004,10
 Oct-04,Darwin,Singapore,Singapore,2987,25.523,3.91,1790,9.203,6.922,4777,34.726,10.832,2004,10
-Oct-04,Gold Coast/Coolangatta,Auckland,New Zealand,2349,0,0,2341,0,0,4690,0,0,2004,10
-Oct-04,Gold Coast/Coolangatta,Christchurch,New Zealand,1502,0,0,1450,0,0,2952,0,0,2004,10
-Oct-04,Gold Coast/Coolangatta,Dunedin,New Zealand,768,0,0,765,0,0,1533,0,0,2004,10
-Oct-04,Gold Coast/Coolangatta,Hamilton,New Zealand,684,0,0,819,0,0,1503,0,0,2004,10
-Oct-04,Gold Coast/Coolangatta,Osaka,Japan,1089,0,0,998,0,0,2087,0,0,2004,10
+Oct-04,Gold Coast,Auckland,New Zealand,2349,0,0,2341,0,0,4690,0,0,2004,10
+Oct-04,Gold Coast,Christchurch,New Zealand,1502,0,0,1450,0,0,2952,0,0,2004,10
+Oct-04,Gold Coast,Dunedin,New Zealand,768,0,0,765,0,0,1533,0,0,2004,10
+Oct-04,Gold Coast,Hamilton,New Zealand,684,0,0,819,0,0,1503,0,0,2004,10
+Oct-04,Gold Coast,Osaka,Japan,1089,0,0,998,0,0,2087,0,0,2004,10
 Oct-04,Melbourne,Atlanta,USA,0,0,0,0,0,0,0,0,0,2004,10
 Oct-04,Melbourne,Auckland,New Zealand,28761,1521.791,36.908,26872,1573.357,65.956,55633,3095.148,102.864,2004,10
 Oct-04,Melbourne,Bangkok,Thailand,10123,446.753,51.267,7066,500.831,0,17189,947.584,51.267,2004,10
@@ -51890,11 +51890,11 @@ Nov-04,Darwin,Denpasar,Indonesia,1134,0.956,0,1296,0,0,2430,0.956,0,2004,11
 Nov-04,Darwin,Kuala Lumpur,Malaysia,0,0,0,0,33.774,0,0,33.774,0,2004,11
 Nov-04,Darwin,Kupang,Indonesia,94,0,0,105,0,0,199,0,0,2004,11
 Nov-04,Darwin,Singapore,Singapore,2056,22.025,3.592,1577,39.479,7.371,3633,61.504,10.963,2004,11
-Nov-04,Gold Coast/Coolangatta,Auckland,New Zealand,1890,0,0,2340,0,0,4230,0,0,2004,11
-Nov-04,Gold Coast/Coolangatta,Christchurch,New Zealand,1092,0,0,991,0,0,2083,0,0,2004,11
-Nov-04,Gold Coast/Coolangatta,Dunedin,New Zealand,324,0,0,405,0,0,729,0,0,2004,11
-Nov-04,Gold Coast/Coolangatta,Hamilton,New Zealand,465,0,0,517,0,0,982,0,0,2004,11
-Nov-04,Gold Coast/Coolangatta,Osaka,Japan,618,0,0,1016,0,0,1634,0,0,2004,11
+Nov-04,Gold Coast,Auckland,New Zealand,1890,0,0,2340,0,0,4230,0,0,2004,11
+Nov-04,Gold Coast,Christchurch,New Zealand,1092,0,0,991,0,0,2083,0,0,2004,11
+Nov-04,Gold Coast,Dunedin,New Zealand,324,0,0,405,0,0,729,0,0,2004,11
+Nov-04,Gold Coast,Hamilton,New Zealand,465,0,0,517,0,0,982,0,0,2004,11
+Nov-04,Gold Coast,Osaka,Japan,618,0,0,1016,0,0,1634,0,0,2004,11
 Nov-04,Melbourne,Atlanta,USA,0,0,0,0,0,0,0,0,0,2004,11
 Nov-04,Melbourne,Auckland,New Zealand,27307,1475.293,49.901,29365,1568.635,79.4,56672,3043.928,129.301,2004,11
 Nov-04,Melbourne,Bangkok,Thailand,8666,473.985,39.138,7762,572.938,0,16428,1046.923,39.138,2004,11
@@ -52049,12 +52049,12 @@ Dec-04,Darwin,Hong Kong,Hong Kong,1,0,0,0,0,0,1,0,0,2004,12
 Dec-04,Darwin,Jakarta,Indonesia,0,0,0,0,0.445,0.038,0,0.445,0.038,2004,12
 Dec-04,Darwin,Kupang,Indonesia,77,0,0,241,0,0,318,0,0,2004,12
 Dec-04,Darwin,Singapore,Singapore,1458,25.127,2.477,1597,13.573,7.935,3055,38.7,10.412,2004,12
-Dec-04,Gold Coast/Coolangatta,Auckland,New Zealand,2026,0,0,2445,0,0,4471,0,0,2004,12
-Dec-04,Gold Coast/Coolangatta,Christchurch,New Zealand,1670,0,0,1936,0,0,3606,0,0,2004,12
-Dec-04,Gold Coast/Coolangatta,Dunedin,New Zealand,101,0,0,152,0,0,253,0,0,2004,12
-Dec-04,Gold Coast/Coolangatta,Fukuoka,Japan,29,0,0,0,0,0,29,0,0,2004,12
-Dec-04,Gold Coast/Coolangatta,Hamilton,New Zealand,753,0,0,894,0,0,1647,0,0,2004,12
-Dec-04,Gold Coast/Coolangatta,Osaka,Japan,822,0,0,1064,0,0,1886,0,0,2004,12
+Dec-04,Gold Coast,Auckland,New Zealand,2026,0,0,2445,0,0,4471,0,0,2004,12
+Dec-04,Gold Coast,Christchurch,New Zealand,1670,0,0,1936,0,0,3606,0,0,2004,12
+Dec-04,Gold Coast,Dunedin,New Zealand,101,0,0,152,0,0,253,0,0,2004,12
+Dec-04,Gold Coast,Fukuoka,Japan,29,0,0,0,0,0,29,0,0,2004,12
+Dec-04,Gold Coast,Hamilton,New Zealand,753,0,0,894,0,0,1647,0,0,2004,12
+Dec-04,Gold Coast,Osaka,Japan,822,0,0,1064,0,0,1886,0,0,2004,12
 Dec-04,Melbourne,Atlanta,USA,0,0,0,0,0,0,0,0,0,2004,12
 Dec-04,Melbourne,Auckland,New Zealand,27648,1426.017,59.781,33888,1576.142,91.225,61536,3002.159,151.006,2004,12
 Dec-04,Melbourne,Bangkok,Thailand,8740,359.585,57.312,10040,459.759,0.47,18780,819.344,57.782,2004,12
@@ -52212,12 +52212,12 @@ Jan-05,Darwin,Denpasar,Indonesia,1674,0,0,1323,0.22,0,2997,0.22,0,2005,1
 Jan-05,Darwin,Jakarta,Indonesia,0,0,0,37,0.15,0.007,37,0.15,0.007,2005,1
 Jan-05,Darwin,Kupang,Indonesia,224,0,0,95,0,0,319,0,0,2005,1
 Jan-05,Darwin,Singapore,Singapore,1759,19.39,0.596,1285,10.772,7.497,3044,30.162,8.093,2005,1
-Jan-05,Gold Coast/Coolangatta,Auckland,New Zealand,2259,0,0,2261,0,0,4520,0,0,2005,1
-Jan-05,Gold Coast/Coolangatta,Christchurch,New Zealand,2212,0,0,1966,0,0,4178,0,0,2005,1
-Jan-05,Gold Coast/Coolangatta,Dunedin,New Zealand,100,0,0,93,0,0,193,0,0,2005,1
-Jan-05,Gold Coast/Coolangatta,Fukuoka,Japan,7,0,0,67,0,0,74,0,0,2005,1
-Jan-05,Gold Coast/Coolangatta,Hamilton,New Zealand,852,0,0,835,0,0,1687,0,0,2005,1
-Jan-05,Gold Coast/Coolangatta,Osaka,Japan,607,0,0,777,0,0,1384,0,0,2005,1
+Jan-05,Gold Coast,Auckland,New Zealand,2259,0,0,2261,0,0,4520,0,0,2005,1
+Jan-05,Gold Coast,Christchurch,New Zealand,2212,0,0,1966,0,0,4178,0,0,2005,1
+Jan-05,Gold Coast,Dunedin,New Zealand,100,0,0,93,0,0,193,0,0,2005,1
+Jan-05,Gold Coast,Fukuoka,Japan,7,0,0,67,0,0,74,0,0,2005,1
+Jan-05,Gold Coast,Hamilton,New Zealand,852,0,0,835,0,0,1687,0,0,2005,1
+Jan-05,Gold Coast,Osaka,Japan,607,0,0,777,0,0,1384,0,0,2005,1
 Jan-05,Melbourne,Atlanta,USA,0,0,0,0,0,0,0,0,0,2005,1
 Jan-05,Melbourne,Auckland,New Zealand,35034,1474.04,31.295,31578,1211.52,28.348,66612,2685.56,59.643,2005,1
 Jan-05,Melbourne,Bangkok,Thailand,10721,273.633,37.101,7991,375.998,0.266,18712,649.631,37.367,2005,1
@@ -52370,12 +52370,12 @@ Feb-05,Darwin,Bandar Seri Begawan,Brunei,529,1.908,0,388,0.807,0,917,2.715,0,200
 Feb-05,Darwin,Denpasar,Indonesia,934,0,0,1010,0.475,0,1944,0.475,0,2005,2
 Feb-05,Darwin,Kupang,Indonesia,66,0,0,73,0,0,139,0,0,2005,2
 Feb-05,Darwin,Singapore,Singapore,1503,30.981,0.79,1118,9.677,8.522,2621,40.658,9.312,2005,2
-Feb-05,Gold Coast/Coolangatta,Auckland,New Zealand,1986,0,0,2198,0,0,4184,0,0,2005,2
-Feb-05,Gold Coast/Coolangatta,Christchurch,New Zealand,1781,0,0,1484,0,0,3265,0,0,2005,2
-Feb-05,Gold Coast/Coolangatta,Dunedin,New Zealand,576,0,0,538,0,0,1114,0,0,2005,2
-Feb-05,Gold Coast/Coolangatta,Hamilton,New Zealand,611,0,0,640,0,0,1251,0,0,2005,2
-Feb-05,Gold Coast/Coolangatta,Osaka,Japan,1309,0,0,1043,0,0,2352,0,0,2005,2
-Feb-05,Gold Coast/Coolangatta,Wellington,New Zealand,0,0,0,161,0,0,161,0,0,2005,2
+Feb-05,Gold Coast,Auckland,New Zealand,1986,0,0,2198,0,0,4184,0,0,2005,2
+Feb-05,Gold Coast,Christchurch,New Zealand,1781,0,0,1484,0,0,3265,0,0,2005,2
+Feb-05,Gold Coast,Dunedin,New Zealand,576,0,0,538,0,0,1114,0,0,2005,2
+Feb-05,Gold Coast,Hamilton,New Zealand,611,0,0,640,0,0,1251,0,0,2005,2
+Feb-05,Gold Coast,Osaka,Japan,1309,0,0,1043,0,0,2352,0,0,2005,2
+Feb-05,Gold Coast,Wellington,New Zealand,0,0,0,161,0,0,161,0,0,2005,2
 Feb-05,Melbourne,Atlanta,USA,0,0,0,0,0,0,0,0,0,2005,2
 Feb-05,Melbourne,Auckland,New Zealand,25976,1856,34.892,26879,1606.929,48.344,52855,3462.929,83.236,2005,2
 Feb-05,Melbourne,Bangkok,Thailand,10048,376.541,39.068,6502,558.337,0.282,16550,934.878,39.35,2005,2
@@ -52530,12 +52530,12 @@ Mar-05,Darwin,Bandar Seri Begawan,Brunei,555,0.541,0,573,0.427,0,1128,0.968,0,20
 Mar-05,Darwin,Denpasar,Indonesia,855,0,0,1319,0.215,0,2174,0.215,0,2005,3
 Mar-05,Darwin,Kupang,Indonesia,73,0,0,130,0,0,203,0,0,2005,3
 Mar-05,Darwin,Singapore,Singapore,1684,60.624,0.752,1581,6.68,8.66,3265,67.304,9.412,2005,3
-Mar-05,Gold Coast/Coolangatta,Auckland,New Zealand,2665,0,0,2655,0,0,5320,0,0,2005,3
-Mar-05,Gold Coast/Coolangatta,Christchurch,New Zealand,2470,0,0,2483,0,0,4953,0,0,2005,3
-Mar-05,Gold Coast/Coolangatta,Dunedin,New Zealand,773,0,0,660,0,0,1433,0,0,2005,3
-Mar-05,Gold Coast/Coolangatta,Hamilton,New Zealand,775,0,0,729,0,0,1504,0,0,2005,3
-Mar-05,Gold Coast/Coolangatta,Osaka,Japan,603,0,0,1473,0,0,2076,0,0,2005,3
-Mar-05,Gold Coast/Coolangatta,Wellington,New Zealand,138,0,0,0,0,0,138,0,0,2005,3
+Mar-05,Gold Coast,Auckland,New Zealand,2665,0,0,2655,0,0,5320,0,0,2005,3
+Mar-05,Gold Coast,Christchurch,New Zealand,2470,0,0,2483,0,0,4953,0,0,2005,3
+Mar-05,Gold Coast,Dunedin,New Zealand,773,0,0,660,0,0,1433,0,0,2005,3
+Mar-05,Gold Coast,Hamilton,New Zealand,775,0,0,729,0,0,1504,0,0,2005,3
+Mar-05,Gold Coast,Osaka,Japan,603,0,0,1473,0,0,2076,0,0,2005,3
+Mar-05,Gold Coast,Wellington,New Zealand,138,0,0,0,0,0,138,0,0,2005,3
 Mar-05,Melbourne,Auckland,New Zealand,32029,1521.448,39.18,31388,1490.262,64.225,63417,3011.71,103.405,2005,3
 Mar-05,Melbourne,Bangkok,Thailand,8044,447.843,49.371,7915,587.956,0,15959,1035.799,49.371,2005,3
 Mar-05,Melbourne,Beijing,China,718,7.629,0,577,7.731,0,1295,15.36,0,2005,3
@@ -52689,13 +52689,13 @@ Apr-05,Darwin,Bandar Seri Begawan,Brunei,442,3.012,0,529,0.27,0,971,3.282,0,2005
 Apr-05,Darwin,Denpasar,Indonesia,1237,0.578,0,1306,0.146,0,2543,0.724,0,2005,4
 Apr-05,Darwin,Kupang,Indonesia,79,0,0,169,0,0,248,0,0,2005,4
 Apr-05,Darwin,Singapore,Singapore,1472,42.057,1.235,2075,12.365,11.212,3547,54.422,12.447,2005,4
-Apr-05,Gold Coast/Coolangatta,Auckland,New Zealand,2533,0,0,2384,0,0,4917,0,0,2005,4
-Apr-05,Gold Coast/Coolangatta,Christchurch,New Zealand,2555,0,0,2199,0,0,4754,0,0,2005,4
-Apr-05,Gold Coast/Coolangatta,Dunedin,New Zealand,718,0,0,632,0,0,1350,0,0,2005,4
-Apr-05,Gold Coast/Coolangatta,Fukuoka,Japan,8,0,0,0,0,0,8,0,0,2005,4
-Apr-05,Gold Coast/Coolangatta,Hamilton,New Zealand,888,0,0,645,0,0,1533,0,0,2005,4
-Apr-05,Gold Coast/Coolangatta,Osaka,Japan,506,0,0,736,8.82,0,1242,8.82,0,2005,4
-Apr-05,Gold Coast/Coolangatta,Wellington,New Zealand,509,0,0,452,0,0,961,0,0,2005,4
+Apr-05,Gold Coast,Auckland,New Zealand,2533,0,0,2384,0,0,4917,0,0,2005,4
+Apr-05,Gold Coast,Christchurch,New Zealand,2555,0,0,2199,0,0,4754,0,0,2005,4
+Apr-05,Gold Coast,Dunedin,New Zealand,718,0,0,632,0,0,1350,0,0,2005,4
+Apr-05,Gold Coast,Fukuoka,Japan,8,0,0,0,0,0,8,0,0,2005,4
+Apr-05,Gold Coast,Hamilton,New Zealand,888,0,0,645,0,0,1533,0,0,2005,4
+Apr-05,Gold Coast,Osaka,Japan,506,0,0,736,8.82,0,1242,8.82,0,2005,4
+Apr-05,Gold Coast,Wellington,New Zealand,509,0,0,452,0,0,961,0,0,2005,4
 Apr-05,Melbourne,Auckland,New Zealand,30210,1464.455,36.131,28306,1484.054,55.894,58516,2948.509,92.025,2005,4
 Apr-05,Melbourne,Bangkok,Thailand,8727,366.038,44.794,7828,352.178,0.173,16555,718.216,44.967,2005,4
 Apr-05,Melbourne,Beijing,China,504,2.056,0.264,510,12.417,0,1014,14.473,0.264,2005,4
@@ -52846,13 +52846,13 @@ May-05,Darwin,Bandar Seri Begawan,Brunei,701,1.7,0,668,1.458,0,1369,3.158,0,2005
 May-05,Darwin,Denpasar,Indonesia,1112,1.03,0,1591,1.334,0,2703,2.364,0,2005,5
 May-05,Darwin,Kupang,Indonesia,96,0,0,187,0,0,283,0,0,2005,5
 May-05,Darwin,Singapore,Singapore,2112,31.035,1.007,2502,7.736,11.119,4614,38.771,12.126,2005,5
-May-05,Gold Coast/Coolangatta,Auckland,New Zealand,3060,0,0,2862,0,0,5922,0,0,2005,5
-May-05,Gold Coast/Coolangatta,Christchurch,New Zealand,2458,0,0,2154,0,0,4612,0,0,2005,5
-May-05,Gold Coast/Coolangatta,Dunedin,New Zealand,783,0,0,735,0,0,1518,0,0,2005,5
-May-05,Gold Coast/Coolangatta,Fukuoka,Japan,39,0,0,0,0,0,39,0,0,2005,5
-May-05,Gold Coast/Coolangatta,Hamilton,New Zealand,744,0,0,646,0,0,1390,0,0,2005,5
-May-05,Gold Coast/Coolangatta,Osaka,Japan,449,0,0,629,6.65,0,1078,6.65,0,2005,5
-May-05,Gold Coast/Coolangatta,Wellington,New Zealand,368,0,0,393,0,0,761,0,0,2005,5
+May-05,Gold Coast,Auckland,New Zealand,3060,0,0,2862,0,0,5922,0,0,2005,5
+May-05,Gold Coast,Christchurch,New Zealand,2458,0,0,2154,0,0,4612,0,0,2005,5
+May-05,Gold Coast,Dunedin,New Zealand,783,0,0,735,0,0,1518,0,0,2005,5
+May-05,Gold Coast,Fukuoka,Japan,39,0,0,0,0,0,39,0,0,2005,5
+May-05,Gold Coast,Hamilton,New Zealand,744,0,0,646,0,0,1390,0,0,2005,5
+May-05,Gold Coast,Osaka,Japan,449,0,0,629,6.65,0,1078,6.65,0,2005,5
+May-05,Gold Coast,Wellington,New Zealand,368,0,0,393,0,0,761,0,0,2005,5
 May-05,Melbourne,Auckland,New Zealand,23677,1326.499,31.26,24008,1552.307,55.611,47685,2878.806,86.871,2005,5
 May-05,Melbourne,Bangkok,Thailand,5872,520.279,42.352,6882,382.209,0.251,12754,902.488,42.603,2005,5
 May-05,Melbourne,Beijing,China,826,2.55,0,751,5.018,0,1577,7.568,0,2005,5
@@ -53000,13 +53000,13 @@ Jun-05,Darwin,Denpasar,Indonesia,1006,0,0,1565,0.757,0,2571,0.757,0,2005,6
 Jun-05,Darwin,Jakarta,Indonesia,0,0,0,0,0,0.011,0,0,0.011,2005,6
 Jun-05,Darwin,Kupang,Indonesia,80,0,0,163,0,0,243,0,0,2005,6
 Jun-05,Darwin,Singapore,Singapore,2460,33.231,0.959,2510,68.457,10.537,4970,101.688,11.496,2005,6
-Jun-05,Gold Coast/Coolangatta,Auckland,New Zealand,3694,0,0,3527,0,0,7221,0,0,2005,6
-Jun-05,Gold Coast/Coolangatta,Christchurch,New Zealand,2461,0,0,2582,0,0,5043,0,0,2005,6
-Jun-05,Gold Coast/Coolangatta,Dunedin,New Zealand,576,0,0,431,0,0,1007,0,0,2005,6
-Jun-05,Gold Coast/Coolangatta,Fukuoka,Japan,11,0,0,0,0,0,11,0,0,2005,6
-Jun-05,Gold Coast/Coolangatta,Hamilton,New Zealand,892,0,0,844,0,0,1736,0,0,2005,6
-Jun-05,Gold Coast/Coolangatta,Osaka,Japan,479,0,0,542,5.41,0,1021,5.41,0,2005,6
-Jun-05,Gold Coast/Coolangatta,Wellington,New Zealand,415,0,0,423,0,0,838,0,0,2005,6
+Jun-05,Gold Coast,Auckland,New Zealand,3694,0,0,3527,0,0,7221,0,0,2005,6
+Jun-05,Gold Coast,Christchurch,New Zealand,2461,0,0,2582,0,0,5043,0,0,2005,6
+Jun-05,Gold Coast,Dunedin,New Zealand,576,0,0,431,0,0,1007,0,0,2005,6
+Jun-05,Gold Coast,Fukuoka,Japan,11,0,0,0,0,0,11,0,0,2005,6
+Jun-05,Gold Coast,Hamilton,New Zealand,892,0,0,844,0,0,1736,0,0,2005,6
+Jun-05,Gold Coast,Osaka,Japan,479,0,0,542,5.41,0,1021,5.41,0,2005,6
+Jun-05,Gold Coast,Wellington,New Zealand,415,0,0,423,0,0,838,0,0,2005,6
 Jun-05,Melbourne,Anchorage,USA,0,0,0,0,0,0,0,0,0,2005,6
 Jun-05,Melbourne,Auckland,New Zealand,21399,1361.31,30.11,22403,1393.455,50.02,43802,2754.765,80.13,2005,6
 Jun-05,Melbourne,Bangkok,Thailand,5991,472.236,50.105,8722,378.066,0.28,14713,850.302,50.385,2005,6
@@ -53158,13 +53158,13 @@ Jul-05,Darwin,Denpasar,Indonesia,1746,0.945,0,1755,0.792,0,3501,1.737,0,2005,7
 Jul-05,Darwin,Jakarta,Indonesia,0,0,0,0,0,0.008,0,0,0.008,2005,7
 Jul-05,Darwin,Kupang,Indonesia,172,0,0,159,0,0,331,0,0,2005,7
 Jul-05,Darwin,Singapore,Singapore,3806,22.731,1.118,2417,31.224,9.427,6223,53.955,10.545,2005,7
-Jul-05,Gold Coast/Coolangatta,Auckland,New Zealand,4552,0,0,4346,0,0,8898,0,0,2005,7
-Jul-05,Gold Coast/Coolangatta,Christchurch,New Zealand,3858,0,0,3337,0,0,7195,0,0,2005,7
-Jul-05,Gold Coast/Coolangatta,Dunedin,New Zealand,499,0,0,468,0,0,967,0,0,2005,7
-Jul-05,Gold Coast/Coolangatta,Fukuoka,Japan,2,0,0,0,0,0,2,0,0,2005,7
-Jul-05,Gold Coast/Coolangatta,Hamilton,New Zealand,1020,0,0,922,0,0,1942,0,0,2005,7
-Jul-05,Gold Coast/Coolangatta,Osaka,Japan,471,0,0,514,30.766,0,985,30.766,0,2005,7
-Jul-05,Gold Coast/Coolangatta,Wellington,New Zealand,595,0,0,576,0,0,1171,0,0,2005,7
+Jul-05,Gold Coast,Auckland,New Zealand,4552,0,0,4346,0,0,8898,0,0,2005,7
+Jul-05,Gold Coast,Christchurch,New Zealand,3858,0,0,3337,0,0,7195,0,0,2005,7
+Jul-05,Gold Coast,Dunedin,New Zealand,499,0,0,468,0,0,967,0,0,2005,7
+Jul-05,Gold Coast,Fukuoka,Japan,2,0,0,0,0,0,2,0,0,2005,7
+Jul-05,Gold Coast,Hamilton,New Zealand,1020,0,0,922,0,0,1942,0,0,2005,7
+Jul-05,Gold Coast,Osaka,Japan,471,0,0,514,30.766,0,985,30.766,0,2005,7
+Jul-05,Gold Coast,Wellington,New Zealand,595,0,0,576,0,0,1171,0,0,2005,7
 Jul-05,Melbourne,Auckland,New Zealand,26200,1739.557,35.887,22920,1583.616,52.489,49120,3323.173,88.376,2005,7
 Jul-05,Melbourne,Bangkok,Thailand,11435,494.686,40.708,7097,276.4,0.32,18532,771.086,41.028,2005,7
 Jul-05,Melbourne,Beijing,China,1317,2.279,0,933,8.077,0,2250,10.356,0,2005,7
@@ -53319,12 +53319,12 @@ Aug-05,Darwin,Jakarta,Indonesia,0,0,0,0,0,0,0,0,0,2005,8
 Aug-05,Darwin,Kupang,Indonesia,146,0,0,140,0,0,286,0,0,2005,8
 Aug-05,Darwin,Singapore,Singapore,2837,40.784,1.016,3559,15.481,11.197,6396,56.265,12.213,2005,8
 Aug-05,Darwin,Tokyo,Japan,0,0,0,189,0,0,189,0,0,2005,8
-Aug-05,Gold Coast/Coolangatta,Auckland,New Zealand,4393,0,0,4292,0,0,8685,0,0,2005,8
-Aug-05,Gold Coast/Coolangatta,Christchurch,New Zealand,3821,0,0,3881,0,0,7702,0,0,2005,8
-Aug-05,Gold Coast/Coolangatta,Dunedin,New Zealand,476,0,0,487,0,0,963,0,0,2005,8
-Aug-05,Gold Coast/Coolangatta,Hamilton,New Zealand,817,0,0,964,0,0,1781,0,0,2005,8
-Aug-05,Gold Coast/Coolangatta,Osaka,Japan,486,0,0,829,18.15,0,1315,18.15,0,2005,8
-Aug-05,Gold Coast/Coolangatta,Wellington,New Zealand,437,0,0,461,0,0,898,0,0,2005,8
+Aug-05,Gold Coast,Auckland,New Zealand,4393,0,0,4292,0,0,8685,0,0,2005,8
+Aug-05,Gold Coast,Christchurch,New Zealand,3821,0,0,3881,0,0,7702,0,0,2005,8
+Aug-05,Gold Coast,Dunedin,New Zealand,476,0,0,487,0,0,963,0,0,2005,8
+Aug-05,Gold Coast,Hamilton,New Zealand,817,0,0,964,0,0,1781,0,0,2005,8
+Aug-05,Gold Coast,Osaka,Japan,486,0,0,829,18.15,0,1315,18.15,0,2005,8
+Aug-05,Gold Coast,Wellington,New Zealand,437,0,0,461,0,0,898,0,0,2005,8
 Aug-05,Melbourne,Anchorage,USA,0,0,0,0,0,0,0,0,0,2005,8
 Aug-05,Melbourne,Auckland,New Zealand,23330,1469.476,35.067,22665,1457.248,53.621,45995,2926.724,88.688,2005,8
 Aug-05,Melbourne,Bangkok,Thailand,8180,572.148,45.591,6589,308.461,0.861,14769,880.609,46.452,2005,8
@@ -53478,13 +53478,13 @@ Sep-05,Darwin,Bandar Seri Begawan,Brunei,588,2.981,0,663,0.121,0,1251,3.102,0,20
 Sep-05,Darwin,Denpasar,Indonesia,1281,0.364,0,1516,0.583,0,2797,0.947,0,2005,9
 Sep-05,Darwin,Kupang,Indonesia,104,0,0,104,0,0,208,0,0,2005,9
 Sep-05,Darwin,Singapore,Singapore,3019,35.067,0.719,2157,16.166,11.974,5176,51.233,12.693,2005,9
-Sep-05,Gold Coast/Coolangatta,Auckland,New Zealand,4135,0,0,4299,0,0,8434,0,0,2005,9
-Sep-05,Gold Coast/Coolangatta,Christchurch,New Zealand,3652,0,0,3423,0,0,7075,0,0,2005,9
-Sep-05,Gold Coast/Coolangatta,Dunedin,New Zealand,689,0,0,622,0,0,1311,0,0,2005,9
-Sep-05,Gold Coast/Coolangatta,Fukuoka,Japan,3,0,0,0,0,0,3,0,0,2005,9
-Sep-05,Gold Coast/Coolangatta,Hamilton,New Zealand,1052,0,0,1062,0,0,2114,0,0,2005,9
-Sep-05,Gold Coast/Coolangatta,Osaka,Japan,562,0,0,838,5.739,0,1400,5.739,0,2005,9
-Sep-05,Gold Coast/Coolangatta,Wellington,New Zealand,642,0,0,529,0,0,1171,0,0,2005,9
+Sep-05,Gold Coast,Auckland,New Zealand,4135,0,0,4299,0,0,8434,0,0,2005,9
+Sep-05,Gold Coast,Christchurch,New Zealand,3652,0,0,3423,0,0,7075,0,0,2005,9
+Sep-05,Gold Coast,Dunedin,New Zealand,689,0,0,622,0,0,1311,0,0,2005,9
+Sep-05,Gold Coast,Fukuoka,Japan,3,0,0,0,0,0,3,0,0,2005,9
+Sep-05,Gold Coast,Hamilton,New Zealand,1052,0,0,1062,0,0,2114,0,0,2005,9
+Sep-05,Gold Coast,Osaka,Japan,562,0,0,838,5.739,0,1400,5.739,0,2005,9
+Sep-05,Gold Coast,Wellington,New Zealand,642,0,0,529,0,0,1171,0,0,2005,9
 Sep-05,Melbourne,Anchorage,USA,0,0,0,0,0,0,0,0,0,2005,9
 Sep-05,Melbourne,Auckland,New Zealand,25413,1258.431,32.607,24429,1452.778,63.845,49842,2711.209,96.452,2005,9
 Sep-05,Melbourne,Bangkok,Thailand,9261,522.24,49.304,6634,358.403,0.144,15895,880.643,49.448,2005,9
@@ -53642,12 +53642,12 @@ Oct-05,Darwin,Bandar Seri Begawan,Brunei,870,2.892,0,624,0.362,0,1494,3.254,0,20
 Oct-05,Darwin,Denpasar,Indonesia,1167,0,0,947,1.065,0,2114,1.065,0,2005,10
 Oct-05,Darwin,Kupang,Indonesia,133,0,0,172,0,0,305,0,0,2005,10
 Oct-05,Darwin,Singapore,Singapore,3281,32.532,0.739,2066,16.157,11.935,5347,48.689,12.674,2005,10
-Oct-05,Gold Coast/Coolangatta,Auckland,New Zealand,3983,0,0,4477,0,0,8460,0,0,2005,10
-Oct-05,Gold Coast/Coolangatta,Christchurch,New Zealand,2971,0,0,3513,0,0,6484,0,0,2005,10
-Oct-05,Gold Coast/Coolangatta,Dunedin,New Zealand,469,0,0,527,0,0,996,0,0,2005,10
-Oct-05,Gold Coast/Coolangatta,Hamilton,New Zealand,1081,0,0,1150,0,0,2231,0,0,2005,10
-Oct-05,Gold Coast/Coolangatta,Osaka,Japan,784,0,0,1057,0.408,0,1841,0.408,0,2005,10
-Oct-05,Gold Coast/Coolangatta,Wellington,New Zealand,611,0,0,777,0,0,1388,0,0,2005,10
+Oct-05,Gold Coast,Auckland,New Zealand,3983,0,0,4477,0,0,8460,0,0,2005,10
+Oct-05,Gold Coast,Christchurch,New Zealand,2971,0,0,3513,0,0,6484,0,0,2005,10
+Oct-05,Gold Coast,Dunedin,New Zealand,469,0,0,527,0,0,996,0,0,2005,10
+Oct-05,Gold Coast,Hamilton,New Zealand,1081,0,0,1150,0,0,2231,0,0,2005,10
+Oct-05,Gold Coast,Osaka,Japan,784,0,0,1057,0.408,0,1841,0.408,0,2005,10
+Oct-05,Gold Coast,Wellington,New Zealand,611,0,0,777,0,0,1388,0,0,2005,10
 Oct-05,Melbourne,Auckland,New Zealand,29698,1305.192,30.924,28190,1620.359,61.977,57888,2925.551,92.901,2005,10
 Oct-05,Melbourne,Bangkok,Thailand,10859,499.615,52.253,7409,366.313,0.643,18268,865.928,52.896,2005,10
 Oct-05,Melbourne,Beijing,China,1184,2.106,0,663,9.987,0,1847,12.093,0,2005,10
@@ -53798,12 +53798,12 @@ Nov-05,Darwin,Bandar Seri Begawan,Brunei,572,1.311,0,571,0.696,0,1143,2.007,0,20
 Nov-05,Darwin,Denpasar,Indonesia,764,0.369,0,911,0.1,0,1675,0.469,0,2005,11
 Nov-05,Darwin,Kupang,Indonesia,93,0,0,132,0,0,225,0,0,2005,11
 Nov-05,Darwin,Singapore,Singapore,2324,23.679,0.75,1746,9.387,12.688,4070,33.066,13.438,2005,11
-Nov-05,Gold Coast/Coolangatta,Auckland,New Zealand,2768,0,0,3133,0,0,5901,0,0,2005,11
-Nov-05,Gold Coast/Coolangatta,Christchurch,New Zealand,1280,0,0,1417,0,0,2697,0,0,2005,11
-Nov-05,Gold Coast/Coolangatta,Fukuoka,Japan,3,0,0,0,0,0,3,0,0,2005,11
-Nov-05,Gold Coast/Coolangatta,Hamilton,New Zealand,660,0,0,719,0,0,1379,0,0,2005,11
-Nov-05,Gold Coast/Coolangatta,Osaka,Japan,543,0,0,914,1.55,0,1457,1.55,0,2005,11
-Nov-05,Gold Coast/Coolangatta,Wellington,New Zealand,731,0,0,756,0,0,1487,0,0,2005,11
+Nov-05,Gold Coast,Auckland,New Zealand,2768,0,0,3133,0,0,5901,0,0,2005,11
+Nov-05,Gold Coast,Christchurch,New Zealand,1280,0,0,1417,0,0,2697,0,0,2005,11
+Nov-05,Gold Coast,Fukuoka,Japan,3,0,0,0,0,0,3,0,0,2005,11
+Nov-05,Gold Coast,Hamilton,New Zealand,660,0,0,719,0,0,1379,0,0,2005,11
+Nov-05,Gold Coast,Osaka,Japan,543,0,0,914,1.55,0,1457,1.55,0,2005,11
+Nov-05,Gold Coast,Wellington,New Zealand,731,0,0,756,0,0,1487,0,0,2005,11
 Nov-05,Melbourne,Auckland,New Zealand,28130,1434.452,35.923,29729,1590.082,65.011,57859,3024.534,100.934,2005,11
 Nov-05,Melbourne,Bangkok,Thailand,8615,462.592,42.213,7148,332.442,0,15763,795.034,42.213,2005,11
 Nov-05,Melbourne,Beijing,China,1601,3.96,0,1232,11.946,0,2833,15.906,0,2005,11
@@ -53952,12 +53952,12 @@ Dec-05,Darwin,Bandar Seri Begawan,Brunei,449,0.227,0,1040,0.42,0,1489,0.647,0,20
 Dec-05,Darwin,Denpasar,Indonesia,1081,0,0,1307,0.2,0,2388,0.2,0,2005,12
 Dec-05,Darwin,Kupang,Indonesia,68,0,0,194,0,0,262,0,0,2005,12
 Dec-05,Darwin,Singapore,Singapore,2252,28.46,2.258,2912,8.978,12.403,5164,37.438,14.661,2005,12
-Dec-05,Gold Coast/Coolangatta,Auckland,New Zealand,3840,0,0,3797,0,0,7637,0,0,2005,12
-Dec-05,Gold Coast/Coolangatta,Christchurch,New Zealand,2558,0,0,2561,0,0,5119,0,0,2005,12
-Dec-05,Gold Coast/Coolangatta,Fukuoka,Japan,2,0,0,0,0,0,2,0,0,2005,12
-Dec-05,Gold Coast/Coolangatta,Hamilton,New Zealand,993,0,0,1200,0,0,2193,0,0,2005,12
-Dec-05,Gold Coast/Coolangatta,Osaka,Japan,732,0,0,998,3.79,0,1730,3.79,0,2005,12
-Dec-05,Gold Coast/Coolangatta,Wellington,New Zealand,750,0,0,1007,0,0,1757,0,0,2005,12
+Dec-05,Gold Coast,Auckland,New Zealand,3840,0,0,3797,0,0,7637,0,0,2005,12
+Dec-05,Gold Coast,Christchurch,New Zealand,2558,0,0,2561,0,0,5119,0,0,2005,12
+Dec-05,Gold Coast,Fukuoka,Japan,2,0,0,0,0,0,2,0,0,2005,12
+Dec-05,Gold Coast,Hamilton,New Zealand,993,0,0,1200,0,0,2193,0,0,2005,12
+Dec-05,Gold Coast,Osaka,Japan,732,0,0,998,3.79,0,1730,3.79,0,2005,12
+Dec-05,Gold Coast,Wellington,New Zealand,750,0,0,1007,0,0,1757,0,0,2005,12
 Dec-05,Melbourne,Auckland,New Zealand,27919,1698.124,63.658,31201,1405.183,89.3,59120,3103.307,152.958,2005,12
 Dec-05,Melbourne,Bangkok,Thailand,8558,475.954,69.357,10384,450.2,0,18942,926.154,69.357,2005,12
 Dec-05,Melbourne,Beijing,China,1462,1.795,0,1191,7.486,0,2653,9.281,0,2005,12
@@ -54107,11 +54107,11 @@ Jan-06,Darwin,Bombay,India,0,0,0,133,0,0,133,0,0,2006,1
 Jan-06,Darwin,Denpasar,Indonesia,1230,0,0,832,0.47,0,2062,0.47,0,2006,1
 Jan-06,Darwin,Kupang,Indonesia,165,0,0,129,0,0,294,0,0,2006,1
 Jan-06,Darwin,Singapore,Singapore,3650,13.805,0.964,2798,6.575,13.531,6448,20.38,14.495,2006,1
-Jan-06,Gold Coast/Coolangatta,Auckland,New Zealand,4145,0,0,3815,0,0,7960,0,0,2006,1
-Jan-06,Gold Coast/Coolangatta,Christchurch,New Zealand,3051,0,0,2902,0,0,5953,0,0,2006,1
-Jan-06,Gold Coast/Coolangatta,Hamilton,New Zealand,1088,0,0,1038,0,0,2126,0,0,2006,1
-Jan-06,Gold Coast/Coolangatta,Osaka,Japan,558,0,0,915,0,0,1473,0,0,2006,1
-Jan-06,Gold Coast/Coolangatta,Wellington,New Zealand,909,0,0,787,0,0,1696,0,0,2006,1
+Jan-06,Gold Coast,Auckland,New Zealand,4145,0,0,3815,0,0,7960,0,0,2006,1
+Jan-06,Gold Coast,Christchurch,New Zealand,3051,0,0,2902,0,0,5953,0,0,2006,1
+Jan-06,Gold Coast,Hamilton,New Zealand,1088,0,0,1038,0,0,2126,0,0,2006,1
+Jan-06,Gold Coast,Osaka,Japan,558,0,0,915,0,0,1473,0,0,2006,1
+Jan-06,Gold Coast,Wellington,New Zealand,909,0,0,787,0,0,1696,0,0,2006,1
 Jan-06,Melbourne,Auckland,New Zealand,32927,1598.106,24.418,30933,1106.612,41.154,63860,2704.718,65.572,2006,1
 Jan-06,Melbourne,Bangkok,Thailand,10765,343.848,33.843,7327,459.185,0.496,18092,803.033,34.339,2006,1
 Jan-06,Melbourne,Beijing,China,1400,7.664,0,1081,15.478,0.086,2481,23.142,0.086,2006,1
@@ -54264,11 +54264,11 @@ Feb-06,Darwin,Hong Kong,Hong Kong,0,0,0,0,0,0,0,0,0,2006,2
 Feb-06,Darwin,Kupang,Indonesia,63,0,0,122,0,0,185,0,0,2006,2
 Feb-06,Darwin,Shanghai,China,0,68.119,0,0,0,0,0,68.119,0,2006,2
 Feb-06,Darwin,Singapore,Singapore,2868,14.606,0.872,2141,6.384,13.893,5009,20.99,14.765,2006,2
-Feb-06,Gold Coast/Coolangatta,Auckland,New Zealand,2997,0,0,3531,0,0,6528,0,0,2006,2
-Feb-06,Gold Coast/Coolangatta,Christchurch,New Zealand,2279,0,0,2258,0,0,4537,0,0,2006,2
-Feb-06,Gold Coast/Coolangatta,Hamilton,New Zealand,747,0,0,785,0,0,1532,0,0,2006,2
-Feb-06,Gold Coast/Coolangatta,Osaka,Japan,405,0,0,811,0,0,1216,0,0,2006,2
-Feb-06,Gold Coast/Coolangatta,Wellington,New Zealand,845,0,0,775,0,0,1620,0,0,2006,2
+Feb-06,Gold Coast,Auckland,New Zealand,2997,0,0,3531,0,0,6528,0,0,2006,2
+Feb-06,Gold Coast,Christchurch,New Zealand,2279,0,0,2258,0,0,4537,0,0,2006,2
+Feb-06,Gold Coast,Hamilton,New Zealand,747,0,0,785,0,0,1532,0,0,2006,2
+Feb-06,Gold Coast,Osaka,Japan,405,0,0,811,0,0,1216,0,0,2006,2
+Feb-06,Gold Coast,Wellington,New Zealand,845,0,0,775,0,0,1620,0,0,2006,2
 Feb-06,Melbourne,Auckland,New Zealand,26668,1683.159,30.836,27307,1305.022,46.001,53975,2988.181,76.837,2006,2
 Feb-06,Melbourne,Bangkok,Thailand,8482,384.203,33.381,6998,409.885,0.397,15480,794.088,33.778,2006,2
 Feb-06,Melbourne,Beijing,China,1308,5.979,0,1099,22.206,0.187,2407,28.185,0.187,2006,2
@@ -54416,11 +54416,11 @@ Mar-06,Darwin,Bombay,India,0,0,0,134,1.498,0,134,1.498,0,2006,3
 Mar-06,Darwin,Denpasar,Indonesia,636,0,0,754,0.214,0,1390,0.214,0,2006,3
 Mar-06,Darwin,Kupang,Indonesia,49,0,0,193,0,0,242,0,0,2006,3
 Mar-06,Darwin,Singapore,Singapore,2946,19.871,0.962,2977,4.36,13.332,5923,24.231,14.294,2006,3
-Mar-06,Gold Coast/Coolangatta,Auckland,New Zealand,3418,0,0,3414,0.911,0,6832,0.911,0,2006,3
-Mar-06,Gold Coast/Coolangatta,Christchurch,New Zealand,2652,0,0,2392,0,0,5044,0,0,2006,3
-Mar-06,Gold Coast/Coolangatta,Hamilton,New Zealand,939,0,0,833,0,0,1772,0,0,2006,3
-Mar-06,Gold Coast/Coolangatta,Osaka,Japan,371,0,0,552,0.813,0,923,0.813,0,2006,3
-Mar-06,Gold Coast/Coolangatta,Wellington,New Zealand,1055,0,0,1054,0,0,2109,0,0,2006,3
+Mar-06,Gold Coast,Auckland,New Zealand,3418,0,0,3414,0.911,0,6832,0.911,0,2006,3
+Mar-06,Gold Coast,Christchurch,New Zealand,2652,0,0,2392,0,0,5044,0,0,2006,3
+Mar-06,Gold Coast,Hamilton,New Zealand,939,0,0,833,0,0,1772,0,0,2006,3
+Mar-06,Gold Coast,Osaka,Japan,371,0,0,552,0.813,0,923,0.813,0,2006,3
+Mar-06,Gold Coast,Wellington,New Zealand,1055,0,0,1054,0,0,2109,0,0,2006,3
 Mar-06,Melbourne,Auckland,New Zealand,31563,1529.144,36.822,28483,1442.067,50.738,60046,2971.211,87.56,2006,3
 Mar-06,Melbourne,Bangkok,Thailand,7654,543.191,38.142,8133,499.962,0,15787,1043.153,38.142,2006,3
 Mar-06,Melbourne,Beijing,China,693,17.646,0,832,21.899,0.278,1525,39.545,0.278,2006,3
@@ -54573,11 +54573,11 @@ Apr-06,Darwin,Bombay,India,0,0,0,249,0,0,249,0,0,2006,4
 Apr-06,Darwin,Denpasar,Indonesia,725,0,0,1115,0.831,0,1840,0.831,0,2006,4
 Apr-06,Darwin,Kupang,Indonesia,126,0,0,186,0,0,312,0,0,2006,4
 Apr-06,Darwin,Singapore,Singapore,4036,23.121,1.125,4106,11.826,15.052,8142,34.947,16.177,2006,4
-Apr-06,Gold Coast/Coolangatta,Auckland,New Zealand,3691,0.158,0,3830,0,0,7521,0.158,0,2006,4
-Apr-06,Gold Coast/Coolangatta,Christchurch,New Zealand,2522,0,0,2217,0,0,4739,0,0,2006,4
-Apr-06,Gold Coast/Coolangatta,Hamilton,New Zealand,578,0,0,556,0,0,1134,0,0,2006,4
-Apr-06,Gold Coast/Coolangatta,Osaka,Japan,403,0,0,465,0.775,0,868,0.775,0,2006,4
-Apr-06,Gold Coast/Coolangatta,Wellington,New Zealand,828,0,0,798,0,0,1626,0,0,2006,4
+Apr-06,Gold Coast,Auckland,New Zealand,3691,0.158,0,3830,0,0,7521,0.158,0,2006,4
+Apr-06,Gold Coast,Christchurch,New Zealand,2522,0,0,2217,0,0,4739,0,0,2006,4
+Apr-06,Gold Coast,Hamilton,New Zealand,578,0,0,556,0,0,1134,0,0,2006,4
+Apr-06,Gold Coast,Osaka,Japan,403,0,0,465,0.775,0,868,0.775,0,2006,4
+Apr-06,Gold Coast,Wellington,New Zealand,828,0,0,798,0,0,1626,0,0,2006,4
 Apr-06,Melbourne,Auckland,New Zealand,31503,1150.639,34.204,30870,1382.301,58.912,62373,2532.94,93.116,2006,4
 Apr-06,Melbourne,Bangkok,Thailand,7420,461.071,34.357,8600,390.681,0.14,16020,851.752,34.497,2006,4
 Apr-06,Melbourne,Beijing,China,610,2.347,0,1002,6.976,0.166,1612,9.323,0.166,2006,4
@@ -54729,12 +54729,12 @@ May-06,Darwin,Manila,Philippines,18,0,0,0,0,0,18,0,0,2006,5
 May-06,Darwin,New York,USA,0,0,0,0,0,0,0,0,0,2006,5
 May-06,Darwin,Shanghai,China,0,0,0,0,0,0,0,0,0,2006,5
 May-06,Darwin,Singapore,Singapore,3149,28.996,1.306,3519,7.428,13.382,6668,36.424,14.688,2006,5
-May-06,Gold Coast/Coolangatta,Auckland,New Zealand,2966,0,0,3022,0,0,5988,0,0,2006,5
-May-06,Gold Coast/Coolangatta,Christchurch,New Zealand,1857,0,0,1803,0,0,3660,0,0,2006,5
-May-06,Gold Coast/Coolangatta,Fukuoka,Japan,2,0,0,0,0,0,2,0,0,2006,5
-May-06,Gold Coast/Coolangatta,Hamilton,New Zealand,611,0,0,462,0,0,1073,0,0,2006,5
-May-06,Gold Coast/Coolangatta,Osaka,Japan,413,0,0,551,0,0,964,0,0,2006,5
-May-06,Gold Coast/Coolangatta,Wellington,New Zealand,724,0,0,720,0,0,1444,0,0,2006,5
+May-06,Gold Coast,Auckland,New Zealand,2966,0,0,3022,0,0,5988,0,0,2006,5
+May-06,Gold Coast,Christchurch,New Zealand,1857,0,0,1803,0,0,3660,0,0,2006,5
+May-06,Gold Coast,Fukuoka,Japan,2,0,0,0,0,0,2,0,0,2006,5
+May-06,Gold Coast,Hamilton,New Zealand,611,0,0,462,0,0,1073,0,0,2006,5
+May-06,Gold Coast,Osaka,Japan,413,0,0,551,0,0,964,0,0,2006,5
+May-06,Gold Coast,Wellington,New Zealand,724,0,0,720,0,0,1444,0,0,2006,5
 May-06,Melbourne,Auckland,New Zealand,24538,1024.772,38.695,24348,1267.539,49.176,48886,2292.311,87.871,2006,5
 May-06,Melbourne,Bangkok,Thailand,6696,543.913,38.755,8518,345.608,0.145,15214,889.521,38.9,2006,5
 May-06,Melbourne,Beijing,China,769,1.314,0.022,968,7.386,0.153,1737,8.7,0.175,2006,5
@@ -54879,12 +54879,12 @@ Jun-06,Darwin,Bombay,India,0,0,0,280,0.47,0,280,0.47,0,2006,6
 Jun-06,Darwin,Denpasar,Indonesia,870,0,0,1366,0.761,0,2236,0.761,0,2006,6
 Jun-06,Darwin,Kupang,Indonesia,108,0,0,216,0,0,324,0,0,2006,6
 Jun-06,Darwin,Singapore,Singapore,3768,23.98,1.057,4390,9.757,15.07,8158,33.737,16.127,2006,6
-Jun-06,Gold Coast/Coolangatta,Auckland,New Zealand,3152,0,0,2728,0,0,5880,0,0,2006,6
-Jun-06,Gold Coast/Coolangatta,Christchurch,New Zealand,2241,0,0,1956,0,0,4197,0,0,2006,6
-Jun-06,Gold Coast/Coolangatta,Fukuoka,Japan,10,0,0,0,0,0,10,0,0,2006,6
-Jun-06,Gold Coast/Coolangatta,Hamilton,New Zealand,495,0,0,614,0,0,1109,0,0,2006,6
-Jun-06,Gold Coast/Coolangatta,Osaka,Japan,384,0,0,289,0,0,673,0,0,2006,6
-Jun-06,Gold Coast/Coolangatta,Wellington,New Zealand,840,0,0,672,0,0,1512,0,0,2006,6
+Jun-06,Gold Coast,Auckland,New Zealand,3152,0,0,2728,0,0,5880,0,0,2006,6
+Jun-06,Gold Coast,Christchurch,New Zealand,2241,0,0,1956,0,0,4197,0,0,2006,6
+Jun-06,Gold Coast,Fukuoka,Japan,10,0,0,0,0,0,10,0,0,2006,6
+Jun-06,Gold Coast,Hamilton,New Zealand,495,0,0,614,0,0,1109,0,0,2006,6
+Jun-06,Gold Coast,Osaka,Japan,384,0,0,289,0,0,673,0,0,2006,6
+Jun-06,Gold Coast,Wellington,New Zealand,840,0,0,672,0,0,1512,0,0,2006,6
 Jun-06,Melbourne,Anchorage,USA,0,0,0,0,0,0,0,0,0,2006,6
 Jun-06,Melbourne,Auckland,New Zealand,23347,959.399,37.07,22764,1181.571,46.401,46111,2140.97,83.471,2006,6
 Jun-06,Melbourne,Bangkok,Thailand,7322,482.871,36.951,11068,320.024,0.214,18390,802.895,37.165,2006,6
@@ -55031,11 +55031,11 @@ Jul-06,Darwin,Denpasar,Indonesia,1382,0,0,1204,0.304,0,2586,0.304,0,2006,7
 Jul-06,Darwin,Kupang,Indonesia,169,0,0,246,0,0,415,0,0,2006,7
 Jul-06,Darwin,London,UK,0,0,0,58,0,0,58,0,0,2006,7
 Jul-06,Darwin,Singapore,Singapore,5937,24.324,1.287,4105,23.794,15.493,10042,48.118,16.78,2006,7
-Jul-06,Gold Coast/Coolangatta,Auckland,New Zealand,3662,0.127,0,3564,0,0,7226,0.127,0,2006,7
-Jul-06,Gold Coast/Coolangatta,Christchurch,New Zealand,3523,0,0,2979,0,0,6502,0,0,2006,7
-Jul-06,Gold Coast/Coolangatta,Dunedin,New Zealand,418,0,0,393,0,0,811,0,0,2006,7
-Jul-06,Gold Coast/Coolangatta,Hamilton,New Zealand,990,0,0,908,0,0,1898,0,0,2006,7
-Jul-06,Gold Coast/Coolangatta,Wellington,New Zealand,909,0,0,857,0,0,1766,0,0,2006,7
+Jul-06,Gold Coast,Auckland,New Zealand,3662,0.127,0,3564,0,0,7226,0.127,0,2006,7
+Jul-06,Gold Coast,Christchurch,New Zealand,3523,0,0,2979,0,0,6502,0,0,2006,7
+Jul-06,Gold Coast,Dunedin,New Zealand,418,0,0,393,0,0,811,0,0,2006,7
+Jul-06,Gold Coast,Hamilton,New Zealand,990,0,0,908,0,0,1898,0,0,2006,7
+Jul-06,Gold Coast,Wellington,New Zealand,909,0,0,857,0,0,1766,0,0,2006,7
 Jul-06,Melbourne,Auckland,New Zealand,22634,1073.944,38.266,22735,1394.555,56.471,45369,2468.499,94.737,2006,7
 Jul-06,Melbourne,Bangkok,Thailand,10290,492.175,33.988,8274,378.097,9.569,18564,870.272,43.557,2006,7
 Jul-06,Melbourne,Beijing,China,1137,3.597,0,702,7.262,0.222,1839,10.859,0.222,2006,7
@@ -55177,11 +55177,11 @@ Aug-06,Darwin,Denpasar,Indonesia,820,0,0,1327,0.17,0,2147,0.17,0,2006,8
 Aug-06,Darwin,Kupang,Indonesia,155,0,0,178,0,0,333,0,0,2006,8
 Aug-06,Darwin,London,UK,2,0,0,0,0,0,2,0,0,2006,8
 Aug-06,Darwin,Singapore,Singapore,3850,25.07,1.077,4612,37.016,17.395,8462,62.086,18.472,2006,8
-Aug-06,Gold Coast/Coolangatta,Auckland,New Zealand,3447,0.107,0,3424,0,0,6871,0.107,0,2006,8
-Aug-06,Gold Coast/Coolangatta,Christchurch,New Zealand,3012,0,0,3190,0,0,6202,0,0,2006,8
-Aug-06,Gold Coast/Coolangatta,Dunedin,New Zealand,393,0,0,395,0,0,788,0,0,2006,8
-Aug-06,Gold Coast/Coolangatta,Hamilton,New Zealand,910,0,0,850,0,0,1760,0,0,2006,8
-Aug-06,Gold Coast/Coolangatta,Wellington,New Zealand,734,0,0,760,0,0,1494,0,0,2006,8
+Aug-06,Gold Coast,Auckland,New Zealand,3447,0.107,0,3424,0,0,6871,0.107,0,2006,8
+Aug-06,Gold Coast,Christchurch,New Zealand,3012,0,0,3190,0,0,6202,0,0,2006,8
+Aug-06,Gold Coast,Dunedin,New Zealand,393,0,0,395,0,0,788,0,0,2006,8
+Aug-06,Gold Coast,Hamilton,New Zealand,910,0,0,850,0,0,1760,0,0,2006,8
+Aug-06,Gold Coast,Wellington,New Zealand,734,0,0,760,0,0,1494,0,0,2006,8
 Aug-06,Melbourne,Auckland,New Zealand,22617,1337.829,50.543,21651,1475.715,65.92,44268,2813.544,116.463,2006,8
 Aug-06,Melbourne,Bangkok,Thailand,8519,516.01,35.229,9412,400.819,0.484,17931,916.829,35.713,2006,8
 Aug-06,Melbourne,Beijing,China,1069,4.337,0,1004,7.136,0.242,2073,11.473,0.242,2006,8
@@ -55325,11 +55325,11 @@ Sep-06,Darwin,Frankfurt,Germany,0,0,0,0,0,0,0,0,0,2006,9
 Sep-06,Darwin,Kupang,Indonesia,99,0,0,190,0,0,289,0,0,2006,9
 Sep-06,Darwin,Shanghai,China,0,0,0,0,0,0,0,0,0,2006,9
 Sep-06,Darwin,Singapore,Singapore,3707,38.488,1.457,3172,20.108,14.111,6879,58.596,15.568,2006,9
-Sep-06,Gold Coast/Coolangatta,Auckland,New Zealand,4111,0,0,4282,0,0,8393,0,0,2006,9
-Sep-06,Gold Coast/Coolangatta,Christchurch,New Zealand,3079,0,0,3249,0,0,6328,0,0,2006,9
-Sep-06,Gold Coast/Coolangatta,Dunedin,New Zealand,486,0,0,532,0,0,1018,0,0,2006,9
-Sep-06,Gold Coast/Coolangatta,Hamilton,New Zealand,856,0,0,930,0,0,1786,0,0,2006,9
-Sep-06,Gold Coast/Coolangatta,Wellington,New Zealand,829,0,0,856,0,0,1685,0,0,2006,9
+Sep-06,Gold Coast,Auckland,New Zealand,4111,0,0,4282,0,0,8393,0,0,2006,9
+Sep-06,Gold Coast,Christchurch,New Zealand,3079,0,0,3249,0,0,6328,0,0,2006,9
+Sep-06,Gold Coast,Dunedin,New Zealand,486,0,0,532,0,0,1018,0,0,2006,9
+Sep-06,Gold Coast,Hamilton,New Zealand,856,0,0,930,0,0,1786,0,0,2006,9
+Sep-06,Gold Coast,Wellington,New Zealand,829,0,0,856,0,0,1685,0,0,2006,9
 Sep-06,Melbourne,Anchorage,USA,0,0,0,0,0,0,0,0,0,2006,9
 Sep-06,Melbourne,Auckland,New Zealand,26455,1338.684,47.315,26269,1460.3,69.704,52724,2798.984,117.019,2006,9
 Sep-06,Melbourne,Bangkok,Thailand,9761,486.029,36.915,9776,401.447,0.449,19537,887.476,37.364,2006,9
@@ -55480,11 +55480,11 @@ Oct-06,Darwin,Bombay,India,0,0,0,333,0,0,333,0,0,2006,10
 Oct-06,Darwin,Denpasar,Indonesia,1329,0,0,1132,0.345,0,2461,0.345,0,2006,10
 Oct-06,Darwin,Kupang,Indonesia,128,0,0,201,0,0,329,0,0,2006,10
 Oct-06,Darwin,Singapore,Singapore,3864,40.945,1.222,3041,39.817,12.608,6905,80.762,13.83,2006,10
-Oct-06,Gold Coast/Coolangatta,Auckland,New Zealand,3701,0.274,0,4340,0.223,0,8041,0.497,0,2006,10
-Oct-06,Gold Coast/Coolangatta,Christchurch,New Zealand,2505,0,0,2277,0,0,4782,0,0,2006,10
-Oct-06,Gold Coast/Coolangatta,Dunedin,New Zealand,255,0,0,377,0,0,632,0,0,2006,10
-Oct-06,Gold Coast/Coolangatta,Hamilton,New Zealand,437,0,0,554,0,0,991,0,0,2006,10
-Oct-06,Gold Coast/Coolangatta,Wellington,New Zealand,514,0,0,614,0,0,1128,0,0,2006,10
+Oct-06,Gold Coast,Auckland,New Zealand,3701,0.274,0,4340,0.223,0,8041,0.497,0,2006,10
+Oct-06,Gold Coast,Christchurch,New Zealand,2505,0,0,2277,0,0,4782,0,0,2006,10
+Oct-06,Gold Coast,Dunedin,New Zealand,255,0,0,377,0,0,632,0,0,2006,10
+Oct-06,Gold Coast,Hamilton,New Zealand,437,0,0,554,0,0,991,0,0,2006,10
+Oct-06,Gold Coast,Wellington,New Zealand,514,0,0,614,0,0,1128,0,0,2006,10
 Oct-06,Melbourne,Anchorage,USA,0,0,0,0,0,0,0,0,0,2006,10
 Oct-06,Melbourne,Auckland,New Zealand,29358,1504.341,51.032,29778,1498.861,76.177,59136,3003.202,127.209,2006,10
 Oct-06,Melbourne,Bangkok,Thailand,9667,509.416,34.503,9045,507.013,0,18712,1016.429,34.503,2006,10
@@ -55633,10 +55633,10 @@ Nov-06,Darwin,Bombay,India,0,0,0,311,5.371,0,311,5.371,0,2006,11
 Nov-06,Darwin,Denpasar,Indonesia,957,0,0,1001,0.2,0,1958,0.2,0,2006,11
 Nov-06,Darwin,Kupang,Indonesia,66,0,0,114,0,0,180,0,0,2006,11
 Nov-06,Darwin,Singapore,Singapore,3226,0,0,2971,0,0,6197,0,0,2006,11
-Nov-06,Gold Coast/Coolangatta,Auckland,New Zealand,2930,0,0,3429,0.153,0,6359,0.153,0,2006,11
-Nov-06,Gold Coast/Coolangatta,Christchurch,New Zealand,1819,0,0,2030,0,0,3849,0,0,2006,11
-Nov-06,Gold Coast/Coolangatta,Hamilton,New Zealand,862,0,0,837,0,0,1699,0,0,2006,11
-Nov-06,Gold Coast/Coolangatta,Wellington,New Zealand,741,0,0,661,0,0,1402,0,0,2006,11
+Nov-06,Gold Coast,Auckland,New Zealand,2930,0,0,3429,0.153,0,6359,0.153,0,2006,11
+Nov-06,Gold Coast,Christchurch,New Zealand,1819,0,0,2030,0,0,3849,0,0,2006,11
+Nov-06,Gold Coast,Hamilton,New Zealand,862,0,0,837,0,0,1699,0,0,2006,11
+Nov-06,Gold Coast,Wellington,New Zealand,741,0,0,661,0,0,1402,0,0,2006,11
 Nov-06,Melbourne,Auckland,New Zealand,29442,1523.792,58.217,30448,1774.072,73.445,59890,3297.864,131.662,2006,11
 Nov-06,Melbourne,Bahrain,Bahrain,0,0,0,0,0,0,0,0,0,2006,11
 Nov-06,Melbourne,Bangkok,Thailand,9375,488.45,42.091,10762,443.328,0.491,20137,931.778,42.582,2006,11
@@ -55783,10 +55783,10 @@ Dec-06,Darwin,Bombay,India,0,0,0,450,0.22,0,450,0.22,0,2006,12
 Dec-06,Darwin,Denpasar,Indonesia,1081,0,0,1648,0.994,0,2729,0.994,0,2006,12
 Dec-06,Darwin,Kupang,Indonesia,119,0,0,232,0,0,351,0,0,2006,12
 Dec-06,Darwin,Singapore,Singapore,2570,0,0,4606,0,0,7176,0,0,2006,12
-Dec-06,Gold Coast/Coolangatta,Auckland,New Zealand,3966,0.196,0,4507,0,0,8473,0.196,0,2006,12
-Dec-06,Gold Coast/Coolangatta,Christchurch,New Zealand,2110,0,0,1981,0,0,4091,0,0,2006,12
-Dec-06,Gold Coast/Coolangatta,Hamilton,New Zealand,924,0,0,1053,0,0,1977,0,0,2006,12
-Dec-06,Gold Coast/Coolangatta,Wellington,New Zealand,837,0,0,931,0,0,1768,0,0,2006,12
+Dec-06,Gold Coast,Auckland,New Zealand,3966,0.196,0,4507,0,0,8473,0.196,0,2006,12
+Dec-06,Gold Coast,Christchurch,New Zealand,2110,0,0,1981,0,0,4091,0,0,2006,12
+Dec-06,Gold Coast,Hamilton,New Zealand,924,0,0,1053,0,0,1977,0,0,2006,12
+Dec-06,Gold Coast,Wellington,New Zealand,837,0,0,931,0,0,1768,0,0,2006,12
 Dec-06,Melbourne,Anchorage,USA,0,0,0,0,0,0,0,0,0,2006,12
 Dec-06,Melbourne,Auckland,New Zealand,31202,1579.665,67.835,33651,1370.756,87.507,64853,2950.421,155.342,2006,12
 Dec-06,Melbourne,Bangkok,Thailand,14352,558.233,100.181,17783,553.632,0.245,32135,1111.865,100.426,2006,12
@@ -55936,10 +55936,10 @@ Jan-07,Darwin,Bombay,India,0,0,0,264,0,0,264,0,0,2007,1
 Jan-07,Darwin,Denpasar,Indonesia,2101,0,0,1392,0.325,0,3493,0.325,0,2007,1
 Jan-07,Darwin,Kupang,Indonesia,202,0,0,85,0,0,287,0,0,2007,1
 Jan-07,Darwin,Singapore,Singapore,4468,0,0,3168,0,0,7636,0,0,2007,1
-Jan-07,Gold Coast/Coolangatta,Auckland,New Zealand,4804,0.179,0,4721,0,0,9525,0.179,0,2007,1
-Jan-07,Gold Coast/Coolangatta,Christchurch,New Zealand,2809,0,0,2429,0,0,5238,0,0,2007,1
-Jan-07,Gold Coast/Coolangatta,Hamilton,New Zealand,1164,0,0,1054,0,0,2218,0,0,2007,1
-Jan-07,Gold Coast/Coolangatta,Wellington,New Zealand,1138,0,0,1022,0,0,2160,0,0,2007,1
+Jan-07,Gold Coast,Auckland,New Zealand,4804,0.179,0,4721,0,0,9525,0.179,0,2007,1
+Jan-07,Gold Coast,Christchurch,New Zealand,2809,0,0,2429,0,0,5238,0,0,2007,1
+Jan-07,Gold Coast,Hamilton,New Zealand,1164,0,0,1054,0,0,2218,0,0,2007,1
+Jan-07,Gold Coast,Wellington,New Zealand,1138,0,0,1022,0,0,2160,0,0,2007,1
 Jan-07,Melbourne,Anchorage,USA,0,0,0,0,0,0,0,0,0,2007,1
 Jan-07,Melbourne,Auckland,New Zealand,33977,1350.048,63.711,31943,1166.938,50.915,65920,2516.986,114.626,2007,1
 Jan-07,Melbourne,Bangkok,Thailand,18336,574.524,27.334,15510,591.447,0,33846,1165.971,27.334,2007,1
@@ -56092,10 +56092,10 @@ Feb-07,Darwin,Bombay,India,0,0,0,262,1.186,0,262,1.186,0,2007,2
 Feb-07,Darwin,Denpasar,Indonesia,1018,0,0,905,0.081,0,1923,0.081,0,2007,2
 Feb-07,Darwin,Kupang,Indonesia,47,0,0,87,0,0,134,0,0,2007,2
 Feb-07,Darwin,Singapore,Singapore,3318,0,0,2484,0,0,5802,0,0,2007,2
-Feb-07,Gold Coast/Coolangatta,Auckland,New Zealand,2610,0.027,0,3336,0.07,0,5946,0.097,0,2007,2
-Feb-07,Gold Coast/Coolangatta,Christchurch,New Zealand,1749,0,0,1859,0,0,3608,0,0,2007,2
-Feb-07,Gold Coast/Coolangatta,Hamilton,New Zealand,850,0,0,755,0,0,1605,0,0,2007,2
-Feb-07,Gold Coast/Coolangatta,Wellington,New Zealand,875,0,0,824,0,0,1699,0,0,2007,2
+Feb-07,Gold Coast,Auckland,New Zealand,2610,0.027,0,3336,0.07,0,5946,0.097,0,2007,2
+Feb-07,Gold Coast,Christchurch,New Zealand,1749,0,0,1859,0,0,3608,0,0,2007,2
+Feb-07,Gold Coast,Hamilton,New Zealand,850,0,0,755,0,0,1605,0,0,2007,2
+Feb-07,Gold Coast,Wellington,New Zealand,875,0,0,824,0,0,1699,0,0,2007,2
 Feb-07,Melbourne,Anchorage,USA,0,0,0,0,0,0,0,0,0,2007,2
 Feb-07,Melbourne,Auckland,New Zealand,27284,1431.338,54.248,28581,1397.8,54.985,55865,2829.138,109.233,2007,2
 Feb-07,Melbourne,Bangkok,Thailand,16018,640.684,25.66,11357,742.797,0.188,27375,1383.481,25.848,2007,2
@@ -56248,10 +56248,10 @@ Mar-07,Darwin,Bombay,India,0,0,0,309,2.315,0,309,2.315,0,2007,3
 Mar-07,Darwin,Denpasar,Indonesia,1028,0,0,1247,0,0,2275,0,0,2007,3
 Mar-07,Darwin,Kupang,Indonesia,81,0,0,114,0,0,195,0,0,2007,3
 Mar-07,Darwin,Singapore,Singapore,3067,0,0,2799,0,0,5866,0,0,2007,3
-Mar-07,Gold Coast/Coolangatta,Auckland,New Zealand,3322,0.104,0,3144,0.037,0,6466,0.141,0,2007,3
-Mar-07,Gold Coast/Coolangatta,Christchurch,New Zealand,2298,0,0,1990,0,0,4288,0,0,2007,3
-Mar-07,Gold Coast/Coolangatta,Hamilton,New Zealand,1076,0,0,926,0,0,2002,0,0,2007,3
-Mar-07,Gold Coast/Coolangatta,Wellington,New Zealand,1008,0,0,868,0,0,1876,0,0,2007,3
+Mar-07,Gold Coast,Auckland,New Zealand,3322,0.104,0,3144,0.037,0,6466,0.141,0,2007,3
+Mar-07,Gold Coast,Christchurch,New Zealand,2298,0,0,1990,0,0,4288,0,0,2007,3
+Mar-07,Gold Coast,Hamilton,New Zealand,1076,0,0,926,0,0,2002,0,0,2007,3
+Mar-07,Gold Coast,Wellington,New Zealand,1008,0,0,868,0,0,1876,0,0,2007,3
 Mar-07,Melbourne,Anchorage,USA,0,0,0,0,0,0,0,0,0,2007,3
 Mar-07,Melbourne,Auckland,New Zealand,30615,1370.865,60.3,29831,1472.807,85.426,60446,2843.672,145.726,2007,3
 Mar-07,Melbourne,Bangkok,Thailand,14063,734.491,31.94,14812,684.168,0.65,28875,1418.659,32.59,2007,3
@@ -56404,10 +56404,10 @@ Apr-07,Darwin,Bombay,India,0,0,0,299,2.755,0,299,2.755,0,2007,4
 Apr-07,Darwin,Denpasar,Indonesia,1430,0,0,1562,0.25,0,2992,0.25,0,2007,4
 Apr-07,Darwin,Kupang,Indonesia,98,0,0,108,0,0,206,0,0,2007,4
 Apr-07,Darwin,Singapore,Singapore,3523,0,0,3172,0,0,6695,0,0,2007,4
-Apr-07,Gold Coast/Coolangatta,Auckland,New Zealand,4045,0.146,0,3963,0,0,8008,0.146,0,2007,4
-Apr-07,Gold Coast/Coolangatta,Christchurch,New Zealand,2108,0,0,2080,0,0,4188,0,0,2007,4
-Apr-07,Gold Coast/Coolangatta,Hamilton,New Zealand,1007,0,0,939,0,0,1946,0,0,2007,4
-Apr-07,Gold Coast/Coolangatta,Wellington,New Zealand,919,0,0,915,0,0,1834,0,0,2007,4
+Apr-07,Gold Coast,Auckland,New Zealand,4045,0.146,0,3963,0,0,8008,0.146,0,2007,4
+Apr-07,Gold Coast,Christchurch,New Zealand,2108,0,0,2080,0,0,4188,0,0,2007,4
+Apr-07,Gold Coast,Hamilton,New Zealand,1007,0,0,939,0,0,1946,0,0,2007,4
+Apr-07,Gold Coast,Wellington,New Zealand,919,0,0,915,0,0,1834,0,0,2007,4
 Apr-07,Melbourne,Anchorage,USA,0,0,0,0,0,0,0,0,0,2007,4
 Apr-07,Melbourne,Auckland,New Zealand,30623,1064.488,61.903,29507,1164.639,55.992,60130,2229.127,117.895,2007,4
 Apr-07,Melbourne,Bangkok,Thailand,14507,792.852,30.52,15532,572.776,0.346,30039,1365.628,30.866,2007,4
@@ -56550,10 +56550,10 @@ May-07,Darwin,Bombay,India,0,0,0,317,0,0,317,0,0,2007,5
 May-07,Darwin,Denpasar,Indonesia,1151,0,0,1450,0.58,0,2601,0.58,0,2007,5
 May-07,Darwin,Kupang,Indonesia,72,0,0,126,0,0,198,0,0,2007,5
 May-07,Darwin,Singapore,Singapore,3633,0,0,3669,0,0,7302,0,0,2007,5
-May-07,Gold Coast/Coolangatta,Auckland,New Zealand,3307,0.184,0,3112,0,0,6419,0.184,0,2007,5
-May-07,Gold Coast/Coolangatta,Christchurch,New Zealand,2169,0,0,2104,0,0,4273,0,0,2007,5
-May-07,Gold Coast/Coolangatta,Hamilton,New Zealand,995,0,0,898,0,0,1893,0,0,2007,5
-May-07,Gold Coast/Coolangatta,Wellington,New Zealand,841,0,0,836,0,0,1677,0,0,2007,5
+May-07,Gold Coast,Auckland,New Zealand,3307,0.184,0,3112,0,0,6419,0.184,0,2007,5
+May-07,Gold Coast,Christchurch,New Zealand,2169,0,0,2104,0,0,4273,0,0,2007,5
+May-07,Gold Coast,Hamilton,New Zealand,995,0,0,898,0,0,1893,0,0,2007,5
+May-07,Gold Coast,Wellington,New Zealand,841,0,0,836,0,0,1677,0,0,2007,5
 May-07,Melbourne,Anchorage,USA,0,0,0,0,0,0,0,0,0,2007,5
 May-07,Melbourne,Auckland,New Zealand,28245,1250.234,60.628,27085,1340.946,65.334,55330,2591.18,125.962,2007,5
 May-07,Melbourne,Bangkok,Thailand,12266,814.282,24.044,14849,483.448,0.13,27115,1297.73,24.174,2007,5
@@ -56697,11 +56697,11 @@ Jun-07,Darwin,Denpasar,Indonesia,1369,0.056,0,1933,0.105,0,3302,0.161,0,2007,6
 Jun-07,Darwin,Kupang,Indonesia,96,0,0,161,0,0,257,0,0,2007,6
 Jun-07,Darwin,London,UK,1,0,0,0,0,0,1,0,0,2007,6
 Jun-07,Darwin,Singapore,Singapore,3639,0,0,4622,0,0,8261,0,0,2007,6
-Jun-07,Gold Coast/Coolangatta,Auckland,New Zealand,3726,0.278,0,3398,0,0,7124,0.278,0,2007,6
-Jun-07,Gold Coast/Coolangatta,Christchurch,New Zealand,2480,0,0,2329,0,0,4809,0,0,2007,6
-Jun-07,Gold Coast/Coolangatta,Hamilton,New Zealand,1145,0,0,1020,0,0,2165,0,0,2007,6
-Jun-07,Gold Coast/Coolangatta,Tokyo,Japan,209,0,0,0,0,0,209,0,0,2007,6
-Jun-07,Gold Coast/Coolangatta,Wellington,New Zealand,1019,0,0,905,0,0,1924,0,0,2007,6
+Jun-07,Gold Coast,Auckland,New Zealand,3726,0.278,0,3398,0,0,7124,0.278,0,2007,6
+Jun-07,Gold Coast,Christchurch,New Zealand,2480,0,0,2329,0,0,4809,0,0,2007,6
+Jun-07,Gold Coast,Hamilton,New Zealand,1145,0,0,1020,0,0,2165,0,0,2007,6
+Jun-07,Gold Coast,Tokyo,Japan,209,0,0,0,0,0,209,0,0,2007,6
+Jun-07,Gold Coast,Wellington,New Zealand,1019,0,0,905,0,0,1924,0,0,2007,6
 Jun-07,Melbourne,Anchorage,USA,0,0,0,0,0,0,0,0,0,2007,6
 Jun-07,Melbourne,Auckland,New Zealand,25654,1070.426,54.906,23941,1258.828,54.89,49595,2329.254,109.796,2007,6
 Jun-07,Melbourne,Bangkok,Thailand,13479,726.482,32.364,17499,382.129,0.675,30978,1108.611,33.039,2007,6
@@ -56848,10 +56848,10 @@ Jul-07,Darwin,Frankfurt,Germany,0,0,0,0,0,0,0,0,0,2007,7
 Jul-07,Darwin,Hong Kong,Hong Kong,2,0,0,0,0,0,2,0,0,2007,7
 Jul-07,Darwin,Kupang,Indonesia,187,0,0,147,0,0,334,0,0,2007,7
 Jul-07,Darwin,Singapore,Singapore,5951,7.332,0,4460,0.934,0,10411,8.266,0,2007,7
-Jul-07,Gold Coast/Coolangatta,Auckland,New Zealand,3979,0.186,0,4131,0,0,8110,0.186,0,2007,7
-Jul-07,Gold Coast/Coolangatta,Christchurch,New Zealand,3189,0,0,2946,0,0,6135,0,0,2007,7
-Jul-07,Gold Coast/Coolangatta,Hamilton,New Zealand,1031,0,0,994,0,0,2025,0,0,2007,7
-Jul-07,Gold Coast/Coolangatta,Wellington,New Zealand,1003,0,0,960,0,0,1963,0,0,2007,7
+Jul-07,Gold Coast,Auckland,New Zealand,3979,0.186,0,4131,0,0,8110,0.186,0,2007,7
+Jul-07,Gold Coast,Christchurch,New Zealand,3189,0,0,2946,0,0,6135,0,0,2007,7
+Jul-07,Gold Coast,Hamilton,New Zealand,1031,0,0,994,0,0,2025,0,0,2007,7
+Jul-07,Gold Coast,Wellington,New Zealand,1003,0,0,960,0,0,1963,0,0,2007,7
 Jul-07,Melbourne,Anchorage,USA,0,0,0,0,0,0,0,0,0,2007,7
 Jul-07,Melbourne,Auckland,New Zealand,26784,1151.692,58.836,29505,1256.442,55.913,56289,2408.134,114.749,2007,7
 Jul-07,Melbourne,Bangkok,Thailand,18337,797.348,26.97,16662,386.223,0.335,34999,1183.571,27.305,2007,7
@@ -56994,10 +56994,10 @@ Aug-07,Darwin,Bombay,India,0,0,0,384,1.811,0,384,1.811,0,2007,8
 Aug-07,Darwin,Denpasar,Indonesia,1620,0,0,1918,0.05,0,3538,0.05,0,2007,8
 Aug-07,Darwin,Kupang,Indonesia,117,0,0,116,0,0,233,0,0,2007,8
 Aug-07,Darwin,Singapore,Singapore,4586,7.149,0,4241,1.484,0,8827,8.633,0,2007,8
-Aug-07,Gold Coast/Coolangatta,Auckland,New Zealand,3954,0.133,0,4030,0.061,0,7984,0.194,0,2007,8
-Aug-07,Gold Coast/Coolangatta,Christchurch,New Zealand,2919,0,0,2824,0,0,5743,0,0,2007,8
-Aug-07,Gold Coast/Coolangatta,Hamilton,New Zealand,982,0,0,1029,0,0,2011,0,0,2007,8
-Aug-07,Gold Coast/Coolangatta,Wellington,New Zealand,1077,0,0,1022,0,0,2099,0,0,2007,8
+Aug-07,Gold Coast,Auckland,New Zealand,3954,0.133,0,4030,0.061,0,7984,0.194,0,2007,8
+Aug-07,Gold Coast,Christchurch,New Zealand,2919,0,0,2824,0,0,5743,0,0,2007,8
+Aug-07,Gold Coast,Hamilton,New Zealand,982,0,0,1029,0,0,2011,0,0,2007,8
+Aug-07,Gold Coast,Wellington,New Zealand,1077,0,0,1022,0,0,2099,0,0,2007,8
 Aug-07,Melbourne,Abuja,Nigeria,0,0,0,0,104.904,0,0,104.904,0,2007,8
 Aug-07,Melbourne,Anchorage,USA,0,0,0,0,0,0,0,0,0,2007,8
 Aug-07,Melbourne,Auckland,New Zealand,26186,1252.436,68.887,26199,1337.75,68.353,52385,2590.186,137.24,2007,8
@@ -57145,10 +57145,10 @@ Sep-07,Darwin,Bombay,India,0,0,0,321,0.694,0,321,0.694,0,2007,9
 Sep-07,Darwin,Denpasar,Indonesia,1853,0,0,1895,0,0,3748,0,0,2007,9
 Sep-07,Darwin,Kupang,Indonesia,160,0,0,180,0,0,340,0,0,2007,9
 Sep-07,Darwin,Singapore,Singapore,4625,8.437,0,4335,2.195,0,8960,10.632,0,2007,9
-Sep-07,Gold Coast/Coolangatta,Auckland,New Zealand,4317,0.227,0,4496,0.008,0,8813,0.235,0,2007,9
-Sep-07,Gold Coast/Coolangatta,Christchurch,New Zealand,3060,0,0,3023,0,0,6083,0,0,2007,9
-Sep-07,Gold Coast/Coolangatta,Hamilton,New Zealand,1052,0,0,1131,0,0,2183,0,0,2007,9
-Sep-07,Gold Coast/Coolangatta,Wellington,New Zealand,1138,0,0,1090,0,0,2228,0,0,2007,9
+Sep-07,Gold Coast,Auckland,New Zealand,4317,0.227,0,4496,0.008,0,8813,0.235,0,2007,9
+Sep-07,Gold Coast,Christchurch,New Zealand,3060,0,0,3023,0,0,6083,0,0,2007,9
+Sep-07,Gold Coast,Hamilton,New Zealand,1052,0,0,1131,0,0,2183,0,0,2007,9
+Sep-07,Gold Coast,Wellington,New Zealand,1138,0,0,1090,0,0,2228,0,0,2007,9
 Sep-07,Melbourne,Anchorage,USA,0,0,0,0,0,0,0,0,0,2007,9
 Sep-07,Melbourne,Auckland,New Zealand,27174,1103.114,69.208,28798,1417.764,59.46,55972,2520.878,128.668,2007,9
 Sep-07,Melbourne,Bangkok,Thailand,16949,848.117,28.065,17396,513.687,0,34345,1361.804,28.065,2007,9
@@ -57299,10 +57299,10 @@ Oct-07,Darwin,Bombay,India,0,0,0,371,3.829,0,371,3.829,0,2007,10
 Oct-07,Darwin,Denpasar,Indonesia,1750,0.055,0,1385,0.254,0,3135,0.309,0,2007,10
 Oct-07,Darwin,Kupang,Indonesia,113,0,0,131,0,0,244,0,0,2007,10
 Oct-07,Darwin,Singapore,Singapore,5775,9.221,0,4238,2.283,0,10013,11.504,0,2007,10
-Oct-07,Gold Coast/Coolangatta,Auckland,New Zealand,3855,0.2,0,4263,0.066,0,8118,0.266,0,2007,10
-Oct-07,Gold Coast/Coolangatta,Christchurch,New Zealand,2191,0,0,2307,0,0,4498,0,0,2007,10
-Oct-07,Gold Coast/Coolangatta,Hamilton,New Zealand,942,0,0,1042,0,0,1984,0,0,2007,10
-Oct-07,Gold Coast/Coolangatta,Wellington,New Zealand,927,0,0,1046,0,0,1973,0,0,2007,10
+Oct-07,Gold Coast,Auckland,New Zealand,3855,0.2,0,4263,0.066,0,8118,0.266,0,2007,10
+Oct-07,Gold Coast,Christchurch,New Zealand,2191,0,0,2307,0,0,4498,0,0,2007,10
+Oct-07,Gold Coast,Hamilton,New Zealand,942,0,0,1042,0,0,1984,0,0,2007,10
+Oct-07,Gold Coast,Wellington,New Zealand,927,0,0,1046,0,0,1973,0,0,2007,10
 Oct-07,Melbourne,Anchorage,USA,0,0,0,0,0,0,0,0,0,2007,10
 Oct-07,Melbourne,Auckland,New Zealand,31334,1141.318,70.598,31029,1384.524,72.751,62363,2525.842,143.349,2007,10
 Oct-07,Melbourne,Bahrain,Bahrain,0,0,0,0,0,0,0,0,0,2007,10
@@ -57452,11 +57452,11 @@ Nov-07,Darwin,Bombay,India,0,0,0,393,0.006,0,393,0.006,0,2007,11
 Nov-07,Darwin,Denpasar,Indonesia,1320,0,0,1325,0.07,0,2645,0.07,0,2007,11
 Nov-07,Darwin,Kupang,Indonesia,88,0,0,139,0,0,227,0,0,2007,11
 Nov-07,Darwin,Singapore,Singapore,3849,6.453,0,3630,5.445,0,7479,11.898,0,2007,11
-Nov-07,Gold Coast/Coolangatta,Auckland,New Zealand,3383,1.178,0,3653,0.03,0,7036,1.208,0,2007,11
-Nov-07,Gold Coast/Coolangatta,Christchurch,New Zealand,1702,0,0,1911,0,0,3613,0,0,2007,11
-Nov-07,Gold Coast/Coolangatta,Hamilton,New Zealand,916,0,0,1053,0,0,1969,0,0,2007,11
-Nov-07,Gold Coast/Coolangatta,Kuala Lumpur,Malaysia,3156,45.074,0,2615,5.9,0,5771,50.974,0,2007,11
-Nov-07,Gold Coast/Coolangatta,Wellington,New Zealand,450,0,0,528,0,0,978,0,0,2007,11
+Nov-07,Gold Coast,Auckland,New Zealand,3383,1.178,0,3653,0.03,0,7036,1.208,0,2007,11
+Nov-07,Gold Coast,Christchurch,New Zealand,1702,0,0,1911,0,0,3613,0,0,2007,11
+Nov-07,Gold Coast,Hamilton,New Zealand,916,0,0,1053,0,0,1969,0,0,2007,11
+Nov-07,Gold Coast,Kuala Lumpur,Malaysia,3156,45.074,0,2615,5.9,0,5771,50.974,0,2007,11
+Nov-07,Gold Coast,Wellington,New Zealand,450,0,0,528,0,0,978,0,0,2007,11
 Nov-07,Melbourne,Anchorage,USA,0,0,0,0,0,0,0,0,0,2007,11
 Nov-07,Melbourne,Auckland,New Zealand,31575,1518.241,69.983,32274,1749.497,69.382,63849,3267.738,139.365,2007,11
 Nov-07,Melbourne,Bahrain,Bahrain,0,0,0,0,0,0,0,0,0,2007,11
@@ -57609,11 +57609,11 @@ Dec-07,Darwin,Hong Kong,Hong Kong,0,0,0,0,0,0,0,0,0,2007,12
 Dec-07,Darwin,Kuala Lumpur,Malaysia,0,0,0,0,112.785,0,0,112.785,0,2007,12
 Dec-07,Darwin,Kupang,Indonesia,79,0,0,185,0.084,0,264,0.084,0,2007,12
 Dec-07,Darwin,Singapore,Singapore,4722,5.418,0,7225,1.339,0,11947,6.757,0,2007,12
-Dec-07,Gold Coast/Coolangatta,Auckland,New Zealand,4639,0.011,0,5047,0.579,0,9686,0.59,0,2007,12
-Dec-07,Gold Coast/Coolangatta,Christchurch,New Zealand,1815,0,0,2048,0,0,3863,0,0,2007,12
-Dec-07,Gold Coast/Coolangatta,Hamilton,New Zealand,901,0,0,1108,0,0,2009,0,0,2007,12
-Dec-07,Gold Coast/Coolangatta,Kuala Lumpur,Malaysia,3610,96.124,0,5290,0.505,0,8900,96.629,0,2007,12
-Dec-07,Gold Coast/Coolangatta,Wellington,New Zealand,895,0,0,992,0,0,1887,0,0,2007,12
+Dec-07,Gold Coast,Auckland,New Zealand,4639,0.011,0,5047,0.579,0,9686,0.59,0,2007,12
+Dec-07,Gold Coast,Christchurch,New Zealand,1815,0,0,2048,0,0,3863,0,0,2007,12
+Dec-07,Gold Coast,Hamilton,New Zealand,901,0,0,1108,0,0,2009,0,0,2007,12
+Dec-07,Gold Coast,Kuala Lumpur,Malaysia,3610,96.124,0,5290,0.505,0,8900,96.629,0,2007,12
+Dec-07,Gold Coast,Wellington,New Zealand,895,0,0,992,0,0,1887,0,0,2007,12
 Dec-07,Melbourne,Anchorage,USA,0,0,0,0,0,0,0,0,0,2007,12
 Dec-07,Melbourne,Auckland,New Zealand,31162,1460.894,98.772,34017,1317.781,96.776,65179,2778.675,195.548,2007,12
 Dec-07,Melbourne,Bangkok,Thailand,16262,773.997,46.745,18529,578.775,2.433,34791,1352.772,49.178,2007,12
@@ -57764,11 +57764,11 @@ Jan-08,Darwin,Bombay,India,0,0,0,250,0.945,0,250,0.945,0,2008,1
 Jan-08,Darwin,Denpasar,Indonesia,1930,0,0,1469,0.29,0,3399,0.29,0,2008,1
 Jan-08,Darwin,Kupang,Indonesia,157,0,0,119,0,0,276,0,0,2008,1
 Jan-08,Darwin,Singapore,Singapore,6791,2.993,0,5241,2.118,0,12032,5.111,0,2008,1
-Jan-08,Gold Coast/Coolangatta,Auckland,New Zealand,5637,0.271,0,5444,0.045,0,11081,0.316,0,2008,1
-Jan-08,Gold Coast/Coolangatta,Christchurch,New Zealand,2357,0,0,2090,0,0,4447,0,0,2008,1
-Jan-08,Gold Coast/Coolangatta,Hamilton,New Zealand,1057,0,0,1037,0,0,2094,0,0,2008,1
-Jan-08,Gold Coast/Coolangatta,Kuala Lumpur,Malaysia,4799,29.106,0,4015,15.861,0,8814,44.967,0,2008,1
-Jan-08,Gold Coast/Coolangatta,Wellington,New Zealand,1149,0,0,1118,0,0,2267,0,0,2008,1
+Jan-08,Gold Coast,Auckland,New Zealand,5637,0.271,0,5444,0.045,0,11081,0.316,0,2008,1
+Jan-08,Gold Coast,Christchurch,New Zealand,2357,0,0,2090,0,0,4447,0,0,2008,1
+Jan-08,Gold Coast,Hamilton,New Zealand,1057,0,0,1037,0,0,2094,0,0,2008,1
+Jan-08,Gold Coast,Kuala Lumpur,Malaysia,4799,29.106,0,4015,15.861,0,8814,44.967,0,2008,1
+Jan-08,Gold Coast,Wellington,New Zealand,1149,0,0,1118,0,0,2267,0,0,2008,1
 Jan-08,Melbourne,Anchorage,USA,0,0,0,0,0,0,0,0,0,2008,1
 Jan-08,Melbourne,Auckland,New Zealand,35167,1267.481,62.712,31092,1055.277,56.236,66259,2322.758,118.948,2008,1
 Jan-08,Melbourne,Bangkok,Thailand,18250,590.972,27.494,15770,734.23,1.598,34020,1325.202,29.092,2008,1
@@ -57915,11 +57915,11 @@ Feb-08,Christmas Island,Singapore,Singapore,141,12.01,2.432,118,0,0,259,12.01,2.
 Feb-08,Darwin,Denpasar,Indonesia,1267,0,0,1168,0,0,2435,0,0,2008,2
 Feb-08,Darwin,Kupang,Indonesia,44,0,0,91,0,0,135,0,0,2008,2
 Feb-08,Darwin,Singapore,Singapore,6060,4.618,0,4281,1.938,0,10341,6.556,0,2008,2
-Feb-08,Gold Coast/Coolangatta,Auckland,New Zealand,3200,0.559,0,3702,0,0,6902,0.559,0,2008,2
-Feb-08,Gold Coast/Coolangatta,Christchurch,New Zealand,1676,0,0,1813,0,0,3489,0,0,2008,2
-Feb-08,Gold Coast/Coolangatta,Hamilton,New Zealand,727,0,0,844,0,0,1571,0,0,2008,2
-Feb-08,Gold Coast/Coolangatta,Kuala Lumpur,Malaysia,4358,72.309,0,2790,14.937,0,7148,87.246,0,2008,2
-Feb-08,Gold Coast/Coolangatta,Wellington,New Zealand,851,0,0,870,0,0,1721,0,0,2008,2
+Feb-08,Gold Coast,Auckland,New Zealand,3200,0.559,0,3702,0,0,6902,0.559,0,2008,2
+Feb-08,Gold Coast,Christchurch,New Zealand,1676,0,0,1813,0,0,3489,0,0,2008,2
+Feb-08,Gold Coast,Hamilton,New Zealand,727,0,0,844,0,0,1571,0,0,2008,2
+Feb-08,Gold Coast,Kuala Lumpur,Malaysia,4358,72.309,0,2790,14.937,0,7148,87.246,0,2008,2
+Feb-08,Gold Coast,Wellington,New Zealand,851,0,0,870,0,0,1721,0,0,2008,2
 Feb-08,Melbourne,Anchorage,USA,0,0,0,0,0,0,0,0,0,2008,2
 Feb-08,Melbourne,Auckland,New Zealand,29682,1585.956,66.414,29987,1391.408,52.043,59669,2977.364,118.457,2008,2
 Feb-08,Melbourne,Bangkok,Thailand,16713,751.676,27.776,13416,708.264,1.772,30129,1459.94,29.548,2008,2
@@ -58071,11 +58071,11 @@ Mar-08,Christmas Island,Singapore,Singapore,132,9.421,2.372,154,0,0,286,9.421,2.
 Mar-08,Darwin,Denpasar,Indonesia,1479,5.695,0,1595,0.56,0,3074,6.255,0,2008,3
 Mar-08,Darwin,Kupang,Indonesia,67,0,0,135,0,0,202,0,0,2008,3
 Mar-08,Darwin,Singapore,Singapore,5140,7.272,0,4648,1.694,0,9788,8.966,0,2008,3
-Mar-08,Gold Coast/Coolangatta,Auckland,New Zealand,3613,0.491,0,3290,0.446,0,6903,0.937,0,2008,3
-Mar-08,Gold Coast/Coolangatta,Christchurch,New Zealand,2389,0,0,1978,0,0,4367,0,0,2008,3
-Mar-08,Gold Coast/Coolangatta,Hamilton,New Zealand,986,0,0,988,0,0,1974,0,0,2008,3
-Mar-08,Gold Coast/Coolangatta,Kuala Lumpur,Malaysia,3615,86.434,0,3439,9.231,0,7054,95.665,0,2008,3
-Mar-08,Gold Coast/Coolangatta,Wellington,New Zealand,1122,0.246,0,968,0,0,2090,0.246,0,2008,3
+Mar-08,Gold Coast,Auckland,New Zealand,3613,0.491,0,3290,0.446,0,6903,0.937,0,2008,3
+Mar-08,Gold Coast,Christchurch,New Zealand,2389,0,0,1978,0,0,4367,0,0,2008,3
+Mar-08,Gold Coast,Hamilton,New Zealand,986,0,0,988,0,0,1974,0,0,2008,3
+Mar-08,Gold Coast,Kuala Lumpur,Malaysia,3615,86.434,0,3439,9.231,0,7054,95.665,0,2008,3
+Mar-08,Gold Coast,Wellington,New Zealand,1122,0.246,0,968,0,0,2090,0.246,0,2008,3
 Mar-08,Melbourne,Anchorage,USA,0,0,0,0,0,0,0,0,0,2008,3
 Mar-08,Melbourne,Auckland,New Zealand,32126,1505.061,66.852,31003,1243.352,65.171,63129,2748.413,132.023,2008,3
 Mar-08,Melbourne,Bangkok,Thailand,16111,874.468,35.037,16887,686.496,1.861,32998,1560.964,36.898,2008,3
@@ -58225,11 +58225,11 @@ Apr-08,Christmas Island,Singapore,Singapore,107,12.731,2.878,103,0,0,210,12.731,
 Apr-08,Darwin,Denpasar,Indonesia,1470,7.337,0,1591,0,0,3061,7.337,0,2008,4
 Apr-08,Darwin,Kupang,Indonesia,122,0,0,160,0,0,282,0,0,2008,4
 Apr-08,Darwin,Singapore,Singapore,5020,8.894,0,5075,2.861,0,10095,11.755,0,2008,4
-Apr-08,Gold Coast/Coolangatta,Auckland,New Zealand,3990,5.097,0,3575,15.166,0,7565,20.263,0,2008,4
-Apr-08,Gold Coast/Coolangatta,Christchurch,New Zealand,2302,0.096,0,1782,4.366,0,4084,4.462,0,2008,4
-Apr-08,Gold Coast/Coolangatta,Hamilton,New Zealand,854,0.17,0,758,0,0,1612,0.17,0,2008,4
-Apr-08,Gold Coast/Coolangatta,Kuala Lumpur,Malaysia,4047,23.797,0,3991,1.627,0,8038,25.424,0,2008,4
-Apr-08,Gold Coast/Coolangatta,Wellington,New Zealand,920,0.757,0,780,0.085,0,1700,0.842,0,2008,4
+Apr-08,Gold Coast,Auckland,New Zealand,3990,5.097,0,3575,15.166,0,7565,20.263,0,2008,4
+Apr-08,Gold Coast,Christchurch,New Zealand,2302,0.096,0,1782,4.366,0,4084,4.462,0,2008,4
+Apr-08,Gold Coast,Hamilton,New Zealand,854,0.17,0,758,0,0,1612,0.17,0,2008,4
+Apr-08,Gold Coast,Kuala Lumpur,Malaysia,4047,23.797,0,3991,1.627,0,8038,25.424,0,2008,4
+Apr-08,Gold Coast,Wellington,New Zealand,920,0.757,0,780,0.085,0,1700,0.842,0,2008,4
 Apr-08,Melbourne,Anchorage,USA,0,0,0,0,0,0,0,0,0,2008,4
 Apr-08,Melbourne,Auckland,New Zealand,31029,1281.388,68.691,27736,1307.297,61.499,58765,2588.685,130.19,2008,4
 Apr-08,Melbourne,Bangkok,Thailand,15535,908.394,38.371,16709,630.864,1.184,32244,1539.258,39.555,2008,4
@@ -58369,11 +58369,11 @@ May-08,Cairns,Tokyo,Japan,6551,6.385,0.44,6813,22.384,1.535,13364,28.769,1.975,2
 May-08,Christmas Island,Singapore,Singapore,82,17.163,3.66,76,0,0,158,17.163,3.66,2008,5
 May-08,Darwin,Denpasar,Indonesia,1415,9.005,0,1757,0.785,0,3172,9.79,0,2008,5
 May-08,Darwin,Singapore,Singapore,5173,11.197,0,5506,2.501,0,10679,13.698,0,2008,5
-May-08,Gold Coast/Coolangatta,Auckland,New Zealand,3734,2.205,0,3654,12.573,0,7388,14.778,0,2008,5
-May-08,Gold Coast/Coolangatta,Christchurch,New Zealand,2420,1.464,0,2188,5.433,0,4608,6.897,0,2008,5
-May-08,Gold Coast/Coolangatta,Hamilton,New Zealand,1024,0,0,927,0.085,0,1951,0.085,0,2008,5
-May-08,Gold Coast/Coolangatta,Kuala Lumpur,Malaysia,4499,29.563,0,4455,15.772,0,8954,45.335,0,2008,5
-May-08,Gold Coast/Coolangatta,Wellington,New Zealand,754,0.545,0,769,0.018,0,1523,0.563,0,2008,5
+May-08,Gold Coast,Auckland,New Zealand,3734,2.205,0,3654,12.573,0,7388,14.778,0,2008,5
+May-08,Gold Coast,Christchurch,New Zealand,2420,1.464,0,2188,5.433,0,4608,6.897,0,2008,5
+May-08,Gold Coast,Hamilton,New Zealand,1024,0,0,927,0.085,0,1951,0.085,0,2008,5
+May-08,Gold Coast,Kuala Lumpur,Malaysia,4499,29.563,0,4455,15.772,0,8954,45.335,0,2008,5
+May-08,Gold Coast,Wellington,New Zealand,754,0.545,0,769,0.018,0,1523,0.563,0,2008,5
 May-08,Melbourne,Auckland,New Zealand,27532,1132.82,73.127,25838,1251.361,71.596,53370,2384.181,144.723,2008,5
 May-08,Melbourne,Bangkok,Thailand,14057,932.695,39.742,17826,403.14,1.461,31883,1335.835,41.203,2008,5
 May-08,Melbourne,Beijing,China,1307,13.797,0,1653,23.55,0,2960,37.347,0,2008,5
@@ -58514,11 +58514,11 @@ Jun-08,Cairns,Singapore,Singapore,1888,5.713,0,1665,1.065,9.517,3553,6.778,9.517
 Jun-08,Cairns,Tokyo,Japan,6182,13.228,0.596,6155,29.74,2.585,12337,42.968,3.181,2008,6
 Jun-08,Darwin,Denpasar,Indonesia,1676,3.2,0,2154,0,0,3830,3.2,0,2008,6
 Jun-08,Darwin,Singapore,Singapore,5948,12.095,0,7253,4.28,0,13201,16.375,0,2008,6
-Jun-08,Gold Coast/Coolangatta,Auckland,New Zealand,3705,2.415,0,3552,6.346,0,7257,8.761,0,2008,6
-Jun-08,Gold Coast/Coolangatta,Christchurch,New Zealand,2365,0.178,0,2164,6.205,0,4529,6.383,0,2008,6
-Jun-08,Gold Coast/Coolangatta,Hamilton,New Zealand,860,0,0,841,0,0,1701,0,0,2008,6
-Jun-08,Gold Coast/Coolangatta,Kuala Lumpur,Malaysia,4285,39.8,0,4482,11.6,0,8767,51.4,0,2008,6
-Jun-08,Gold Coast/Coolangatta,Wellington,New Zealand,877,1.505,0,954,0.124,0,1831,1.629,0,2008,6
+Jun-08,Gold Coast,Auckland,New Zealand,3705,2.415,0,3552,6.346,0,7257,8.761,0,2008,6
+Jun-08,Gold Coast,Christchurch,New Zealand,2365,0.178,0,2164,6.205,0,4529,6.383,0,2008,6
+Jun-08,Gold Coast,Hamilton,New Zealand,860,0,0,841,0,0,1701,0,0,2008,6
+Jun-08,Gold Coast,Kuala Lumpur,Malaysia,4285,39.8,0,4482,11.6,0,8767,51.4,0,2008,6
+Jun-08,Gold Coast,Wellington,New Zealand,877,1.505,0,954,0.124,0,1831,1.629,0,2008,6
 Jun-08,Melbourne,Auckland,New Zealand,24096,1090.014,60.056,24564,1037.039,69.519,48660,2127.053,129.575,2008,6
 Jun-08,Melbourne,Bangkok,Thailand,16727,873.559,38.039,19395,400.101,1.595,36122,1273.66,39.634,2008,6
 Jun-08,Melbourne,Beijing,China,1254,50.122,0,1399,24.541,0,2653,74.663,0,2008,6
